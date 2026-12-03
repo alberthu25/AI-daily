@@ -1,266 +1,217 @@
 <!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI产业链信息追踪晨报 · 2026-12-03</title><style>
-:root{--ink:#111820;--ground:#eef1f0;--panel:#fff;--rule:#ccd5d7;--soft:#e6ebec;--muted:#5f6c72;
---teal:#0f6e6a;--teal-soft:#e4f0ef;--amber:#9c6412;--amber-soft:#f8f1e2;--red:#a1332a;
---green:#1f7a3d;--warn:#b00020;--warn-soft:#fdf1f2;
---serif:"Noto Serif SC","Source Han Serif SC","Songti SC",STSong,SimSun,serif;
---sans:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
---mono:ui-monospace,"JetBrains Mono","SFMono-Regular",Menlo,Consolas,monospace;}
+<title>AI产业链信息追踪午后报 · 2026-12-03</title><style>
+:root{--bg:#eef2f1;--card:#fff;--line:#d9e1e2;--line2:#e9eeef;--ink:#13202a;--ink2:#34434d;--mut:#66747c;
+--teal:#0e6b66;--teal2:#0b4f4b;--teal-s:#e5f1ef;--deep:#103f3b;--red:#b42f2a;--red-s:#fbecea;--grn:#1d7a4c;--grn-s:#e7f4ec;
+--amb:#9a6500;--amb-s:#fbf1dc;--side:248px;--mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace}
 *{box-sizing:border-box}
-body{margin:0;background:var(--ground);color:var(--ink);font-family:var(--sans);
-font-size:15px;line-height:1.75;-webkit-font-smoothing:antialiased}
-.wrap{max-width:1000px;margin:0 auto;padding:0 24px 80px}
-
-.masthead{border-bottom:2px solid var(--ink);padding:36px 0 14px;margin-bottom:8px}
-.eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.18em;color:var(--muted);text-transform:uppercase}
-h1{font-family:var(--serif);font-size:31px;font-weight:700;line-height:1.25;margin:10px 0 5px}
-h1 span{display:block;font-size:15px;font-weight:500;color:var(--muted);margin-top:8px}
-.meta{display:flex;flex-wrap:wrap;gap:0 22px;font-family:var(--mono);font-size:11px;
-color:var(--muted);margin-top:13px}
-.meta b{color:var(--ink);font-weight:600}
-.note{font-size:12.5px;color:var(--muted);margin:12px 0 0;line-height:1.7}
-
-h2{font-family:var(--serif);font-size:21px;font-weight:700;margin:44px 0 4px;padding-top:15px;
-border-top:1px solid var(--ink);display:flex;align-items:baseline;gap:11px}
-h2 .num{font-family:var(--mono);font-size:11.5px;color:var(--teal);letter-spacing:.1em;font-weight:600}
-.hint{font-size:12.5px;color:var(--muted);margin:2px 0 14px;line-height:1.7}
-h3{font-family:var(--serif);font-size:18px;font-weight:700;margin:9px 0 8px;line-height:1.45}
-h4{font-size:14px;font-weight:600;margin:22px 0 8px}
-p{margin:9px 0}.sub{color:var(--muted);font-size:12.5px;line-height:1.7}
-.cd{font-family:var(--mono);font-size:10.5px;color:var(--muted);margin-left:5px;font-weight:400}
-a{color:var(--teal);text-decoration:none;border-bottom:1px solid var(--soft)}
-a:hover{border-bottom-color:var(--teal)}
-mark{background:#fdf3c9;padding:0 2px}
-
-.bl{background:var(--panel);border:1px solid var(--rule);border-left:4px solid var(--ink);margin:12px 0 0}
-.blr{display:flex;gap:15px;padding:15px 22px;border-bottom:1px solid var(--soft);align-items:flex-start}
-.blr:last-child{border-bottom:none}
-.blr .n{font-family:var(--mono);font-size:20px;font-weight:700;color:var(--rule);
-line-height:1.3;flex:none;width:26px}
-.blr .bd{flex:1}
-.blr .t{font-size:15.5px;font-weight:600;line-height:1.65}
-.blr .s{font-size:13px;color:#48555c;margin-top:5px;line-height:1.7}
-.blr .k{font-family:var(--mono);font-size:9.5px;letter-spacing:.1em;color:var(--teal);
-background:var(--teal-soft);padding:3px 8px;border-radius:2px;flex:none;margin-top:4px;white-space:nowrap}
-
-.item{background:var(--panel);border:1px solid var(--rule);padding:19px 23px;margin:14px 0}
-.ih{display:flex;align-items:center;gap:9px;margin-bottom:5px;flex-wrap:wrap}
-.rk{font-family:var(--mono);font-size:19px;font-weight:700;color:var(--rule);margin-right:2px}
-.tg{font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;
-color:var(--teal);background:var(--teal-soft);padding:3px 8px}
-.age{font-family:var(--mono);font-size:10px;letter-spacing:.05em;padding:3px 8px;
-background:#f0f3f4;color:#3c4a51;border-radius:2px}
-.age.new{background:#fdeee9;color:#a1332a;font-weight:600}
-.trust{font-family:var(--mono);font-size:9.5px;letter-spacing:.04em;padding:3px 7px;
-border:1px solid var(--rule);color:var(--muted);border-radius:2px;white-space:nowrap}
-.trust.hi{border-color:var(--teal);color:var(--teal)}
-.trust.lo{border-color:var(--warn);color:var(--warn)}
-.chan{font-family:var(--mono);font-size:10.5px;color:var(--muted);margin:0 0 12px}
-.tk{background:#f7faf9;border-left:3px solid var(--teal);padding:11px 15px;margin:0 0 14px;
-font-size:14.5px;font-weight:600;line-height:1.7}
-
-.blk{margin:13px 0}
-.kicker{font-family:var(--mono);font-size:10px;letter-spacing:.13em;color:var(--muted);
-text-transform:uppercase;margin-bottom:5px}
-.blk ul{margin:5px 0;padding-left:19px}
-.blk li{margin:6px 0}
-.blk li::marker{color:var(--rule)}
-.view{background:var(--amber-soft);border-left:2px solid var(--amber);padding:11px 15px 11px 7px}
-.view ul{padding-left:21px}
-.warn{background:var(--warn-soft);border-left:3px solid var(--warn);padding:9px 13px;
-margin:10px 0 0;font-size:12.5px;line-height:1.7}
-
-.mx{display:flex;flex-wrap:wrap;gap:6px;margin:7px 0}
-.chip{font-size:11.5px;padding:4px 10px;border:1px solid var(--rule);background:#fafbfb;
-display:inline-flex;gap:6px;align-items:baseline}
-.chip b{font-weight:600}
-.chip.p2{background:#8f2b22;border-color:#7a241c;color:#fff}.chip.p2 b{color:#fff}
-.chip.p1{background:#d4574a;border-color:#c04a3e;color:#fff}.chip.p1 b{color:#fff}
-.chip.n0{background:#fff;border-color:var(--rule);color:var(--muted)}
-.chip.m1{background:#a8d5b8;border-color:#8dc4a1;color:#14522a}
-.chip.m2{background:#1f7a3d;border-color:#186331;color:#fff}.chip.m2 b{color:#fff}
-.why{font-size:12.5px;color:#48555c;margin:7px 0 0;line-height:1.7}
-.srcs{font-size:11.5px;color:var(--muted);border-top:1px solid var(--soft);padding-top:9px;margin-top:12px}
-.srcs b{font-family:var(--mono);font-size:9.5px;letter-spacing:.13em;text-transform:uppercase;margin-right:9px}
-
-.tw{overflow-x:auto;background:var(--panel);border:1px solid var(--rule);margin:12px 0}
-table{border-collapse:collapse;width:100%;font-size:13px}
-th{background:#f5f8f8;font-weight:600;text-align:right;padding:9px 11px;
-border-bottom:1px solid var(--rule);white-space:nowrap;font-size:11.5px;color:var(--muted)}
-th:first-child{text-align:left}
-td{padding:9px 11px;border-bottom:1px solid var(--soft);white-space:nowrap}
-tr:last-child td{border-bottom:none}
-td.num{text-align:right;font-family:var(--mono);font-size:12px}
-td.nm{font-weight:600}
-.up{color:var(--red)}.dn{color:var(--green)}
-
-.usbar{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0 6px}
-.usc{background:var(--panel);border:1px solid var(--rule);padding:7px 11px;font-size:12px;
-display:inline-flex;gap:10px;align-items:baseline;min-width:136px}
-.usc .n{font-weight:600}
-.usc .v{font-family:var(--mono);font-size:12.5px;margin-left:auto}
-
-.anncard{background:var(--panel);border:1px solid var(--rule);padding:15px 19px;margin:12px 0}
-.annlist{list-style:none;margin:10px 0;padding:0;font-size:13px}
-.annlist>li{padding:9px 0;border-bottom:1px solid var(--soft);line-height:1.65}
-.annlist>li:last-child{border-bottom:none}
-.annlist .t{font-family:var(--mono);font-size:10.5px;color:var(--muted);margin-right:9px}
-.annlist .who{font-weight:600;margin-right:7px}
-.annlist .cm{display:block;font-size:12.5px;color:#48555c;margin-top:4px}
-.rest{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
-.rest span{font-size:12px;background:#f2f5f5;border:1px solid var(--soft);padding:5px 10px;color:#48555c}
-
-.limits{background:var(--panel);border:1px solid var(--rule);padding:14px 20px;margin:12px 0}
-.limits ol{margin:5px 0;padding-left:19px}
-.limits li{margin:7px 0;font-size:12.5px;line-height:1.7}
-.legend{background:var(--panel);border:1px solid var(--rule);padding:12px 17px;
-font-size:12px;color:var(--muted);margin:12px 0;line-height:1.7}
-.legend p{margin:4px 0}
-.empty{background:var(--panel);border:1px dashed var(--rule);padding:18px;text-align:center;
-color:var(--muted);font-size:13px}
-footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--rule);font-size:11.5px;color:var(--muted)}
-@media(max-width:720px){
-  .event-calendar table{width:100%;min-width:0;table-layout:fixed}
-  .event-calendar th:first-child{width:22%!important}
-  .event-calendar th:last-child{width:19%!important}
-  .event-calendar td{overflow-wrap:anywhere}
-.wrap{padding:0 14px 60px}h1{font-size:25px}
-.blr{padding:12px 15px;display:grid;grid-template-columns:26px minmax(0,1fr);gap:8px 12px}
-.blr .n{grid-column:1;grid-row:1}
-.blr .k{grid-column:2;grid-row:1;justify-self:start;margin-top:0}
-.blr .bd{grid-column:1 / -1;grid-row:2;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:14.5px/1.72 -apple-system,"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--teal);text-decoration:none}a:hover{text-decoration:underline}
+.app{display:grid;grid-template-columns:var(--side) minmax(0,1fr);min-height:100vh}.app>*{min-width:0}
+/* ---------- 侧栏 ---------- */
+.side{position:sticky;top:0;height:100vh;overflow-y:auto;background:#fff;border-right:1px solid var(--line);padding:18px 14px 20px;display:flex;flex-direction:column}
+.brand{display:flex;gap:10px;align-items:center;padding:2px 6px 16px;border-bottom:1px solid var(--line2);margin-bottom:12px}
+.brand .lg{width:34px;height:34px;border-radius:8px;background:var(--deep);color:#fff;display:grid;place-items:center;font-weight:700;font-size:15px;letter-spacing:.5px}
+.brand b{display:block;font-size:15px;line-height:1.3}.brand span{font-size:11.5px;color:var(--mut)}
+.grp{font-size:11px;color:var(--mut);letter-spacing:.08em;margin:14px 8px 6px}
+.nav a{display:flex;align-items:center;gap:9px;padding:7px 10px;border-radius:7px;color:var(--ink2);font-size:13.5px;line-height:1.35}
+.nav a:hover{background:#f2f6f6;text-decoration:none}
+.nav a.on{background:var(--teal-s);color:var(--teal2);font-weight:600}
+.nav a svg{width:16px;height:16px;flex:none;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.nav a .ct{margin-left:auto;font-size:11px;color:var(--mut);font-weight:400;background:#f0f4f4;border-radius:9px;padding:0 7px}
+.nav .subs{display:none;margin:2px 0 6px 18px;border-left:1px solid var(--line);padding-left:6px}
+.nav .subs.open{display:block}
+.nav .subs a{font-size:12.5px;padding:5px 8px;color:var(--mut)}
+.nav .subs a .d{width:6px;height:6px;border-radius:50%;flex:none;background:#c6d0d2}
+.nav .subs a .d.m{background:var(--grn)}.nav .subs a .d.p{background:var(--red)}
+.nav .subs a.on{color:var(--teal2);background:transparent;font-weight:600}
+.side .foot{margin-top:auto;padding:14px 8px 0;border-top:1px solid var(--line2);font-size:11.5px;color:var(--mut);line-height:1.6}
+.side .foot b{color:var(--ink2);font-weight:600}
+/* ---------- 主区 ---------- */
+.main{min-width:0;padding:22px 34px 40px;max-width:1480px}
+.top{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:flex-end;justify-content:space-between;margin-bottom:16px}
+.top .crumb{font-size:12.5px;color:var(--mut)}.top h1{font-size:22px;margin:2px 0 0;letter-spacing:.02em}
+.top .meta{font-size:12px;color:var(--mut);text-align:right;line-height:1.7}.top .meta b{color:var(--ink2);font-weight:600}
+.badge{display:inline-block;font-size:11px;padding:1px 8px;border-radius:10px;background:var(--amb-s);color:var(--amb);font-weight:600;margin-left:8px;vertical-align:3px}
+.edn{font-size:12.5px;color:var(--mut);background:#fff;border:1px solid var(--line);border-radius:8px;padding:7px 12px;margin:0 0 16px}
+.panel{display:block}
+body.tabs .panel{display:none}body.tabs .panel.show{display:block}
+.ph{display:flex;align-items:baseline;gap:12px;margin:2px 0 4px}
+.panel h2{font-size:19px;margin:0;display:flex;align-items:baseline;gap:10px}
+.panel h2 .num{font-family:var(--mono);font-size:12px;color:var(--teal);background:var(--teal-s);padding:1px 7px;border-radius:4px;font-weight:600}
+.panel .hint{font-size:12.5px;color:var(--mut);margin:2px 0 14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px}
+/* ---------- 总览 ---------- */
+.ov{margin-bottom:12px}
+.hero{background:linear-gradient(135deg,#103f3b,#0d5752);color:#eaf4f2;border-radius:12px;padding:14px 22px 15px}
+.hero .k{font-size:11.5px;letter-spacing:.12em;color:#9fd1c9}
+.hero h2{color:#fff;font-size:18px;line-height:1.5;margin:3px 0 6px}
+.hero p{margin:0;font-size:13.5px;line-height:1.75;color:#d9ece8}
+.hero .pts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px 26px;margin:2px 0 6px;padding:0;list-style:none}
+.hero .pts a{display:flex;gap:8px;align-items:flex-start;color:#e6f3f0;font-size:13.5px;line-height:1.6;padding:2px 0}
+.hero .pts a:hover{color:#fff;text-decoration:none}.hero .pts a:hover span.t{text-decoration:underline}
+.hero .pts .i{flex:none;font-family:var(--mono);font-size:11px;font-weight:700;color:#103f3b;background:#9fd1c9;border-radius:4px;padding:0 5px;margin-top:3px;line-height:1.5}
+.hero p.rt{font-size:12.5px;color:#b9dcd6;border-top:1px solid rgba(255,255,255,.14);padding-top:6px;margin-top:4px}
+.kpi{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.kp{padding:13px 15px}.kp .l{font-size:12px;color:var(--mut)}.kp .v{font-size:22px;font-weight:700;letter-spacing:.01em;margin:3px 0 0;font-variant-numeric:tabular-nums}
+.kp .dl{font-size:12px;font-weight:600}.kp .n{font-size:11.5px;color:var(--mut);margin-top:2px}
+.up{color:var(--red)}.dn{color:var(--grn)}.flat{color:var(--mut)}
+.secttl{display:flex;align-items:baseline;gap:10px;margin:14px 0 8px}
+.secttl h3{margin:0;font-size:16px}.secttl.cl{margin-top:18px}.secttl.cl h2{font-size:17px}.secttl span{font-size:12px;color:var(--mut)}
+.board{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.bd{padding:7px 11px 8px;border-left:4px solid #c6d0d2;border-radius:9px}
+.bd.s2,.bd.s1{border-left-color:var(--red)}.bd.s-1,.bd.s-2{border-left-color:var(--grn)}
+.bd .r1{display:flex;justify-content:space-between;align-items:baseline;gap:6px}
+.bd .nm{font-weight:700;font-size:14px}.bd .cd{font-family:var(--mono);font-size:10.5px;color:var(--mut);margin-left:5px}
+.bd .px{font-size:12.5px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bd .r1>span:first-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.bd .r2{display:flex;gap:7px;align-items:flex-start;margin-top:3px}
+.bd .st{flex:none;display:inline-block;font-size:11px;font-weight:600;padding:0 7px;border-radius:9px;line-height:1.7;margin-top:1px}
+.st.p2,.st.p1{background:var(--red-s);color:var(--red)}.st.m1,.st.m2{background:var(--grn-s);color:var(--grn)}.st.n0{background:#eef2f3;color:var(--ink2)}
+.bd .nt{font-size:12px;color:var(--ink2);line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+/* 核心结论卡片 */
+.core{padding:20px 24px 16px;margin:0 0 14px;scroll-margin-top:14px}
+.core .ch{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.core .no{font-family:var(--mono);font-weight:700;font-size:13px;color:#fff;background:var(--deep);border-radius:6px;padding:2px 8px}
+.core .tg{font-size:12px;color:var(--teal2);background:var(--teal-s);border-radius:10px;padding:1px 9px}
+.core .gos{margin-left:auto;display:flex;gap:14px;flex-wrap:wrap}.core .go{font-size:12.5px;font-weight:600}
+.core h3{font-size:17px;line-height:1.55;margin:10px 0 12px;color:var(--ink)}
+.core .g2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:20px}
+.kk{font-size:11.5px;font-weight:700;color:var(--teal);letter-spacing:.08em;margin-bottom:4px}
+.core .g2 p{margin:0;font-size:14px;line-height:1.85;color:var(--ink2)}
+.imp{width:100%;border-collapse:collapse;margin:14px 0 4px;font-size:13px}
+.imp th{font-size:11.5px;color:var(--mut);font-weight:600;text-align:left;border-bottom:1px solid var(--line);padding:5px 8px}
+.imp td{border-bottom:1px solid var(--line2);padding:6px 8px;vertical-align:top;line-height:1.6}
+.imp td.n{white-space:nowrap;font-weight:600;width:96px}.imp td.s{white-space:nowrap;width:86px}
+.imp .st{font-size:11.5px;font-weight:600;padding:1px 8px;border-radius:9px}
+.cw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin-top:10px}
+.cw div{font-size:13px;line-height:1.7;padding:9px 12px;border-radius:8px;background:#f5f8f8;color:var(--ink2)}
+.cw div.rk{background:var(--red-s);color:#7d241f}
+.cw b{display:block;font-size:11.5px;letter-spacing:.06em;margin-bottom:2px}
+.core .mx{margin:10px 0 2px;display:flex;flex-wrap:wrap;gap:6px}.core .mx .chip{cursor:default}
+.core .src{font-size:12px;color:var(--mut);margin-top:10px}.core .src a{color:var(--mut);text-decoration:underline;text-decoration-color:#c5cfd1}
+.core .old{display:none}
+/* 条目一览 */
+.list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.li{display:flex;gap:10px;align-items:flex-start;padding:10px 13px;border-radius:10px;background:#fff;border:1px solid var(--line);color:var(--ink)}
+.li:hover{border-color:var(--teal);text-decoration:none}
+.li .sx{font-family:var(--mono);font-size:11px;color:var(--teal);background:var(--teal-s);border-radius:4px;padding:1px 6px;flex:none;margin-top:2px}
+.li .tt{font-size:13px;line-height:1.55}.li .tt small{display:block;color:var(--mut);font-size:11.5px;margin-top:2px}
+/* ---------- 正文条目 ---------- */
+.anchor{display:block;position:relative;top:-14px;visibility:hidden}
+.item{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 22px 14px;margin:0 0 14px;transition:box-shadow .3s,border-color .3s}
+.item.flash{border-color:var(--teal);box-shadow:0 0 0 3px rgba(14,107,102,.18)}
+.item .ih{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.item .rk{font-family:var(--mono);font-weight:700;font-size:12px;color:#fff;background:var(--teal);border-radius:5px;padding:1px 7px}
+.item .tg{font-size:12px;color:var(--teal2);background:var(--teal-s);border-radius:10px;padding:1px 9px}
+.item .age{font-size:11.5px;color:var(--mut);border:1px solid var(--line);border-radius:10px;padding:0 8px}
+.item .age.new{color:var(--red);border-color:#efc9c5}
+.item h3{font-size:16px;line-height:1.6;margin:9px 0 10px}
+.item .vd{background:#f4f9f8;border:1px solid #cfe3e0;border-left:4px solid var(--teal);border-radius:8px;padding:10px 14px;margin:0 0 12px}
+.item .vd p{margin:3px 0;font-size:13.5px;line-height:1.75}.item .vd p.c{font-weight:600;color:var(--ink)}
+.item .vd p.rk2{color:#8a2721;background:var(--red-s);border-radius:5px;padding:4px 9px;margin:6px 0}
+.item .vd p.x{font-size:13px;color:var(--ink2)}
+.item .fv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}
+.item .blk{margin:0}.item .kicker{font-size:11.5px;font-weight:700;color:var(--teal);letter-spacing:.08em;margin-bottom:3px}
+.item .blk ul{margin:0;padding-left:18px}.item .blk li{font-size:13.5px;line-height:1.8;color:var(--ink2);margin:0 0 5px}
+.item .mx{margin:10px 0 4px;display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:12px;border-radius:10px;padding:1px 9px;background:#eef2f3;color:var(--ink2)}
+.chip b{margin-right:4px}.chip.p1,.chip.p2{background:var(--red-s);color:var(--red)}.chip.m1,.chip.m2{background:var(--grn-s);color:var(--grn)}
+.item .srcs{font-size:12px;color:var(--mut);border-top:1px dashed var(--line);padding-top:8px;margin-top:8px}
+.item .srcs b{margin-right:8px;color:var(--ink2)}.item .srcs a{color:var(--mut);text-decoration:underline;text-decoration-color:#c5cfd1}
+/* ---------- 行情与日历 ---------- */
+.panel h4{font-size:14px;margin:18px 0 8px;color:var(--ink)}
+.tw{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:12px;padding:4px 6px}
+.tw table{width:100%;border-collapse:collapse;font-size:13px}
+.tw th{font-size:11.5px;color:var(--mut);font-weight:600;text-align:right;padding:8px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+.tw th:first-child{text-align:left}
+.tw td{padding:8px 10px;border-bottom:1px solid var(--line2);font-variant-numeric:tabular-nums}
+.tw tr:last-child td{border-bottom:0}
+.tw td.num{text-align:right}.tw td.nm{font-weight:600;white-space:nowrap}.tw .cd{font-family:var(--mono);font-size:10.5px;color:var(--mut);margin-left:6px;font-weight:400}
+.tw td.up{color:var(--red)}.tw td.dn{color:var(--grn)}
+.tw .sub{font-size:12px;color:var(--mut)}
+.mk2{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:16px;align-items:start}
+.panel p.sub,.panel .anncard p{font-size:13px;color:var(--ink2)}
+.anncard{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px}
+.anncard .rest{display:none}
+.usbar{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 10px}.usc{background:#fff;border:1px solid var(--line);border-radius:9px;padding:6px 12px;font-size:13px;display:flex;gap:8px}.usc .n{color:var(--ink2)}.usc .v{font-weight:600;font-variant-numeric:tabular-nums}.usc .v.up{color:var(--red)}.usc .v.dn{color:var(--grn)}
+.panel .hint .chip{font-size:11px}
+footer{font-size:12px;color:var(--mut);margin-top:26px;padding-top:12px;border-top:1px solid var(--line)}
+/* ---------- 窄屏 ---------- */
+@media(max-width:1480px){.bd .cd{display:none}.bd .px{font-size:12px}}
+@media(max-width:1180px){.board{grid-template-columns:repeat(2,minmax(0,1fr))}.mk2{grid-template-columns:1fr}}
+@media(max-width:900px){
+ .app{grid-template-columns:1fr}
+ .side{position:sticky;top:0;z-index:5;height:auto;max-width:100vw;flex-direction:row;align-items:center;gap:8px;padding:8px 12px;overflow-x:auto;border-right:0;border-bottom:1px solid var(--line)}
+ .brand{border:0;margin:0;padding:0}.brand div{display:none}.grp,.side .foot,.nav .subs,.nav a .ct{display:none!important}
+ .nav{display:flex;gap:4px}.nav a{white-space:nowrap;padding:6px 10px}
+ .main{padding:16px 16px 30px}.imp td.n{width:auto}.imp td.s{width:auto}.imp{font-size:12.5px}.top h1{font-size:19px}.core .g2,.cw,.item .fv,.list{grid-template-columns:1fr}.core{padding:16px}.item{padding:14px 15px}
+ .top .meta{text-align:left}.anchor{top:-64px}.core{scroll-margin-top:64px}
 }
-
-.sb td,.cov td,.rs td,.att td{white-space:normal;vertical-align:top;line-height:1.65}
-.sb th,.cov th,.rs th,.att th{text-align:left}
-.sb td.nm,.cov td.nm,.att td.nm{white-space:nowrap}
-.st{font-family:var(--mono);font-size:10.5px;padding:2px 7px;border-radius:2px;white-space:nowrap}
-.st.y{background:#fdeee9;color:#a1332a;font-weight:600}.st.n{background:#f0f3f4;color:#5f6c72}
-.st.q{background:var(--amber-soft);color:var(--amber)}
-.vd{background:#f7faf9;border:1px solid var(--teal);border-left:4px solid var(--teal);padding:11px 15px;margin:14px 0 4px}
-.vd .kicker{color:var(--teal)}
-.vd p{margin:4px 0;font-size:14px;line-height:1.7}.vd p.c{font-weight:600}
-.vd p.x{font-size:12.5px;color:#48555c}
-.vd p.rk2{font-size:13.5px;color:#a1332a;background:#fdf1f2;padding:4px 8px;margin:6px 0}
-.item .vd{margin:6px 0 10px}.item .blk{margin:8px 0}.item h3{margin:6px 0 4px}
-.brief{background:var(--panel);border:1px solid var(--rule);padding:12px 19px;margin:14px 0}
-.brief ul{margin:6px 0;padding-left:19px}.brief li{margin:6px 0;font-size:13px;line-height:1.7}
-.jd{font-weight:600}
-@media(max-width:720px){.sb table{min-width:900px}.rs table{min-width:820px}.cov table,.att table{min-width:640px}}
-</style></head><body><div class="wrap">
-
-<div class="masthead">
-  <div class="eyebrow">Daily Tracking · AI Supply Chain</div>
-  <h1>AI产业链信息追踪晨报<span>腾景科技 · 世运电路 · 源杰科技 · 天孚通信 · 中际旭创 · 新易盛 · Lumentum · Coherent</span></h1>
-  <div class="meta">
-    <span>报告日 <b>2026-12-03</b></span>
-    <span>覆盖窗口 <b>12月2日至12月3日</b></span>
-    <span>行情基准 <b>A股为12月2日完整收盘；美股为12月2日完整收盘（美股收盘对应北京时间12月3日 05:00）</b></span>
-    <span>研究截止 <b>北京时间12月3日07:35</b></span>
-  </div>
-</div>
-
-<p class="note">晨报。覆盖北京时间12月2日15:35至12月3日07:35：美股12月2日收盘、北美公司与政策消息、A股收盘后公告；两条重点专题，两条补录已标注。</p><h2><span class="num">§ 01</span>核心结论</h2>
-<p class="hint">按对产业链定价的影响权重排序。结论为分析人员观点，支撑证据见对应章节。</p>
-<div class="bl"><div class="blr"><span class="n">01</span><div class="bd"><div class="t">黄仁勋问询后续：总法律顾问已接受闭门问询，问询纪要未按期公布，司法部以证人身份传唤英伟达，商务部长12月17日作证。对中际旭创、新易盛维持负面。</div><div class="s">风险：调查未收敛，东南亚恢复发货可能晚于2027年2月许可期限。今晚23:00参院听证是黄仁勋首次公开作答，书面证词未贴出。</div><div class="s">来源：<a href="https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls" target="_blank">美国参议院银行委员会｜听证页：Protecting America's AI Advantage: Oversight of U.S. Export Controls</a> · <a href="https://www.click2houston.com/business/2026/12/02/nvidias-jensen-huang-faces-a-widening-probe-as-livid-lawmakers-demand-answers/" target="_blank">美联社（Click2Houston转载）｜黄仁勋面对扩大的调查，议员要求答复（美东12月2日12:19）</a></div></div><span class="k">地缘与宏观</span></div><div class="blr"><span class="n">02</span><div class="bd"><div class="t">美国对华AI产业链限制本期没有新规：远程算力规则在执行，芯片立法未出文本，301关税提案今日刊登联邦公报；中方无新回应。两家模块厂维持负面，其余中性。</div><div class="s">风险：国防授权法案若在12月18日休会前并入位置核验条款，海外交付多一道程序。源杰、天孚的设备材料准入未被触及。</div><div class="s">来源：<a href="https://www.federalregister.gov/api/v1/documents.json?conditions[agencies][]=industry-and-security-bureau&order=newest&per_page=8&fields[]=title&fields[]=publication_date&fields[]=type&fields[]=document_number" target="_blank">美国联邦公报接口｜工业与安全局文件列表（按日期倒序）</a> · <a href="https://public-inspection.federalregister.gov/2026-24549.pdf" target="_blank">美国联邦公报（公众查阅）｜USTR对华301调查拟议行动的决定（2026-24549，12月3日刊登）</a></div></div><span class="k">地缘与宏观</span></div><div class="blr"><span class="n">03</span><div class="bd"><div class="t">Lumentum首席执行官称2028财年每股收益目标可上调到40美元，光交换正在替代大客户的自有来源；换股折价收窄到15.21%。对Lumentum维持小幅正面。</div><div class="s">风险：其称有模块客户出于供应保障从中国供应转向Lumentum，中际旭创、新易盛北美份额分流的线索延续，证据不足以下调。</div><div class="s">来源：<a href="https://www.investing.com/news/transcripts/marvell-at-ubs-tech-conference-merger-case-for-ai-connectivity-93CH-5062400" target="_blank">Investing.com｜Marvell与Lumentum在瑞银科技大会的炉边谈话纪要（12月2日）</a></div></div><span class="k">公司与产业链</span></div><div class="blr"><span class="n">04</span><div class="bd"><div class="t">源杰科技说明会：未来两年需求能见度高、无砍单，扩产资金来自现金流与银行贷款，并已启动港股上市。对源杰科技维持正面。</div><div class="s">风险：港股发行规模与时间未披露，存在稀释；答复多为原则性表述，没有订单与设备到位的新数字。</div><div class="s">来源：<a href="https://roadshow.sseinfo.com/activityDetails/42809" target="_blank">上证路演中心｜源杰科技2026年第三季度业绩说明会问答（12月2日16:00至17:19）</a></div></div><span class="k">公司与产业链</span></div><div class="blr"><span class="n">05</span><div class="bd"><div class="t">彭博：Meta接近租用约375兆瓦谷歌TPU并另签规模相近的谷歌云协议。TPU外供扩大利好光交换链条，腾景科技、Lumentum、Coherent方向受益，评级不变。</div><div class="s">协议未签，对应2027年下半年至2028年订单。腾景科技补录：液晶方案光交换元件已批量、钒酸钇满产，估值约225倍，维持中性。</div><div class="s">来源：<a href="https://thenextweb.com/news/meta-google-tpu-crux-ai-blackstone-lease-bloomberg" target="_blank">The Next Web（转述彭博）｜Meta接近达成两笔谷歌TPU算力协议（12月2日）</a> · <a href="https://np-cnotice-stock.eastmoney.com/api/content/ann?art_code=AN202609301830047178&client_source=web&page_index=1" target="_blank">腾景科技｜投资者关系活动记录（2026-008，9月30日披露）</a></div></div><span class="k">技术迭代</span></div></div>
-
-
-<h2><span class="num">§ 02</span>技术迭代</h2><p class="hint">大模型、GPU/TPU与自研芯片、存储、光互联与封装：从技术验证到生产采用，判断对八家标的价值量和竞争位置的影响。</p>
-<article class="item">
-  <div class="ih"><span class="rk">1</span><span class="tg">自研芯片</span><span class="age new">本期新增</span></div>
-  <h3>彭博：Meta接近达成两笔谷歌TPU算力协议，其中向Crux AI租用约375兆瓦、为期五年，另一笔来自谷歌云、规模相近，各值数百亿美元；谷歌同日宣布170亿美元佐治亚州园区</h3>
-  <div class="vd"><p class="c"><b>研判：</b>对八家均为中性，维持。方向上利好腾景科技、Lumentum、Coherent的光交换业务和中际旭创、新易盛的模块，对应2027年下半年至2028年订单；协议未签，不上调。不触发资本开支预警。</p><p class="rk2"><b>风险提示：</b>协议仍在谈判，媒体称条款可能变化；Crux依赖290亿美元银行贷款，若新型云服务商融资收紧，TPU外供的落地时间可能推迟。</p><p class="x"><b>下一验证点：</b>Meta或谷歌的正式公告；1月底Meta财报的资本开支与租赁承诺；谷歌TPU集群的光交换配置披露。</p></div>
-  <div class="blk"><div class="kicker">关键事实</div><ul><li>The Next Web 12月2日转述彭博：Meta接近与Crux AI达成约375兆瓦谷歌TPU的五年期租约，Crux为黑石与Alphabet支持的合资公司，明年计划出租500兆瓦；另一笔规模相近的谷歌云协议也接近达成。条款仍在谈判，可能变化。</li><li>同一报道：两笔协议各值“数百亿美元”；Crux已请银行把贷款由220亿美元提高到290亿美元。谷歌官方博客12月2日：在佐治亚州哥伦比亚县投资170亿美元建设数据中心园区。</li></ul></div>
-  <div class="blk view"><div class="kicker">分析</div><ul><li>TPU对外供货由谷歌自用扩展到Meta这样的头部买家，TPU集群规模上调。谷歌的网络架构使用光交换，Lumentum 12月2日称其光交换目前只有一家大客户并在替代该客户的自有来源，两条信息指向同一条链。</li><li>到八家的传导：TPU集群扩建带动光交换整机，再到腾景科技的准直器与钒酸钇晶体、Lumentum与Coherent的整机；可插拔模块同步受益。协议未签、无光互联配置披露，影响的是2027年下半年至2028年的订单。</li></ul></div>
+@media(max-width:560px){.board{grid-template-columns:1fr}.bd .r1{flex-wrap:wrap}.hero{padding:13px 15px}.hero h2{font-size:16.5px}.hero .pts{grid-template-columns:1fr}}
+@media print{.side{display:none}.app{display:block}body.tabs .panel{display:block!important}.core,.item{break-inside:avoid}}
+</style></head><body><div class="app"><aside class="side"><div class="brand"><span class="lg">AI</span><div><b>AI产业链信息追踪</b><span>八家核心标的 · 午后报</span></div></div><div class="grp">概览</div><div class="nav"><a href="#p-s01" data-p="p-s01"><svg viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>今日总览</a></div><div class="grp">正文</div><div class="nav"><a href="#p-s02" data-p="p-s02"><svg viewBox="0 0 24 24"><path d="M4 17l6-6 4 4 6-8"/></svg>技术迭代<span class="ct">2</span></a><div class="subs" data-p="p-s02"><a href="#ev-CSCO_UBS_SCALE_OUT_OPTICS_COMMODITY_EIGHTH_SUPPLIER_PUMP_LASER_BACKFILL_20261201"><span class="d "></span>思科：光模块竞争（补录）</a><a href="#ev-STM_ACQUIRES_PICADVANCED_SIPH_OPTICAL_ENGINE_ONE_STOP_20261203"><span class="d "></span>意法半导体收购硅光团队</a></div><a href="#p-s03" data-p="p-s03"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zM2 12h20M12 2c3 3 3 17 0 20M12 2c-3 3-3 17 0 20"/></svg>地缘政治与宏观<span class="ct">4</span></a><div class="subs" data-p="p-s03"><a href="#ev-NVDA_SENATE_STATEMENT_TETER_9H_CONTRADICTS_HUANG_20261203"><span class="d m"></span>黄仁勋参院陈述（重点）</a><a href="#ev-ZANKORE_3P1B_NVDA_BACKSTOP_LOAN_STALLS_BIS_CLEARANCE_20261203"><span class="d m"></span>印尼算力贷款停滞</a><a href="#ev-CN_MARGIN_DEC2_NET_BUY_9P90_DEC3_MODULE_PULLBACK_20261203"><span class="d "></span>融资数据与今日盘面</a><a href="#ev-FOREIGN_BROKERS_2027_ASHARE_OUTLOOK_GS_CUTS_TECH_HARDWARE_20261203"><span class="d "></span>外资机构A股展望</a></div><a href="#p-s04" data-p="p-s04"><svg viewBox="0 0 24 24"><path d="M3 21V7l9-4 9 4v14M9 21v-6h6v6"/></svg>公司与产业链<span class="ct">1</span></a><div class="subs" data-p="p-s04"><a href="#ev-SHENGYI_Q3_BRIEFINGS_CCL_TIGHT_1P6T_MODULE_PCB_BREAKTHROUGH_20261203"><span class="d "></span>生益系说明会：覆铜板与1.6T</a></div></div><div class="grp">数据</div><div class="nav"><a href="#p-s05" data-p="p-s05"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg>盘面与公告</a><a href="#p-s06" data-p="p-s06"><svg viewBox="0 0 24 24"><path d="M4 5h16v16H4zM4 9h16M9 3v4M15 3v4"/></svg>关键事件日历</a></div><div class="foot">报告日 <b>2026-12-03</b><br>研究截止 <b>北京时间12月3日16:00</b><br>行情 A股为12月3日完整收盘；美股为12月2日完整收盘<br>上一期：<a href="20261203_AI产业链信息追踪晨报.html">12月3日晨报</a></div></aside><main class="main"><div class="top"><div><div class="crumb">AI产业链信息追踪 / 2026年12月3日</div><h1>AI产业链信息追踪午后报</h1></div><div class="meta">研究截止 <b>北京时间12月3日16:00</b><br>覆盖窗口 12月3日07:35至16:00</div></div><p class="edn">午后报。覆盖北京时间12月3日07:35至16:00：A股收盘、说明会与互动平台、部委发布、亚洲时段海外消息；一条重点专题，一条补录已标注。</p><section class="panel" id="p-s01"><div class="ov"><div class="hero"><div class="k">本期核心要闻概况</div><h2>黄仁勋参院书面陈述公布并增设合规架构，总法律顾问九小时问询被指与其矛盾；英伟达兜底的31亿美元印尼算力贷款停滞</h2><ul class="pts"><li><a href="#core-1"><span class="i">01</span><span class="t">黄仁勋书面陈述未提恢复东南亚发货，法律顾问证词被指矛盾</span></a></li><li><a href="#core-2"><span class="i">02</span><span class="t">英伟达兜底的31亿美元印尼算力贷款卡在美国商务部放行</span></a></li><li><a href="#core-3"><span class="i">03</span><span class="t">生益系说明会：覆铜板供不应求，1.6T光模块用板取得突破</span></a></li><li><a href="#core-4"><span class="i">04</span><span class="t">思科：云厂商光模块已是标准品，自称第八家供应商（补录）</span></a></li><li><a href="#core-5"><span class="i">05</span><span class="t">意法半导体收购PICadvanced，做光引擎一站式供应</span></a></li></ul><p class="rt">评级：中际旭创、新易盛维持东南亚主线负面；源杰科技正面，天孚通信、Lumentum小幅正面；其余中性。本期八家均不调整。</p></div></div><div class="secttl"><h3>八家研判看板</h3><span>重点关注四家在前；颜色按A股口径，红为正面、绿为负面</span></div><div class="board"><div class="card bd s0"><div class="r1"><span><span class="nm">腾景科技</span><span class="cd">688195.SH</span></span><span class="px">127.75元，+0.13%</span></div><div class="r2"><span class="st n0">中性</span><div class="nt" title="无新公告；明日临时股东会表决期权激励">无新公告；明日临时股东会表决期权激励</div></div></div><div class="card bd s0"><div class="r1"><span><span class="nm">世运电路</span><span class="cd">603920.SH</span></span><span class="px">39.63元，-3.01%</span></div><div class="r2"><span class="st n0">中性</span><div class="nt" title="覆铜板涨价延续，1.6T用板进度落后同业">覆铜板涨价延续，1.6T用板进度落后同业</div></div></div><div class="card bd s1"><div class="r1"><span><span class="nm">源杰科技</span><span class="cd">688498.SH</span></span><span class="px">821.03元，+1.41%</span></div><div class="r2"><span class="st p1">正面</span><div class="nt" title="无新公告；硅光扩产对连续波光源需求同向">无新公告；硅光扩产对连续波光源需求同向</div></div></div><div class="card bd s1"><div class="r1"><span><span class="nm">天孚通信</span><span class="cd">300394.SZ</span></span><span class="px">158.46元，+1.77%</span></div><div class="r2"><span class="st p1">小幅正面</span><div class="nt" title="今日股东会，决议未披露；光引擎竞争者增加">今日股东会，决议未披露；光引擎竞争者增加</div></div></div><div class="card bd s-1"><div class="r1"><span><span class="nm">中际旭创</span><span class="cd">300308.SZ</span></span><span class="px">484.13元，-2.12%</span></div><div class="r2"><span class="st m1">东南亚主线负面</span><div class="nt" title="东南亚融资受阻延续；成熟产品竞争加剧">东南亚融资受阻延续；成熟产品竞争加剧</div></div></div><div class="card bd s-1"><div class="r1"><span><span class="nm">新易盛</span><span class="cd">300502.SZ</span></span><span class="px">214.14元，-3.53%</span></div><div class="r2"><span class="st m1">东南亚主线负面</span><div class="nt" title="同上；融资余额占流通市值4.13%">同上；融资余额占流通市值4.13%</div></div></div><div class="card bd s1"><div class="r1"><span><span class="nm">Lumentum</span><span class="cd">LITE.O</span></span><span class="px">587.32美元，+1.20%</span></div><div class="r2"><span class="st p1">小幅正面</span><div class="nt" title="无新申报；泵浦激光器偏紧到2027年年中">无新申报；泵浦激光器偏紧到2027年年中</div></div></div><div class="card bd s0"><div class="r1"><span><span class="nm">Coherent</span><span class="cd">COHR.N</span></span><span class="px">260.64美元，-1.96%</span></div><div class="r2"><span class="st n0">中性</span><div class="nt" title="无公司新闻；泵浦激光器偏紧同向">无公司新闻；泵浦激光器偏紧同向</div></div></div></div><div class="secttl cl"><h2><span class="num">§ 01</span>核心结论</h2><span>按对八家标的的影响排序；每条可跳到正文</span></div><section class="card core" id="core-1"><div class="ch"><span class="no">01</span><span class="tg">地缘与宏观 · 重点专题</span><span class="gos"><a class="go" href="#ev-NVDA_SENATE_STATEMENT_TETER_9H_CONTRADICTS_HUANG_20261203">查看正文 §03-1 →</a></span></div><h3>黄仁勋参院书面陈述公布：认错并增设合规架构，全文未提恢复东南亚发货；总法律顾问九小时问询被指与其证词矛盾。对中际旭创、新易盛维持负面。</h3><div class="g2"><div><div class="kk">发生了什么</div><p>参议院银行委员会12月2日晚（美东）贴出黄仁勋书面陈述：称英伟达没有向其认为在转运芯片的客户出售受限芯片，他不认为Megaspeed在向中国转运；承认此前没有看清公司的地缘位置，增设首席合规官、全球情报副总裁和董事会国家安全与出口管制监督委员会。路透与美联社称，总法律顾问Teter闭门问询历时九小时，两党议员称其答复与黄仁勋多处矛盾。听证于北京时间今晚23:00举行，下周还有众院情报委员会涉密简报，12月17日问询商务部长。</p></div><div><div class="kk">我们的判断</div><p>我们认为陈述的取向是认错和补合规，而不是为恢复发货争取空间：全文没有提到东南亚四国停运、许可申请或时间表。新设的合规官和董事会委员会会让每笔海外发货多一层内部审查，叠加两人证词需要核对、调查延伸到12月17日以后，面向中国客户的东南亚集群提货大概率晚于2027年2月17日的许可期限，影响中际旭创、新易盛2027年上半年的这部分订单。北美云厂商的采购不在调查范围内，不触发资本开支预警。与上期相比，判断维持、幅度不变。</p></div></div><div class="cw"><div><b>下一验证点</b>今晚23:00听证问答：是否谈到东南亚恢复发货条件、是否承诺支持位置核验立法；两份问询纪要；下周涉密简报；12月17日卢特尼克问询。</div><div class="rk"><b>风险与反向条件</b>合规加码与调查延续使恢复发货晚于许可期限。判断不成立的条件：黄仁勋在听证上给出恢复发货的条件或时间，或英伟达宣布恢复发货。</div></div><div class="mx"><span class="chip m1" title="东南亚集群提货后移到2027年二季度以后；维持，幅度不变"><b>中际旭创</b>负面</span><span class="chip m1" title="同上；维持"><b>新易盛</b>负面</span></div><div class="src">来源：<a href="https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf" target="_blank" rel="noopener">美国参议院银行委员会｜黄仁勋书面陈述（2026年12月3日听证）</a> · <a href="https://www.aljazeera.com/economy/2026/12/3/nvidias-top-lawyer-contradicted-ceo-huang-in-testimony-us-lawmakers-say" target="_blank" rel="noopener">路透、美联社（半岛电视台刊发）｜议员称英伟达总法律顾问的证词与黄仁勋矛盾（12月3日）</a></div><p class="old">风险：英伟达内部审查加严、调查延伸到12月17日以后，东南亚恢复发货或晚于2027年2月许可期限。今晚23:00听证问答待下一期。</p></section><section class="card core" id="core-2"><div class="ch"><span class="no">02</span><span class="tg">地缘与宏观</span><span class="gos"><a class="go" href="#ev-ZANKORE_3P1B_NVDA_BACKSTOP_LOAN_STALLS_BIS_CLEARANCE_20261203">查看正文 §03-2 →</a></span></div><h3>彭博：英伟达兜底的31亿美元印尼算力贷款分销停滞，牵头行须先取得美国商务部放行。东南亚机房融资冻结扩大到非中国客户项目，两家模块厂维持负面。</h3><div class="g2"><div><div class="kk">发生了什么</div><p>彭博12月3日报道，印尼AI基础设施公司Zankore的31亿美元贷款原定10月底前完成银团分销，至今没有完成。贷款用于购买英伟达GPU，算力供美国金融科技公司使用；英伟达承诺以六年期合同回购最多100兆瓦未售出的算力。转述稿称卡点有三：牵头行须先取得美国商务部工业与安全局放行，英伟达回购条款未定稿，借款人未确认财务模型；贷款为五年期、SOFR加330个基点，承销行包括花旗、ING、大华银行等。</p></div><div><div class="kk">我们的判断</div><p>我们认为这条消息把东南亚主线的受影响范围扩大了一步：11月26日记录的融资冻结集中在中国云厂商的海外项目，这一笔的终端客户是美国公司、又有英伟达兜底，仍然卡在出口许可上。融资不到位则GPU不下单，配套光模块提货同步推迟，影响的是中际旭创、新易盛2027年上半年在东南亚的订单；东南亚在两家收入中的占比没有披露，幅度仍有上限。北美本土项目融资不受这条规则约束，不触发资本开支预警。与上期相比，方向维持，范围略有扩大。</p></div></div><div class="cw"><div><b>下一验证点</b>该笔贷款是否在年内完成分销；美国商务部是否发布东南亚许可指引或个案放行；2027年2月17日许可期限前有无运营商公开获批。</div><div class="rk"><b>风险与反向条件</b>放行迟迟不出，东南亚新增集群整体后移。判断不成立的条件：商务部给出个案许可、银团年内完成分销，或英伟达恢复对印尼发货。</div></div><div class="mx"><span class="chip m1" title="东南亚项目提货后移的范围扩大到非中国客户项目，影响2027年上半年；维持"><b>中际旭创</b>负面</span><span class="chip m1" title="同上；维持"><b>新易盛</b>负面</span></div><div class="src">来源：<a href="https://www.bloomberg.com/news/articles/2026-12-03/ai-chip-loan-worth-3-1-billion-stalls-despite-nvidia-backstop" target="_blank" rel="noopener">彭博｜31亿美元AI芯片贷款在英伟达兜底下仍停滞（12月3日；原文未打开，经转述稿读取）</a> · <a href="https://www.el-fondo.com/en/news/nvidia-backed-31-billion-chip-loan-stalls-in-asia" target="_blank" rel="noopener">El Fondo（转述）｜英伟达支持的31亿美元芯片贷款在亚洲停滞（12月3日）</a></div><p class="old">风险：个案放行迟迟不出，东南亚新增集群的融资与设备采购整体后移，影响2027年上半年提货。银行与利差细节只见于转述稿。</p></section><section class="card core" id="core-3"><div class="ch"><span class="no">03</span><span class="tg">公司与产业链</span><span class="gos"><a class="go" href="#ev-SHENGYI_Q3_BRIEFINGS_CCL_TIGHT_1P6T_MODULE_PCB_BREAKTHROUGH_20261203">查看正文 §04-1 →</a></span></div><h3>生益科技、生益电子说明会：覆铜板供不应求并继续涨价，1.6T光模块用板取得突破、1.6T交换机用板订单增长。对世运电路维持中性，成本压力未解。</h3><div class="g2"><div><div class="kk">发生了什么</div><p>12月3日两场说明会。生益科技称覆铜板产能供不应求、原材料价格大幅提升，有限产能聚焦高价值订单，取得光模块、AI服务器等国际大客户的认证及订单突破，前三季度归母净利润67.27亿元、增长175.36%；泰国一期40万张产能10月投产。生益电子称2026年下半年1.6T光模块产品获得突破性进展，1.6T高端交换机产品订单稳步增长，三季度毛利率36.65%；东莞AI计算HDI基地争取提前投用，吉安项目第二阶段提前到年底试产。</p></div><div><div class="kk">我们的判断</div><p>我们认为这组答复对世运电路是一把尺子：上游覆铜板龙头在提价并挑订单，材料成本在2027年上半年难以回落；同业已在1.6T光模块用板和交换机用板上拿到进展并提前扩产，世运电路在这两类产品上仍只有技术布局。公司8月的调价修复了部分利润，但前三季度利润下降48.78%，传导并不充分。对中际旭创、新易盛，高端用板订单增长和扩产提前，是1.6T在2027年放量的上游旁证。不触发资本开支预警。与上期相比，世运电路维持中性，不下调，因为没有公司层面的新负面。</p></div></div><div class="cw"><div><b>下一验证点</b>世运电路2026年年报毛利率与算力相关收入拆分；生益电子吉安第二阶段是否在年底试产；覆铜板2027年一季度报价。</div><div class="rk"><b>风险与反向条件</b>覆铜板继续涨价、世运电路四季度毛利率环比下降。判断不成立的条件：世运电路披露光模块或交换机用板量产订单，或覆铜板价格回落。</div></div><div class="mx"><span class="chip n0">八家标的均为中性</span></div><div class="src">来源：<a href="https://roadshow.sseinfo.com/activityDetails/42871" target="_blank" rel="noopener">上证路演中心｜生益科技2026年第三季度业绩说明会问答（12月3日10:00至11:18）</a> · <a href="https://roadshow.sseinfo.com/activityDetails/42880" target="_blank" rel="noopener">上证路演中心｜生益电子2026年第三季度业绩说明会问答（12月3日11:00至12:07）</a></div><p class="old">风险：材料涨价延续，世运电路2027年上半年毛利率修复可能慢于预期，高端用板进度落后同业。对中际旭创、新易盛是1.6T放量的旁证。</p></section><section class="card core" id="core-4"><div class="ch"><span class="no">04</span><span class="tg">技术迭代</span><span class="gos"><a class="go" href="#ev-CSCO_UBS_SCALE_OUT_OPTICS_COMMODITY_EIGHTH_SUPPLIER_PUMP_LASER_BACKFILL_20261201">查看正文 §02-1 →</a></span></div><h3>思科在瑞银大会称云厂商数据中心光模块已是标准品，自己在一次投标中只是“第八家供应商”，并愿以低毛利换规模。八家评级不变，模块厂毛利率有风险。（补录）</h3><div class="g2"><div><div class="kk">发生了什么</div><p>思科光系统与光学业务负责人Bill Gartner在12月1日瑞银科技大会上称，横向扩展用的光模块是标准品，在一家超大规模客户的投标中思科“会是他们的第八家供应商”；思科正从看毛利率转向看营业利润率，超大规模客户的光模块业务拉低毛利率但增厚营业利润率。供给方面，泵浦激光器有阶段性短缺、无源器件偏紧，预计2027年年中缓解；相干可插拔800G今年起量，1.6T更可能在2028年。纪要发布于12月1日，本期补录。</p></div><div><div class="kk">我们的判断</div><p>我们认为这是需求之外的另一条线索：竞争。一家云厂商有八家合格的光模块供应商，系统厂商又愿意以低毛利参与，800G等成熟产品在2027年的价格压力会大于往年。中际旭创、新易盛的毛利率将更多取决于1.6T和硅光产品的占比，影响的是2027年订单的盈利质量而不是数量。上游的泵浦激光器与无源器件偏紧到2027年年中，对Lumentum、Coherent、天孚通信和腾景科技是需求确认。不触发资本开支预警。与上期相比，八家评级维持，新增模块厂毛利率的风险提示。</p></div></div><div class="cw"><div><b>下一验证点</b>中际旭创、新易盛2026年年报的毛利率与1.6T占比；12月10日Ciena业绩对可插拔相干产品的说法；思科2月财报的光学订单。</div><div class="rk"><b>风险与反向条件</b>低毛利竞争者增多，模块厂毛利率下行。判断不成立的条件：两家模块厂年报毛利率同比继续上升，且800G价格降幅不超过往年。</div></div><div class="mx"><span class="chip n0">八家标的均为中性</span></div><div class="src">来源：<a href="https://www.investing.com/news/transcripts/cisco-at-ubs-technology-conference-ai-demand-reshapes-optics-strategy-93CH-5059816" target="_blank" rel="noopener">Investing.com｜思科在瑞银科技大会的发言纪要（12月1日）</a></div><p class="old">风险：成熟速率产品2027年降价幅度可能大于往年，中际旭创、新易盛毛利率承压。泵浦激光器短缺到2027年年中，对Lumentum、Coherent同向。</p></section><section class="card core" id="core-5"><div class="ch"><span class="no">05</span><span class="tg">技术迭代</span><span class="gos"><a class="go" href="#ev-STM_ACQUIRES_PICADVANCED_SIPH_OPTICAL_ENGINE_ONE_STOP_20261203">查看正文 §02-2 →</a></span></div><h3>意法半导体收购葡萄牙光子设计公司PICadvanced，称将成为光引擎“一站式”供应方，覆盖可插拔、NPO与CPO。八家评级不变，影响最早在2028年。</h3><div class="g2"><div><div class="kk">发生了什么</div><p>意法半导体12月3日新闻稿：已同意收购PICadvanced，金额未披露，预计2026年底前完成。后者2014年成立，从事光子与电芯片设计、光学封装、光电验证和样机。意法称交易补上设计支持、光学实验室和快速样机能力，客户可选择从纯代工到完整定制芯片的合作方式；硅光平台PIC100与B55X在法国克罗勒300毫米产线制造，目标市场为数据中心可插拔光模块、近封装光学和共封装光学。</p></div><div><div class="kk">我们的判断</div><p>我们认为这笔交易的看点在产业链位置的移动：硅光代工厂向下游延伸到光引擎的设计与封装验证，NPO与CPO光引擎的供给方多了一家有300毫米产能的厂商。对天孚通信，光引擎封装环节的竞争者增加；对源杰科技、Lumentum、Coherent，硅光光引擎需要外置连续波光源，硅光产能扩大对激光器需求同向。新闻稿没有客户、产能和收入目标，按认证周期推算，落到订单最早在2028年，不影响2027年订单，也不触发资本开支预警。与上期相比，八家评级维持。</p></div></div><div class="cw"><div><b>下一验证点</b>交易是否在年底前完成；意法1月财报对硅光收入与客户的披露；2027年3月OFC上的NPO与CPO光引擎演示。</div><div class="rk"><b>风险与反向条件</b>意法以整体方案拿到云厂商光引擎定点，分流天孚通信2028年份额。判断不成立的条件：交易未完成，或意法硅光仍停留在代工模式。</div></div><div class="mx"><span class="chip n0">八家标的均为中性</span></div><div class="src">来源：<a href="https://www.globenewswire.com/news-release/2026/12/03/3414474/0/en/stmicroelectronics-to-expand-silicon-photonics-design-and-development-capabilities-with-the-acquisition-of-picadvanced.html" target="_blank" rel="noopener">意法半导体｜收购PICadvanced以扩展硅光设计与开发能力（新闻稿，美东12月3日02:00）</a></div><p class="old">光引擎环节供给方增加，天孚通信面对的竞争多一家；硅光扩产对源杰科技等的连续波光源需求同向。新闻稿没有客户与产能数字。</p></section><div class="secttl"><h3>本期全部条目</h3><span>点击跳转到正文</span></div><div class="list"><a class="li" href="#ev-CSCO_UBS_SCALE_OUT_OPTICS_COMMODITY_EIGHTH_SUPPLIER_PUMP_LASER_BACKFILL_20261201"><span class="sx">§02-1</span><span class="tt">思科：光模块竞争（补录）<small>可插拔光模块 · 本期补录</small></span></a><a class="li" href="#ev-STM_ACQUIRES_PICADVANCED_SIPH_OPTICAL_ENGINE_ONE_STOP_20261203"><span class="sx">§02-2</span><span class="tt">意法半导体收购硅光团队<small>硅光与光引擎 · 本期新增</small></span></a><a class="li" href="#ev-NVDA_SENATE_STATEMENT_TETER_9H_CONTRADICTS_HUANG_20261203"><span class="sx">§03-1</span><span class="tt">黄仁勋参院陈述（重点）<small>出口管制 · 重点专题 · 存量主线 · 本期更新</small></span></a><a class="li" href="#ev-ZANKORE_3P1B_NVDA_BACKSTOP_LOAN_STALLS_BIS_CLEARANCE_20261203"><span class="sx">§03-2</span><span class="tt">印尼算力贷款停滞<small>资本开支融资 · 存量主线 · 本期更新</small></span></a><a class="li" href="#ev-CN_MARGIN_DEC2_NET_BUY_9P90_DEC3_MODULE_PULLBACK_20261203"><span class="sx">§03-3</span><span class="tt">融资数据与今日盘面<small>A股资金面 · 存量主线 · 本期更新</small></span></a><a class="li" href="#ev-FOREIGN_BROKERS_2027_ASHARE_OUTLOOK_GS_CUTS_TECH_HARDWARE_20261203"><span class="sx">§03-4</span><span class="tt">外资机构A股展望<small>估值与配置 · 本期新增</small></span></a><a class="li" href="#ev-SHENGYI_Q3_BRIEFINGS_CCL_TIGHT_1P6T_MODULE_PCB_BREAKTHROUGH_20261203"><span class="sx">§04-1</span><span class="tt">生益系说明会：覆铜板与1.6T<small>线路板与覆铜板 · 本期新增</small></span></a></div></section><section class="panel" id="p-s02"><h2><span class="num">§ 02</span>技术迭代</h2><p class="hint">大模型、GPU/TPU与自研芯片、存储、光互联与封装：从技术验证到生产采用，判断对八家标的价值量和竞争位置的影响。</p>
+<span class="anchor" id="ev-CSCO_UBS_SCALE_OUT_OPTICS_COMMODITY_EIGHTH_SUPPLIER_PUMP_LASER_BACKFILL_20261201"></span><article class="item">
+  <div class="ih"><span class="rk">1</span><span class="tg">可插拔光模块</span><span class="age new">本期补录</span></div>
+  <h3>思科瑞银大会（补录）：称云厂商的数据中心光模块已是标准品，在一次投标中思科只是“第八家供应商”；泵浦激光器阶段性短缺预计到2027年年中缓解</h3>
+  <div class="vd"><p class="c"><b>研判：</b>对八家均为中性，维持。标准品光模块竞争加剧是中际旭创、新易盛2027年毛利率的风险线索；泵浦激光器与无源器件偏紧对Lumentum、Coherent、天孚通信同向。</p><p class="rk2"><b>风险提示：</b>思科等系统厂商以低毛利切入云厂商光模块，800G等成熟产品2027年的降价幅度可能大于往年，中际旭创、新易盛毛利率承压。</p><p class="x"><b>下一验证点：</b>中际旭创、新易盛2026年年报的毛利率与1.6T占比；12月10日Ciena业绩；思科2月财报的光学订单。</p></div>
+  <div class="fv"><div class="blk"><div class="kicker">关键事实</div><ul><li>思科光系统与光学业务负责人Bill Gartner在12月1日瑞银大会上称，横向扩展用的光模块是标准品，在一家超大规模客户的投标中，“我们会是他们的第八家供应商”。</li><li>他称思科正从看毛利率转向看营业利润率：超大规模客户的光模块业务拉低毛利率但增厚营业利润率，并举例每月100万只光模块的订单不需要增加人手。</li><li>供给方面，泵浦激光器有阶段性短缺、无源器件偏紧，属“每周变化的热点”，预计2027年年中缓解；相干可插拔800G今年起量，1.6T“更可能在2028年”。</li></ul></div><div class="blk view"><div class="kicker">分析</div><ul><li>一家客户有八家合格供应商，思科又愿意以低毛利换规模，成熟速率光模块的价格竞争在2027年会加剧。中际旭创、新易盛靠1.6T与硅光的代际领先对冲，标准品毛利率有压力。</li><li>泵浦激光器和无源器件偏紧到2027年年中，对Lumentum、Coherent的激光器和天孚通信、腾景科技的无源器件是需求确认。纪要里的1.6T指相干长距产品，与数据中心内的1.6T不是一回事。</li></ul></div></div>
   <div class="mx"><span class="chip n0">八家标的均为中性</span></div>
-  <div class="srcs"><b>来源</b><a href="https://thenextweb.com/news/meta-google-tpu-crux-ai-blackstone-lease-bloomberg" target="_blank">The Next Web（转述彭博）｜Meta接近达成两笔谷歌TPU算力协议（12月2日）</a> · <a href="https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/" target="_blank">谷歌官方博客｜佐治亚州哥伦比亚县数据中心园区（12月2日）</a></div>
+  <div class="srcs"><b>来源</b><a href="https://www.investing.com/news/transcripts/cisco-at-ubs-technology-conference-ai-demand-reshapes-optics-strategy-93CH-5059816" target="_blank">Investing.com｜思科在瑞银科技大会的发言纪要（12月1日）</a></div>
 </article>
-<article class="item">
-  <div class="ih"><span class="rk">2</span><span class="tg">光芯片与磷化铟</span><span class="age new">本期新增</span></div>
-  <h3>磷化铟衬底供应商AXT：数据中心需求较2025年基数至少增长10倍，客户处于配给状态，2027年继续提价；出口许可周期约九个月，但获批数量在增加</h3>
-  <div class="vd"><p class="c"><b>研判：</b>对八家均为中性，维持。上游确认激光器需求持续到2027至2028年，利好源杰科技、Lumentum、Coherent的价格与订单；衬底2027年继续提价压缩部分毛利，不上调。</p><p class="rk2"><b>风险提示：</b>衬底2027年继续提价且处于配给，源杰科技、Lumentum、Coherent的材料成本上升；若出口许可再度收紧，两家美股公司的磷化铟产能爬坡将受限。</p><p class="x"><b>下一验证点：</b>Coherent 12月止季的磷化铟自产进度；源杰科技四季度毛利率；AXT下一季度业绩与许可获批情况。</p></div>
-  <div class="blk"><div class="kicker">关键事实</div><ul><li>AXT业务发展副总裁Bettles在瑞银科技大会（12月2日）称：数据中心横向扩展的磷化铟衬底需求较2025年基数“至少增长10倍”，客户处于配给状态，不认为存在明显的重复下单；机柜内光互联的订单预计2028年前后开始。</li><li>同场：2026年按晶圆计产能已翻倍以上，2027年再翻倍；自2025年2月起从中国出口磷化铟需逐单许可，周期约九个月，获批数量和批量在增加。预计按客户价格路线图在2027年继续提价；第三季度毛利率56.1%。</li><li>源杰科技12月2日说明会：原材料供应正常，核心原材料有多家供应商；同时提示若供应紧张或价格大幅波动，可能影响生产经营与成本。</li></ul></div>
-  <div class="blk view"><div class="kicker">分析</div><ul><li>衬底配给和涨价意味着激光器芯片的产出上限由上游决定，能拿到衬底的厂商维持高价和高毛利。源杰科技在国内采购不受出口许可约束，供给有保障，但衬底涨价会抬高成本。</li><li>Lumentum、Coherent在境外用衬底要经过九个月的许可周期，是两家产能爬坡的现实约束；许可获批增多是缓和信号。AXT称机柜内光互联订单在2028年前后，与共封装光学的放量时间一致。</li></ul></div>
+<span class="anchor" id="ev-STM_ACQUIRES_PICADVANCED_SIPH_OPTICAL_ENGINE_ONE_STOP_20261203"></span><article class="item">
+  <div class="ih"><span class="rk">2</span><span class="tg">硅光与光引擎</span><span class="age new">本期新增</span></div>
+  <h3>意法半导体收购葡萄牙光子设计公司PICadvanced，称将成为光引擎“一站式”供应方，覆盖可插拔、NPO与CPO</h3>
+  <div class="vd"><p class="c"><b>研判：</b>对八家均为中性，维持。硅光光引擎的供给方增加，天孚通信面对的竞争、三家激光器公司的需求各多一条线索；无客户与产能数字，影响最早在2028年。</p><p class="rk2"><b>风险提示：</b>意法若以设计、代工加封装的整体方案拿到云厂商NPO或CPO定点，天孚通信2028年的光引擎份额存在被分流的可能。</p><p class="x"><b>下一验证点：</b>交易是否在年底前完成；意法1月财报对硅光收入与客户的披露；2027年3月OFC上的光引擎演示。</p></div>
+  <div class="fv"><div class="blk"><div class="kicker">关键事实</div><ul><li>意法半导体12月3日新闻稿（美东02:00）：已同意收购PICadvanced，金额未披露，预计2026年底前完成。后者2014年成立，从事光子与电芯片设计、光学封装、光电验证和样机。</li><li>新闻稿称交易补上设计支持、光学实验室和快速样机能力，客户可选择从纯代工到完整定制芯片的合作方式；硅光平台为PIC100与B55X，在法国克罗勒300毫米产线制造。</li><li>新闻稿列明目标市场为AI基础设施与数据中心的可插拔光模块、近封装光学（NPO）和共封装光学（CPO），没有披露客户、产能和收入目标。</li></ul></div><div class="blk view"><div class="kicker">分析</div><ul><li>硅光代工厂向下游延伸到光引擎的设计与封装验证，NPO与CPO光引擎的供给方多了一家有300毫米产能的欧洲厂商，天孚通信的光引擎业务在这一环节面对的竞争者增加。</li><li>硅光光引擎需要外置连续波光源，硅光产能扩大对源杰科技、Lumentum、Coherent的激光器需求同向。新闻稿没有客户和产能数字，落到订单最早在2028年。</li></ul></div></div>
   <div class="mx"><span class="chip n0">八家标的均为中性</span></div>
-  <div class="srcs"><b>来源</b><a href="https://www.investing.com/news/transcripts/axt-at-ubs-tech-conference-ai-demand-drives-margin-surge-93CH-5062821" target="_blank">Investing.com｜AXT在瑞银科技大会的发言纪要（12月2日）</a> · <a href="https://roadshow.sseinfo.com/activityDetails/42809" target="_blank">上证路演中心｜源杰科技2026年第三季度业绩说明会问答（12月2日16:00至17:19）</a></div>
-</article><h2><span class="num">§ 03</span>地缘政治与宏观</h2><p class="hint">出口管制与关税、北美资本开支与融资、利率、国内政策：判断对八家标的订单节奏、估值和成本的影响。</p>
-<article class="item">
+  <div class="srcs"><b>来源</b><a href="https://www.globenewswire.com/news-release/2026/12/03/3414474/0/en/stmicroelectronics-to-expand-silicon-photonics-design-and-development-capabilities-with-the-acquisition-of-picadvanced.html" target="_blank">意法半导体｜收购PICadvanced以扩展硅光设计与开发能力（新闻稿，美东12月3日02:00）</a></div>
+</article></section><section class="panel" id="p-s03"><h2><span class="num">§ 03</span>地缘政治与宏观</h2><p class="hint">出口管制与关税、北美资本开支与融资、利率、国内政策：判断对八家标的订单节奏、估值和成本的影响。</p>
+<span class="anchor" id="ev-NVDA_SENATE_STATEMENT_TETER_9H_CONTRADICTS_HUANG_20261203"></span><article class="item">
   <div class="ih"><span class="rk">1</span><span class="tg">出口管制 · 重点专题</span><span class="age">存量主线 · 本期更新</span></div>
-  <h3>黄仁勋问询后续：总法律顾问12月2日接受闭门问询，问询纪要截至美东16:42未见公布；司法部以证人身份传唤英伟达，英伟达收跌3.00%；参院听证今晚23:00举行</h3>
-  <div class="vd"><p class="c"><b>研判：</b>对中际旭创、新易盛维持负面，幅度不变：调查扩展到司法部和商务部长，东南亚恢复发货无时间表，影响2027年上半年提货；其余六家中性。北美需求不受影响。</p><p class="rk2"><b>风险提示：</b>调查延续到12月17日以后，英伟达恢复东南亚发货可能晚于2027年2月17日许可期限，两家模块厂对应提货继续后移；若听证促成位置核验立法，交付再多一道程序。</p><p class="x"><b>下一验证点：</b>今晚23:00参院听证的书面证词与问答；黄仁勋问询纪要；12月17日卢特尼克作证。</p></div>
-  <div class="blk"><div class="kicker">关键事实</div><ul><li>美联社12月2日：英伟达总法律顾问Tim Teter当日接受众议院外交委员会与中国问题特设委员会闭门问询；黄仁勋问询纪要“最早周三公布”，截至美东16:42的报道未见公布，委员会也未就Teter问询发布通报。</li><li>雅虎财经12月2日13:05（美东）：司法部在对华芯片走私调查中向英伟达发出传票，英伟达称配合政府的信息要求；媒体转述司法部长称英伟达不是刑事调查对象。英伟达当日收151.72美元，跌3.00%。</li><li>参议院银行委员会听证页：听证定于美东12月3日10:00（北京时间23:00），题为“对美国出口管制的监督”，唯一证人为黄仁勋，书面证词截至本期截稿未贴出。</li><li>外交委员会主席马斯特称黄仁勋的回答“不能令人满意”；民主党议员米克斯称“这只是开始”，新年还要问询商务部长和国务卿。美联社：商务部长卢特尼克定于12月17日作证。</li><li>各方表态与报道均未涉及东南亚停运、位置核验工具和恢复发货时间。英伟达新闻中心12月2日两条更新为大会座谈内容，无出货或许可信息。</li></ul></div>
-  <div class="blk view"><div class="kicker">分析</div><ul><li>调查从国会问询扩展到司法部取证，问询对象从首席执行官延伸到总法律顾问和商务部长，时间拉到12月17日以后。事件没有收敛，英伟达在此期间主动申请恢复东南亚发货的可能性很低。</li><li>对模块需求总量没有影响：被卡住的是面向中国客户的海外集群，北美云厂商的采购不在调查范围内。两家模块厂受影响的是这部分订单在2027年上半年的提货时间。</li><li>今晚听证是黄仁勋第一次公开作答。要看三点：是否谈到东南亚恢复发货的条件，是否接受位置核验立法，是否披露对海外新型云服务商的发货口径。</li></ul></div>
+  <h3>黄仁勋参院书面陈述公布：承认此前没有看清公司的地缘位置，增设首席合规官与董事会出口管制监督委员会；总法律顾问九小时问询被指与其证词多处矛盾</h3>
+  <div class="vd"><p class="c"><b>研判：</b>对中际旭创、新易盛维持负面，幅度不变：陈述未提恢复东南亚发货，合规加码使2027年上半年提货继续后移；其余六家中性，北美订单不受影响。</p><p class="rk2"><b>风险提示：</b>英伟达增设合规官与董事会监督委员会后，海外发货审查更严；若听证促成位置核验立法，两家模块厂东南亚相关提货或晚于2027年2月许可期限。</p><p class="x"><b>下一验证点：</b>今晚23:00听证问答；黄仁勋与Teter的问询纪要；下周众院情报委员会简报；12月17日卢特尼克问询。</p></div>
+  <div class="fv"><div class="blk"><div class="kicker">关键事实</div><ul><li>参议院银行委员会12月2日晚（美东）贴出黄仁勋书面陈述：英伟达“没有向其认为在转运芯片的客户出售受限芯片”，他本人“不认为Megaspeed在向中国转运”，公司将继续调查并配合政府问询。</li><li>陈述列出新措施：设首席合规官和全球情报副总裁，董事会成立国家安全与出口管制监督委员会，首席安全官改为直接向首席执行官汇报，并以Fleet Intelligence工具协助识别走私。</li><li>路透与美联社：总法律顾问Teter闭门问询历时九小时。众院外交委员会主席马斯特称其答复与黄仁勋证词“多处矛盾”；民主党议员米克斯称英伟达出口合规“没有真正的负责人”。</li><li>后续安排：听证于北京时间今晚23:00举行；黄仁勋下周到众院情报委员会接受涉密简报；商务部长卢特尼克12月17日接受有记录的问询，参议员此前曾威胁传唤。</li><li>陈述全文没有提到东南亚四国停运、许可申请或恢复发货时间。外交部12月3日例行记者会被问及此事，答复为中方对美国对华芯片出口管制的立场是一贯的。英伟达盘后跌约1%。</li></ul></div><div class="blk view"><div class="kicker">分析</div><ul><li>陈述的重点是认错和补合规架构，没有为恢复发货争取空间。新设合规官和董事会监督委员会后，每笔海外发货多一层内部审查，东南亚恢复发货只会更慢。</li><li>两人证词的矛盾集中在Megaspeed为何长期留在内部禁售名单、公司由谁负责出口合规。议员下一步是核对纪要并追加证人，调查在12月17日之前不会结束。</li><li>模块需求总量仍不受影响：被卡住的是面向中国客户的东南亚集群，北美云厂商的采购不在调查范围内。今晚问答若出现对位置核验立法的承诺，海外交付再多一道程序。</li></ul></div></div>
   <div class="mx"><span class="chip m1"><b>中际旭创</b>负面</span><span class="chip m1"><b>新易盛</b>负面</span></div>
-  <div class="srcs"><b>来源</b><a href="https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls" target="_blank">美国参议院银行委员会｜听证页：Protecting America's AI Advantage: Oversight of U.S. Export Controls</a> · <a href="https://www.click2houston.com/business/2026/12/02/nvidias-jensen-huang-faces-a-widening-probe-as-livid-lawmakers-demand-answers/" target="_blank">美联社（Click2Houston转载）｜黄仁勋面对扩大的调查，议员要求答复（美东12月2日12:19）</a> · <a href="https://finance.yahoo.com/technology/article/nvidia-subpoenaed-by-doj-in-chip-investigation-180510640.html" target="_blank">雅虎财经｜司法部在芯片调查中向英伟达发出传票（美东12月2日13:05）</a></div>
+  <div class="srcs"><b>来源</b><a href="https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf" target="_blank">美国参议院银行委员会｜黄仁勋书面陈述（2026年12月3日听证）</a> · <a href="https://www.aljazeera.com/economy/2026/12/3/nvidias-top-lawyer-contradicted-ceo-huang-in-testimony-us-lawmakers-say" target="_blank">路透、美联社（半岛电视台刊发）｜议员称英伟达总法律顾问的证词与黄仁勋矛盾（12月3日）</a> · <a href="https://www.cbsnews.com/news/nvidia-lawyer-tim-teter-contradicted-jensen-huang-interview/" target="_blank">CBS新闻｜共和党主席称英伟达律师与黄仁勋说法矛盾（美东12月2日20:31更新）</a></div>
 </article>
-<article class="item">
-  <div class="ih"><span class="rk">2</span><span class="tg">出口管制 · 重点专题</span><span class="age">存量主线 · 本期更新</span></div>
-  <h3>美国对华AI产业链限制现状：窗口内没有新规则，远程算力规则在执行，芯片立法仍在国防授权法案协商中未出文本；301关税提案12月3日正式刊登联邦公报；中方12月2日无新回应</h3>
-  <div class="vd"><p class="c"><b>研判：</b>对中际旭创、新易盛维持负面，幅度不变，影响2027年上半年海外集群提货；源杰科技、天孚通信、Lumentum、Coherent、腾景科技、世运电路均为中性，维持。</p><p class="rk2"><b>风险提示：</b>国防授权法案若在12月18日休会前并入位置核验或许可条款，中际旭创、新易盛海外交付的合规成本上升；若中方以磷化铟、镓锗许可反制，Lumentum、Coherent衬底供给承压。</p><p class="x"><b>下一验证点：</b>国防授权法案协商文本（本周至12月18日）；今晚参院听证；1月5日301意见截止；1月19日远程算力规则意见截止。</p></div>
-  <div class="blk"><div class="kicker">关键事实</div><ul><li>已生效并执行：BIS远程算力规则（11月19日刊登），许可期限至2027年2月17日，意见期至1月19日；实体清单新增（11月25日刊登）。联邦公报接口显示BIS此后仅12月1日一份与芯片无关的通知，BIS官网最新新闻仍为11月16日。</li><li>立法（提案阶段）：AI OVERWATCH、Chip Security、MATCH三案均未成法。国防授权法案协商文本尚未公布，媒体称参院军事委员会主席希望本周内出文本；临时拨款12月11日到期，国会拟12月18日休会。</li><li>关税（提案阶段）：USTR对华301“拟议行动的决定”12月3日刊登联邦公报，附件A商品最高10%、未列入附件的最高20%，备选方案对全部中国商品最高40%；泰国最高18%、备选25%。意见截止1月5日，听证1月25日。</li><li>中方：商务部发言人谈话栏最新一条仍为12月1日（就美方对华商业风险提示），12月2日无新谈话、无新反制公告；外交部12月2日记者会没有涉及芯片与出口管制的问答。</li><li>公司口径：源杰科技12月2日说明会称业务未受政策影响、已在境外设立子公司；AXT称磷化铟衬底出口中国需逐单许可、周期约九个月，但获批数量在增加。</li></ul></div>
-  <div class="blk view"><div class="kicker">分析</div><ul><li>对中际旭创、新易盛：已生效的远程算力规则卡住面向中国客户的东南亚集群，是现有负面的全部来源；立法若把位置核验写进国防授权法案，影响的是2027年海外交付的合规程序。关税提案对中国产模块最高10%，泰国产线是缓冲。</li><li>对源杰科技、天孚通信：设备与材料准入对应MATCH法案，目前只是提案，没有清单触及磷化铟外延或光器件设备；源杰科技称设备已提前下单。两家维持不变。</li><li>对Lumentum、Coherent：两家在中国有收入和产线，但现行规则不限制光器件对华销售；风险在中方反制，磷化铟衬底出口许可是已有约束。腾景科技、世运电路没有直接影响。</li></ul></div>
+<span class="anchor" id="ev-ZANKORE_3P1B_NVDA_BACKSTOP_LOAN_STALLS_BIS_CLEARANCE_20261203"></span><article class="item">
+  <div class="ih"><span class="rk">2</span><span class="tg">资本开支融资</span><span class="age">存量主线 · 本期更新</span></div>
+  <h3>彭博：英伟达兜底的31亿美元印尼算力贷款分销停滞，牵头行须先取得美国商务部放行；东南亚机房融资冻结延续</h3>
+  <div class="vd"><p class="c"><b>研判：</b>对中际旭创、新易盛维持负面，范围略有扩大：东南亚非中国客户的项目也受许可拖累，影响2027年上半年提货；北美订单不变，其余六家中性。</p><p class="rk2"><b>风险提示：</b>若美国商务部迟迟不给个案放行，东南亚新增集群的融资与设备采购整体后移，两家模块厂该区域2027年上半年的提货缺口扩大。</p><p class="x"><b>下一验证点：</b>该笔贷款是否在年内完成分销；商务部是否发布东南亚许可指引；2027年2月17日前有无运营商获批。</p></div>
+  <div class="fv"><div class="blk"><div class="kicker">关键事实</div><ul><li>彭博12月3日：印尼AI基础设施公司Zankore的31亿美元贷款原定10月底前完成银团分销，至今没有完成。贷款用于购买英伟达GPU，算力供美国金融科技公司使用。</li><li>转述稿所列卡点：牵头行须先取得美国商务部工业与安全局放行；英伟达承诺的六年期、最多100兆瓦未售出算力的回购条款尚未定稿；借款人没有确认财务模型。</li><li>转述稿称贷款为五年期、利差为SOFR加330个基点，原始承销行包括花旗、ING、Natixis、卡塔尔国民银行和大华银行。</li></ul></div><div class="blk view"><div class="kicker">分析</div><ul><li>这笔贷款的终端客户是美国公司，又有英伟达兜底，原被看作较安全的一类，仍然卡在出口许可上。说明11月生效的远程算力规则对东南亚的影响不限于中国客户的项目。</li><li>11月26日所记“至少五笔融资延后”的状态没有改善。融资不到位则GPU不下单，配套光模块的提货同步推迟，时间落在2027年上半年。</li></ul></div></div>
   <div class="mx"><span class="chip m1"><b>中际旭创</b>负面</span><span class="chip m1"><b>新易盛</b>负面</span></div>
-  <div class="srcs"><b>来源</b><a href="https://www.federalregister.gov/api/v1/documents.json?conditions[agencies][]=industry-and-security-bureau&order=newest&per_page=8&fields[]=title&fields[]=publication_date&fields[]=type&fields[]=document_number" target="_blank">美国联邦公报接口｜工业与安全局文件列表（按日期倒序）</a> · <a href="https://public-inspection.federalregister.gov/2026-24549.pdf" target="_blank">美国联邦公报（公众查阅）｜USTR对华301调查拟议行动的决定（2026-24549，12月3日刊登）</a> · <a href="https://www.mofcom.gov.cn/xwfb/xwfyrth/index.html" target="_blank">商务部｜新闻发言人谈话栏目（最新一条为12月1日）</a></div>
+  <div class="srcs"><b>来源</b><a href="https://www.bloomberg.com/news/articles/2026-12-03/ai-chip-loan-worth-3-1-billion-stalls-despite-nvidia-backstop" target="_blank">彭博｜31亿美元AI芯片贷款在英伟达兜底下仍停滞（12月3日；原文未打开，经转述稿读取）</a> · <a href="https://www.el-fondo.com/en/news/nvidia-backed-31-billion-chip-loan-stalls-in-asia" target="_blank">El Fondo（转述）｜英伟达支持的31亿美元芯片贷款在亚洲停滞（12月3日）</a> · <a href="https://www.bloomberg.com/news/articles/2026-11-25/billions-in-data-center-deals-grind-to-halt-after-ai-chip-curbs" target="_blank">彭博｜AI芯片限制后数十亿美元数据中心交易停摆（11月25日）</a></div>
 </article>
-<article class="item">
-  <div class="ih"><span class="rk">3</span><span class="tg">资本开支融资</span><span class="age new">本期新增</span></div>
-  <h3>路透：AI债务抛售集中在CoreWeave、甲骨文和项目债，四家大型云厂商利差三个月只扩大15个基点；Nebius称2027年资本开支400亿至450亿美元，七至八成靠客户预付款和资产融资</h3>
-  <div class="vd"><p class="c"><b>研判：</b>对八家均为中性，维持。不触发资本开支预警；大型云厂商融资正常，2027年订单逻辑不变。新型云服务商的融资分化是2027年下半年新增项目的观察点。</p><p class="rk2"><b>风险提示：</b>若CoreWeave等新型云服务商因融资成本推迟2027年下半年项目，英伟达机柜与配套1.6T模块的增量需求减少，先影响中际旭创、新易盛的新增订单。</p><p class="x"><b>下一验证点：</b>12月9日博通、12月中旬甲骨文财报的资本开支口径；CoreWeave下一笔融资的形式与利率；1月底云厂商财报。</p></div>
-  <div class="blk"><div class="kicker">关键事实</div><ul><li>路透12月2日分析：年内AI相关债务发行超过5,000亿美元，其中大型云厂商2,790亿美元。近三个月利差扩大：CoreWeave无担保债557个基点（收益率约17.5%）、甲骨文178个基点、数据中心项目债118个基点、四家大型云厂商15个基点。</li><li>同一报道：CoreWeave计划在当前收益率下到2027年不再新增无担保借款。Nebius在瑞银大会（12月2日）称2027年资本开支400亿至450亿美元、新增1吉瓦容量；客户预付款170亿至200亿美元，资产支持融资100亿至150亿美元。</li></ul></div>
-  <div class="blk view"><div class="kicker">分析</div><ul><li>不触发资本开支预警：看板口径的五家里只有甲骨文利差明显走阔，其余四家融资成本几乎不变。压力落在新型云服务商，它们2027年的扩建更依赖客户预付款；Nebius两项资金合计270亿至350亿美元，约覆盖七至八成。</li><li>新型云服务商是英伟达机柜和1.6T模块的增量买家。若无担保融资窗口持续关闭，受影响的是2027年下半年以后的新增项目，已有预付款支持的项目不受影响。</li></ul></div>
+<span class="anchor" id="ev-CN_MARGIN_DEC2_NET_BUY_9P90_DEC3_MODULE_PULLBACK_20261203"></span><article class="item">
+  <div class="ih"><span class="rk">3</span><span class="tg">A股资金面</span><span class="age">存量主线 · 本期更新</span></div>
+  <h3>12月2日融资余额再增152.47亿元，六家A股标的合计净买入9.90亿元；12月3日新易盛跌3.53%、中际旭创跌2.12%，成交额居两市前二</h3>
+  <div class="vd"><p class="c"><b>研判：</b>对八家均为中性，维持。融资没有转为净偿还，两家模块厂今日下跌没有公司公告对应；资金面信息不改变2027年订单判断。</p><p class="rk2"><b>风险提示：</b>新易盛融资余额占流通市值4.13%，为六家最高；若再出现单日6%以上下跌，被动减仓会放大波动。</p><p class="x"><b>下一验证点：</b>12月3日融资数据（下一期核对）；今晚听证后的美股反应；12月7日至8日政治局会议通稿。</p></div>
+  <div class="fv"><div class="blk"><div class="kicker">关键事实</div><ul><li>东方财富数据中心：12月2日全市场融资余额22,022.77亿元，较前一日增加152.47亿元（12月1日增加155.13亿元）。</li><li>六家标的12月2日融资净买入：新易盛4.00亿元、中际旭创3.20亿元、源杰科技1.69亿元、天孚通信0.99亿元、腾景科技0.37亿元，世运电路净偿还0.35亿元，合计9.90亿元；新易盛融资余额占流通市值4.13%。</li><li>12月3日收盘：新易盛214.14元（-3.53%）、中际旭创484.13元（-2.12%），成交额167.32亿元、150.87亿元居两市前二；世运电路-3.01%，源杰科技+1.41%，天孚通信+1.77%。六家合计成交474.04亿元。</li></ul></div><div class="blk view"><div class="kicker">分析</div><ul><li>融资连续第三天净流入，六家净买入从11.68亿元降到9.90亿元。杠杆资金仍在加仓，而两家模块龙头今日放量回落，窗口内没有公司层面的负面公告。</li><li>今日分化与消息面一致：英伟达调查和东南亚融资受阻对应模块厂，激光器与光器件环节没有被触及。这是资金与情绪信息，不改变订单判断。</li></ul></div></div>
   <div class="mx"><span class="chip n0">八家标的均为中性</span></div>
-  <div class="srcs"><b>来源</b><a href="https://www.thestar.com.my/tech/tech-news/2026/12/02/analysis-ai-debt-selloff-exposes-growing-divide-in-financing-its-growth" target="_blank">路透（The Star转载）｜分析：AI债务抛售暴露融资分化（12月2日）</a> · <a href="https://www.investing.com/news/transcripts/nebius-at-ubs-tech-conference-growth-outpaces-stock-as-capex-rises-93CH-5062267" target="_blank">Investing.com｜Nebius在瑞银科技大会的发言纪要（12月2日）</a></div>
+  <div class="srcs"><b>来源</b><a href="https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPTA_RZRQ_LSHJ&columns=ALL&sortColumns=dim_date&sortTypes=-1&pageSize=4" target="_blank">东方财富数据中心｜全市场融资融券汇总</a> · <a href="https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPTA_WEB_RZRQ_GGMX&columns=DATE,SCODE,SECNAME,RZYE,RZMRE,RZJME,RZYEZB&filter=(SCODE+in+(%22300308%22,%22300502%22,%22300394%22,%22688498%22,%22688195%22,%22603920%22))&sortColumns=DATE,SCODE&sortTypes=-1,1&pageSize=18" target="_blank">东方财富数据中心｜六家A股标的融资明细</a> · <a href="https://qt.gtimg.cn/q=sh688195,sh603920,sh688498,sz300394,sz300308,sz300502,sh000001,sz399006,sh000688" target="_blank">腾讯行情｜A股12月3日收盘（北京时间15:18读取）</a></div>
 </article>
-<article class="item">
-  <div class="ih"><span class="rk">4</span><span class="tg">利率</span><span class="age">存量主线 · 本期更新</span></div>
-  <h3>美国11月ADP就业增加7.6万人，10年期美债收益率维持在5.07%附近；市场对12月9日加息25个基点的定价约九成，费城半导体指数跌2.59%</h3>
-  <div class="vd"><p class="c"><b>研判：</b>对八家均为中性，维持。利率路径较上期略缓和（加息50个基点概率由11.1%降至约8.5%），是估值层面的信息，不改变2027年订单判断。</p><p class="x"><b>下一验证点：</b>12月3日ISM服务业PMI；12月4日21:30非农；12月10日03:00利率决议与点阵图。</p></div>
-  <div class="blk"><div class="kicker">关键事实</div><ul><li>ADP 12月2日08:15（美东）：11月私营部门就业增加7.6万人，10月由8.6万人下修至6.7万人。IBTimes：CME美联储观察显示12月9日加息25个基点的概率为91.5%，其余为加息50个基点。</li><li>收盘综述：10年期美债收益率约5.07%；标普500指数收7,401.26点、跌0.04%，纳斯达克综合指数跌0.45%，费城半导体指数跌2.59%。ISM服务业PMI定于12月3日、非农定于12月4日公布。</li></ul></div>
-  <div class="blk view"><div class="kicker">分析</div><ul><li>加息50个基点的定价由12月2日早间的11.1%回落到约8.5%，利率路径没有恶化。5%以上的长端利率对高估值标的仍是压力，对云厂商融资的影响见上一条：大型云厂商利差几乎没有变化。</li></ul></div>
+<span class="anchor" id="ev-FOREIGN_BROKERS_2027_ASHARE_OUTLOOK_GS_CUTS_TECH_HARDWARE_20261203"></span><article class="item">
+  <div class="ih"><span class="rk">4</span><span class="tg">估值与配置</span><span class="age new">本期新增</span></div>
+  <h3>外资机构2027年A股展望：高盛下调科技硬件评级、上调半导体，瑞银称云厂商资本开支向本土供应商倾斜；面向海外需求的光模块在配置排序中靠后</h3>
+  <div class="vd"><p class="c"><b>研判：</b>对六家A股标的均为中性，维持。外资配置排序对海外收入为主的光模块不利、对国产算力有利，属估值与资金层面，不改变2027年订单判断。</p><p class="rk2"><b>风险提示：</b>外资下调科技硬件配置，叠加融资盘占比偏高，中际旭创、新易盛等的估值修复可能慢于半导体与国产算力板块。</p><p class="x"><b>下一验证点：</b>1月底海外云厂商财报的2027年资本开支指引；算力网资金的招标与中标名单；12月政治局会议通稿。</p></div>
+  <div class="fv"><div class="blk"><div class="kicker">关键事实</div><ul><li>澎湃新闻12月3日08:40：高盛上调半导体板块评级、下调科技硬件评级，理由是仓位和海外AI投资的不确定性；高盛称A股和港股估值接近近五年低位。</li><li>瑞银称几家领先的超大规模云服务商重申了资本开支承诺，支出日益向本土供应商倾斜，并把半导体设备列为首选；摩根大通称国内算力供应链有望受益于“十五五”期间用于算力网的4万亿元资金。</li><li>摩根大通按11月25日收盘测算，沪深300基准情境有23%上行空间，预计2026至2028年每股盈利增长12%、13%、16%；瑞银称市场一致预期2027年沪深300盈利增长13.5%，其中信息技术板块约60%。</li></ul></div><div class="blk view"><div class="kicker">分析</div><ul><li>外资对A股整体转向积极，但科技内部的排序是国产算力、半导体设备在前，面向海外AI投资的科技硬件在后。六家A股标的的收入主要来自海外云厂商，属于被高盛下调的一类。</li><li>这是配置观点，不是订单信息：海外云厂商2027年资本开支指引要到1月底财报才更新。国内算力网投资若落到招标，受益在前的是面向国内客户的源杰科技。</li></ul></div></div>
   <div class="mx"><span class="chip n0">八家标的均为中性</span></div>
-  <div class="srcs"><b>来源</b><a href="https://mediacenter.adp.com/2026-12-02-ADP-National-Employment-Report-Private-Sector-Employment-Increased-by-76,000-Jobs-in-November" target="_blank">ADP｜11月全国就业报告新闻稿（美东12月2日08:15）</a> · <a href="https://www.ibtimes.com/stocks-mixed-nvidia-fed-rate-hike-expectations-3810449" target="_blank">IBTimes｜美股收盘综述：英伟达与加息预期（美东12月2日16:03）</a> · <a href="https://stocknow.ai/en/breaking-news/xos082oqlz2dapdgjv5b3q73/us-market-wrap-tech-lags-on-nvidia-testimony-uncertainty" target="_blank">StockNow｜美国市场收盘综述（美东12月2日16:15）</a></div>
+  <div class="srcs"><b>来源</b><a href="https://finance.sina.com.cn/jjxw/2026-12-03/doc-inkavcqk6472137.shtml" target="_blank">澎湃新闻（新浪财经转载）｜外资机构展望2027年A股（12月3日08:40）</a></div>
 </article>
-<h2><span class="num">§ 04</span>公司与产业链</h2><p class="hint">八家标的与产业链相关公司的重大事件，重点关注标的在前；每条给出对具名标的的研判结论。</p>
-<article class="item">
-  <div class="ih"><span class="rk">1</span><span class="tg">公司公告</span><span class="age new">本期补录</span></div>
-  <h3>腾景科技（补录）：液晶方案光交换元件已批量生产，合肥钒酸钇晶体两期扩产后满负荷；CPO用光纤阵列组件与外置光源透镜在验证；第三季度收入3.14亿元、同比增长93.70%</h3>
-  <div class="vd"><p class="c"><b>研判：</b>对腾景科技维持中性：液晶方案光交换元件已批量、钒酸钇满产，支持2027年18亿元收入目标的方向；市盈率约225倍，不上调。其余七家中性。</p><p class="rk2"><b>风险提示：</b>市盈率约225倍、融资余额占流通市值约3.4%；光交换目前集中于一家终端大客户，若其集群节奏放缓或改用自有来源，2027年收入目标存在落空风险。</p><p class="x"><b>下一验证点：</b>12月4日临时股东会表决期权激励；2027年1月业绩预告的四季度收入；光交换元件批量订单披露。</p></div>
-  <div class="blk"><div class="kicker">关键事实</div><ul><li>投资者关系活动记录2026-008（9月30日披露）：公司为光交换整机厂提供准直器、二维准直器阵列、钒酸钇晶体等，“液晶方案的部分产品已批量生产”，MEMS、压电陶瓷方案的元组件计划年内量产。</li><li>同一记录：合肥钒酸钇晶体项目已完成一期和二期扩产、满负荷生产；泰国工厂已建成并推进投产，郑州工厂部分产线进入量产起步阶段。CPO方向的光纤阵列组件、外置光源用一体化透镜处于开发验证。</li><li>11月21日经营情况公告：前三季度营业收入74,368.57万元、同比增长74.93%，第三季度31,429.29万元、同比增长93.70%；光模块无源元组件、光交换钒酸钇晶体、光测试仪器订单交付持续放量。</li></ul></div>
-  <div class="blk view"><div class="kicker">分析</div><ul><li>光交换的收入已经在报表里：液晶方案批量、钒酸钇满产，是第三季度收入接近翻倍的来源之一。12月1日答复压电陶瓷方案仍为小批量，说明三条路线进度不同，量最大的是液晶方案。</li><li>与本期两条外部信息对得上：Lumentum称光交换只有一家大客户，Meta拟租用谷歌TPU。腾景科技的增量取决于这家大客户的集群规模。估值约225倍市盈率已计入高增长，经营证据不足以上调。</li></ul></div>
+</section><section class="panel" id="p-s04"><h2><span class="num">§ 04</span>公司与产业链</h2><p class="hint">八家标的与产业链相关公司的重大事件，重点关注标的在前；每条给出对具名标的的研判结论。</p>
+<span class="anchor" id="ev-SHENGYI_Q3_BRIEFINGS_CCL_TIGHT_1P6T_MODULE_PCB_BREAKTHROUGH_20261203"></span><article class="item">
+  <div class="ih"><span class="rk">1</span><span class="tg">线路板与覆铜板</span><span class="age new">本期新增</span></div>
+  <h3>生益科技、生益电子业绩说明会：覆铜板供不应求并继续涨价，1.6T光模块用板下半年取得突破、1.6T交换机用板订单稳步增长；世运电路的成本压力未解</h3>
+  <div class="vd"><p class="c"><b>研判：</b>对世运电路中性，维持：材料涨价延续，同业已在1.6T用板上取得突破，公司仍无量产披露；对中际旭创、新易盛中性，1.6T在2027年放量多一项上游旁证。</p><p class="rk2"><b>风险提示：</b>覆铜板继续涨价且供应向高价值订单倾斜，世运电路2027年上半年毛利率修复可能慢于预期；高端产品进度与同业的差距在拉大。</p><p class="x"><b>下一验证点：</b>世运电路2026年年报毛利率与算力收入拆分；生益电子吉安第二阶段是否在年底试产；覆铜板一季度报价。</p></div>
+  <div class="fv"><div class="blk"><div class="kicker">关键事实</div><ul><li>生益科技12月3日说明会：覆铜板“产能供不应求、原材料价格大幅提升”，有限产能聚焦高价值订单，取得光模块、AI服务器等国际大客户的认证及订单突破；前三季度归母净利润67.27亿元，增长175.36%。</li><li>生益电子同日说明会：2026年下半年1.6T光模块产品获得突破性进展，1.6T高端交换机产品订单稳步增长；三季度毛利率36.65%，同比上升2.72个百分点。</li><li>扩产提速：生益电子东莞AI计算HDI基地原计划2028年试产，争取2026年底封顶并提前投用，吉安项目第二阶段提前到2026年底试产；生益科技泰国一期40万张产能10月投产，华南二期2027至2028年释放。</li></ul></div><div class="blk view"><div class="kicker">分析</div><ul><li>覆铜板龙头把产能优先给高价值订单并继续提价，线路板厂的材料成本在2027年上半年难以回落。世运电路8月已调价并建立联动机制，但前三季度利润下降48.78%，说明传导并不充分。</li><li>生益电子1.6T光模块用板取得突破、1.6T交换机用板订单增长，与沪电股份的口径一致，是1.6T在2027年放量的上游旁证，对中际旭创、新易盛同向。世运电路在这两类产品上仍无量产披露。</li></ul></div></div>
   <div class="mx"><span class="chip n0">八家标的均为中性</span></div>
-  <div class="srcs"><b>来源</b><a href="https://np-cnotice-stock.eastmoney.com/api/content/ann?art_code=AN202609301830047178&client_source=web&page_index=1" target="_blank">腾景科技｜投资者关系活动记录（2026-008，9月30日披露）</a> · <a href="https://np-cnotice-stock.eastmoney.com/api/content/ann?art_code=AN202611201831901946&client_source=web&page_index=1" target="_blank">腾景科技｜关于公司近期生产经营情况的公告（11月21日）</a> · <a href="https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPTA_WEB_RZRQ_GGMX&columns=DATE,SCODE,SECNAME,RZYE,RZMRE,RZJME,RZYEZB&filter=(SCODE+in+(%22300308%22,%22300502%22,%22300394%22,%22688498%22,%22688195%22,%22603920%22))&sortColumns=DATE,SCODE&sortTypes=-1,1&pageSize=18" target="_blank">东方财富数据中心｜六家A股标的融资明细</a></div>
-</article>
-<article class="item">
-  <div class="ih"><span class="rk">2</span><span class="tg">公司公告</span><span class="age new">本期补录</span></div>
-  <h3>世运电路（补录）：公司称8月已对客户全部完成调价并建立联动机制，泰国工厂进入量产爬坡，芯片内嵌式线路板中试线已建成；7月出资7,000万元参股电池连接件公司</h3>
-  <div class="vd"><p class="c"><b>研判：</b>对世运电路维持中性：8月调价落地支撑四季度毛利率修复，影响2026年四季度至2027年利润；AI服务器与光模块用板没有订单或收入证据，不上调。其余七家中性。</p><p class="rk2"><b>风险提示：</b>原材料若继续上涨而联动调价滞后，毛利率修复中断；柏拉蒂投资为关联交易且不并表，公告提示行业放量时间不确定。</p><p class="x"><b>下一验证点：</b>2026年年报对算力相关收入的拆分；四季度毛利率；八厂开工与泰国工厂产能披露。</p></div>
-  <div class="blk"><div class="kicker">关键事实</div><ul><li>9月15日投资者关系活动记录（9月22日披露）：公司与客户协商的调价“在8月份已经全部执行”，并制定联动调价机制，对应收入自三季度陆续体现；高端基材、特种铜箔已做战略备货。</li><li>同一记录：泰国工厂进入量产爬坡并通过部分核心客户认证；2026年一季度已在现有厂区建成芯片内嵌式线路板中试线，可承接小批量需求。</li><li>7月28日公告：控股子公司以自有资金7,000万元增资柏拉蒂电子（深圳）有限公司，取得19.7183%股权，构成关联交易；标的从事动力电池连接系统，属汽车电子产业链投资。</li></ul></div>
-  <div class="blk view"><div class="kicker">分析</div><ul><li>提价落地是第三季度扣非利润同比增长27%的直接原因，说明公司对海外客户有转嫁成本的能力。覆铜板涨价的背景是AI服务器用板挤占高端材料，世运电路是被动受影响的一方，而不是AI订单的直接受益者。</li><li>近6个月公告里的增量集中在汽车电子：泰国工厂、内嵌式线路板、电池连接件投资。AI服务器与光模块用板仍只有管理层表述，没有客户、产能或收入披露，中性判断不变。</li></ul></div>
-  <div class="mx"><span class="chip n0">八家标的均为中性</span></div>
-  <div class="srcs"><b>来源</b><a href="https://np-cnotice-stock.eastmoney.com/api/content/ann?art_code=AN202609221829757099&client_source=web&page_index=1" target="_blank">世运电路｜2026年9月15日投资者关系活动记录表（9月22日披露）</a> · <a href="https://np-cnotice-stock.eastmoney.com/api/content/ann?art_code=AN202607271827390550&client_source=web&page_index=1" target="_blank">世运电路｜关于投资柏拉蒂电子（深圳）有限公司暨关联交易的公告（7月28日）</a></div>
-</article>
-<article class="item">
-  <div class="ih"><span class="rk">3</span><span class="tg">业绩说明会</span><span class="age">存量主线 · 本期更新</span></div>
-  <h3>源杰科技说明会：未来两年客户需求能见度高，回应砍单提问称“下游客户需求旺盛”；已启动港股上市工作，此外暂无其他股权融资；扩产资金来自经营现金流、自有资金和银行贷款</h3>
-  <div class="vd"><p class="c"><b>研判：</b>对源杰科技维持正面，幅度不变：管理层称未来两年需求能见度高、无砍单，扩产资金以现金流和贷款为主，对应2027至2028年产能与订单；其余七家中性。</p><p class="rk2"><b>风险提示：</b>已启动港股上市，发行规模与时间未披露，存在股本稀释；扩产期负债率上升；公司提示地缘政策、设备交付延迟、原材料涨价均可能影响业绩。</p><p class="x"><b>下一验证点：</b>港股上市的董事会决议与发行规模；二期首批设备进厂公告；12月11日收市后调入上证50、沪深300生效。</p></div>
-  <div class="blk"><div class="kicker">关键事实</div><ul><li>董事长张欣刚12月2日答：下游客户需求旺盛，“未来两年客户需求能见度高”；CW与EML产品需求旺盛，预计未来两年保持高速增长。被问及海外客户是否砍单，董秘答“目前业务正常开展，下游客户需求旺盛”。</li><li>财务总监答：2026年扩产的资本性开支主要来自经营现金流、自有资金和银行贷款，负债有所提高；“公司已启动港股上市工作，除此之外，公司暂无其他股权融资规划”。</li><li>其他答复：苏州项目租赁厂房是出于产能导入效率；已在境外设立子公司，进展顺利，业务未受政策影响；核心原材料有多家供应商；在出的CW产品为70毫瓦、100毫瓦，用于800G与1.6T模块，EML以100G为主。</li></ul></div>
-  <div class="blk view"><div class="kicker">分析</div><ul><li>资金安排清楚了：以内生现金流和贷款为主，港股上市是补充，不走定增或可转债。按10月披露的前三季度归母净利润10.24亿元，覆盖两年分期投入的压力不大。港股发行会带来一次性稀释，规模未披露。</li><li>需求表述与10月30日交流会一致，没有因东南亚停运或大厂预算调整而改口。答复多为原则性表述，没有给出订单金额、二期设备到位日期等新数字，判断维持正面，不再上调。</li></ul></div>
-  <div class="mx"><span class="chip p1"><b>源杰科技</b>正面</span></div>
-  <div class="srcs"><b>来源</b><a href="https://roadshow.sseinfo.com/activityDetails/42809" target="_blank">上证路演中心｜源杰科技2026年第三季度业绩说明会问答（12月2日16:00至17:19）</a> · <a href="https://np-cnotice-stock.eastmoney.com/api/content/ann?art_code=AN202611021831321240&client_source=web&page_index=1" target="_blank">源杰科技｜投资者关系活动记录表（10月30日业绩交流会）</a></div>
-</article>
-<article class="item">
-  <div class="ih"><span class="rk">4</span><span class="tg">并购</span><span class="age">存量主线 · 本期更新</span></div>
-  <h3>Lumentum首席执行官：2028财年每股收益目标可上调到40美元，光交换有一家大客户并在替代其自有来源；Marvell坚持2027年完成收购。Lumentum收涨1.20%，换股折价收窄到15.21%</h3>
-  <div class="vd"><p class="c"><b>研判：</b>对Lumentum维持小幅正面：管理层称2028财年每股收益可上调到40美元，换股折价收窄到15.21%，对应2027至2028年订单；中际旭创、新易盛、Coherent等七家中性。</p><p class="rk2"><b>风险提示：</b>Hurlston称有模块客户出于供应保障从中国供应转向Lumentum：若成为普遍做法，中际旭创、新易盛2028年后的北美份额面临分流；40美元为口头目标，未写入申报文件。</p><p class="x"><b>下一验证点：</b>S-4生效日与双方股东会日期；Lumentum 2月初财报是否把40美元写入指引；光交换第二家客户的披露。</p></div>
-  <div class="blk"><div class="kicker">关键事实</div><ul><li>Lumentum首席执行官Hurlston在瑞银科技大会（12月2日）称：“我们认为可以把2028财年的数字上调到每股40美元”；晶圆厂产出持续好于预期，“售罄”是相对现有晶圆厂产能而言。</li><li>Hurlston：光交换“有一家大客户”，该客户有自有来源，Lumentum正在大幅替代，并认为能拿到光交换的绝大部分份额；另称第二家模块客户出于供应保障考虑，正从中国供应转向Lumentum。</li><li>Marvell首席执行官Murphy：“必须在2027年完成”，目前没有监管方提出补救要求，中国的共同客户反馈正面；合并后2027年收入约330亿美元。12月2日Marvell收153.92美元、涨0.16%，Lumentum收587.32美元。</li></ul></div>
-  <div class="blk view"><div class="kicker">分析</div><ul><li>换股价值为4.5股乘以153.92美元，即692.64美元，Lumentum折价15.21%，低于上期设定的15.55%验证线（12月1日为16.08%）。上一期提示的“按隔夜跌幅开盘”风险没有兑现。</li><li>“模块客户从中国供应转向Lumentum”只有一句，没有客户名称和规模。它与美国制造名单、AOI长协是同一条份额分流的线索，对中际旭创、新易盛是需要跟踪的风险，证据不足以下调。</li></ul></div>
-  <div class="mx"><span class="chip p1"><b>Lumentum</b>正面</span></div>
-  <div class="srcs"><b>来源</b><a href="https://www.investing.com/news/transcripts/marvell-at-ubs-tech-conference-merger-case-for-ai-connectivity-93CH-5062400" target="_blank">Investing.com｜Marvell与Lumentum在瑞银科技大会的炉边谈话纪要（12月2日）</a> · <a href="https://qt.gtimg.cn/q=usLITE,usCOHR,usMRVL,usNVDA,usAVGO,usCRDO,usANET,usAAOI,usFN,usGLW,usMU,usINX,usIXIC" target="_blank">腾讯行情｜美股12月2日收盘（北京时间12月3日07:20读取）</a> · <a href="https://finance.yahoo.com/markets/stocks/articles/mrvl-stock-draws-multiple-price-125927128.html" target="_blank">雅虎财经｜Marvell获多家投行调整目标价（美东12月2日07:59）</a></div>
+  <div class="srcs"><b>来源</b><a href="https://roadshow.sseinfo.com/activityDetails/42871" target="_blank">上证路演中心｜生益科技2026年第三季度业绩说明会问答（12月3日10:00至11:18）</a> · <a href="https://roadshow.sseinfo.com/activityDetails/42880" target="_blank">上证路演中心｜生益电子2026年第三季度业绩说明会问答（12月3日11:00至12:07）</a></div>
 </article>
 
-<h2><span class="num">§ 05</span>盘面与公告</h2>
+</section><section class="panel" id="p-s05"><h2><span class="num">§ 05</span>盘面与公告</h2>
 <p class="hint">行情与重点公告。影响评级五档：
 <span class="chip p2" style="padding:2px 7px"><b>+2</b>显著正面</span>
 <span class="chip p1" style="padding:2px 7px"><b>+1</b>正面</span>
@@ -268,14 +219,42 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--rule);font-si
 <span class="chip m1" style="padding:2px 7px"><b>−1</b>负面</span>
 <span class="chip m2" style="padding:2px 7px"><b>−2</b>显著负面</span>
 （A 股口径红为正面），刻画消息对基本面或估值的方向性边际影响，不是股价预测，不构成投资建议。</p>
-<h4>固定跟踪 · A 股6家（人民币，重点关注标的在前）</h4><div class="tw"><table><thead><tr><th>标的</th><th>收盘价（元）</th><th>当日 %</th><th>近5日 %</th><th>近20日 %</th><th>距区间高点 %</th><th>成交额（亿元）</th><th>PE(TTM)</th></tr></thead><tbody><tr><td class="nm">腾景科技<span class="cd">688195.SH</span></td><td class="num">127.59</td><td class="num up">+1.21</td><td class="num up">+48.71</td><td class="num up">+27.74</td><td class="num dn">-37.5</td><td class="num">16.6</td><td class="num">224</td></tr><tr><td class="nm">世运电路<span class="cd">603920.SH</span></td><td class="num">40.86</td><td class="num up">+2.18</td><td class="num up">+20.50</td><td class="num up">+23.52</td><td class="num dn">-12.0</td><td class="num">13.9</td><td class="num">78</td></tr><tr><td class="nm">源杰科技<span class="cd">688498.SH</span></td><td class="num">809.61</td><td class="num dn">-0.31</td><td class="num up">+41.79</td><td class="num up">+22.48</td><td class="num dn">-56.0</td><td class="num">62.3</td><td class="num">91</td></tr><tr><td class="nm">天孚通信<span class="cd">300394.SZ</span></td><td class="num">155.70</td><td class="num up">+1.76</td><td class="num up">+18.97</td><td class="num up">+14.49</td><td class="num dn">-46.6</td><td class="num">75.7</td><td class="num">64</td></tr><tr><td class="nm">中际旭创<span class="cd">300308.SZ</span></td><td class="num">494.61</td><td class="num dn">-0.04</td><td class="num up">+20.93</td><td class="num dn">-7.27</td><td class="num dn">-51.6</td><td class="num">179.9</td><td class="num">22</td></tr><tr><td class="nm">新易盛<span class="cd">300502.SZ</span></td><td class="num">221.98</td><td class="num up">+0.48</td><td class="num up">+22.44</td><td class="num up">+12.97</td><td class="num dn">-52.4</td><td class="num">180.3</td><td class="num">21</td></tr></tbody></table></div><h4>固定跟踪 · 美股两家（美元）</h4><div class="tw"><table><thead><tr><th>标的</th><th>收盘价（美元）</th><th>当日 %</th><th>近5日 %</th><th>近20日 %</th><th>距区间高点 %</th></tr></thead><tbody><tr><td class="nm">Lumentum<span class="cd">LITE.O</span></td><td class="num">587.32</td><td class="num up">+1.20</td><td class="num up">+20.57</td><td class="num dn">-13.65</td><td class="num dn">-48.2</td></tr><tr><td class="nm">Coherent<span class="cd">COHR.N</span></td><td class="num">260.64</td><td class="num dn">-1.96</td><td class="num up">+32.82</td><td class="num up">+25.62</td><td class="num dn">-23.0</td></tr></tbody></table></div><p class="sub">美元收盘价，12月2日。Lumentum较换股价值（4.5股Marvell，692.64美元）折价15.21%，前一日为16.08%。</p>
-<h4>其他美股参照 · 美东 2026-12-02 收盘</h4><div class="usbar"><span class="usc"><span class="n">英伟达</span><span class="v dn">-3.00%</span></span><span class="usc"><span class="n">博通</span><span class="v dn">-0.44%</span></span><span class="usc"><span class="n">Marvell</span><span class="v up">+0.16%</span></span><span class="usc"><span class="n">Fabrinet</span><span class="v dn">-2.89%</span></span><span class="usc"><span class="n">AAOI</span><span class="v dn">-1.83%</span></span><span class="usc"><span class="n">Credo</span><span class="v dn">-3.42%</span></span><span class="usc"><span class="n">Arista</span><span class="v up">+1.62%</span></span></div><p class="sub">美股12月2日：Lumentum 587.32美元（+1.20%）、Coherent 260.64美元（-1.96%）、Marvell 153.92美元（+0.16%）、英伟达151.72美元（-3.00%）；费城半导体指数跌2.59%。</p><p class="sub">A股12月2日15:00收盘（上一期已列）；美股12月2日美东16:00收盘，即北京时间12月3日05:00。美股取自腾讯行情北京时间12月3日07:20读数，Lumentum、Coherent、Marvell与东方财富日线接口核对一致；A股沿用上一期已核对的12月2日收盘。</p>
-<h4>公告 · 12月2日15:35至12月3日07:35（按首次披露去重）</h4>
-<div class="anncard"><p class="sub" style="margin-top:0">12月2日收盘后：新易盛披露截至11月底累计回购427.83万股、8.10亿元（方案8亿至10亿元，已过下限）；中际旭创12月2日回购10.11万股、均价494.5元；长飞光纤发布风险提示公告。</p><p class="sub">本期无判定为重大的公告。</p><div class="rest"><span>腾景科技 0 条（本接口窗口未返回）</span><span>世运电路 0 条（本接口窗口未返回）</span><span>源杰科技 0 条（本接口窗口未返回）</span><span>天孚通信 0 条（本接口窗口未返回）</span><span>中际旭创 0 条（本接口窗口未返回）</span><span>新易盛 0 条（本接口窗口未返回）</span></div><p class="sub" style="margin-bottom:0">本接口返回 0 条，完整标题目录已归档；各标公告索引：<a href="https://vip.stock.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/688195.phtml" target="_blank">腾景科技</a> · <a href="https://vip.stock.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/603920.phtml" target="_blank">世运电路</a> · <a href="https://vip.stock.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/688498.phtml" target="_blank">源杰科技</a> · <a href="https://vip.stock.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/300394.phtml" target="_blank">天孚通信</a> · <a href="https://vip.stock.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/300308.phtml" target="_blank">中际旭创</a> · <a href="https://vip.stock.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/300502.phtml" target="_blank">新易盛</a>。iFinD 的 pdfURL 绑定取数账号与服务器 IP，换机器打不开，故不采用。</p></div>
+<h4>固定跟踪 · A 股6家（人民币，重点关注标的在前）</h4><div class="tw"><table><thead><tr><th>标的</th><th>收盘价（元）</th><th>当日 %</th><th>近5日 %</th><th>近20日 %</th><th>距区间高点 %</th><th>成交额（亿元）</th><th>PE(TTM)</th></tr></thead><tbody><tr><td class="nm">腾景科技<span class="cd">688195.SH</span></td><td class="num">127.75</td><td class="num up">+0.13</td><td class="num up">+49.80</td><td class="num up">+24.80</td><td class="num dn">-37.4</td><td class="num">12.1</td><td class="num">225</td></tr><tr><td class="nm">世运电路<span class="cd">603920.SH</span></td><td class="num">39.63</td><td class="num dn">-3.01</td><td class="num up">+13.81</td><td class="num up">+19.15</td><td class="num dn">-14.7</td><td class="num">10.4</td><td class="num">75</td></tr><tr><td class="nm">源杰科技<span class="cd">688498.SH</span></td><td class="num">821.03</td><td class="num up">+1.41</td><td class="num up">+39.87</td><td class="num up">+25.54</td><td class="num dn">-55.3</td><td class="num">53.9</td><td class="num">92</td></tr><tr><td class="nm">天孚通信<span class="cd">300394.SZ</span></td><td class="num">158.46</td><td class="num up">+1.77</td><td class="num up">+18.26</td><td class="num up">+22.36</td><td class="num dn">-45.6</td><td class="num">79.4</td><td class="num">66</td></tr><tr><td class="nm">中际旭创<span class="cd">300308.SZ</span></td><td class="num">484.13</td><td class="num dn">-2.12</td><td class="num up">+12.54</td><td class="num dn">-1.86</td><td class="num dn">-52.6</td><td class="num">150.9</td><td class="num">22</td></tr><tr><td class="nm">新易盛<span class="cd">300502.SZ</span></td><td class="num">214.14</td><td class="num dn">-3.53</td><td class="num up">+13.28</td><td class="num up">+15.37</td><td class="num dn">-54.1</td><td class="num">167.3</td><td class="num">20</td></tr></tbody></table></div><h4>固定跟踪 · 美股两家（美元）</h4><div class="tw"><table><thead><tr><th>标的</th><th>收盘价（美元）</th><th>当日 %</th><th>近5日 %</th><th>近20日 %</th><th>距区间高点 %</th></tr></thead><tbody><tr><td class="nm">Lumentum<span class="cd">LITE.O</span></td><td class="num">587.32</td><td class="num up">+1.20</td><td class="num up">+20.57</td><td class="num dn">-13.65</td><td class="num dn">-48.2</td></tr><tr><td class="nm">Coherent<span class="cd">COHR.N</span></td><td class="num">260.64</td><td class="num dn">-1.96</td><td class="num up">+32.82</td><td class="num up">+25.62</td><td class="num dn">-23.0</td></tr></tbody></table></div><p class="sub">美元收盘价，12月2日。Lumentum较换股价值（4.5股Marvell，692.64美元）折价15.21%。</p>
+<h4>其他美股参照 · 美东 2026-12-02 收盘</h4><div class="usbar"><span class="usc"><span class="n">英伟达</span><span class="v dn">-3.00%</span></span><span class="usc"><span class="n">博通</span><span class="v dn">-0.44%</span></span><span class="usc"><span class="n">Marvell</span><span class="v up">+0.16%</span></span><span class="usc"><span class="n">Fabrinet</span><span class="v dn">-2.89%</span></span><span class="usc"><span class="n">AAOI</span><span class="v dn">-1.83%</span></span><span class="usc"><span class="n">Credo</span><span class="v dn">-3.42%</span></span><span class="usc"><span class="n">Arista</span><span class="v up">+1.62%</span></span></div><p class="sub">美股沿用12月2日收盘：Lumentum 587.32美元（+1.20%）、Coherent 260.64美元（-1.96%）、英伟达151.72美元（-3.00%），英伟达盘后跌约1%。</p><p class="sub">A股12月3日15:00收盘；美股12月2日美东16:00收盘（晨报已列），12月3日尚未开盘。A股取自腾讯行情北京时间12月3日15:18读数（已收盘），与东方财富行情接口核对一致；美股沿用晨报已核对的12月2日收盘。</p>
+<h4>公告 · 12月3日07:35至16:00（按首次披露去重）</h4>
+<div class="anncard"><p class="sub" style="margin-top:0">12月3日截至15:20，八家标的无新公告，互动平台无新答复；天孚通信今日临时股东会的决议公告尚未披露。产业链名单内无影响八家的新公告。</p><p class="sub">本期无判定为重大的公告。</p><div class="rest"><span>腾景科技 0 条（本接口窗口未返回）</span><span>世运电路 0 条（本接口窗口未返回）</span><span>源杰科技 0 条（本接口窗口未返回）</span><span>天孚通信 0 条（本接口窗口未返回）</span><span>中际旭创 0 条（本接口窗口未返回）</span><span>新易盛 0 条（本接口窗口未返回）</span></div><p class="sub" style="margin-bottom:0">各标公告索引：<a href="https://vip.stock.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/688195.phtml" target="_blank">腾景科技</a> · <a href="https://vip.stock.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/603920.phtml" target="_blank">世运电路</a> · <a href="https://vip.stock.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/688498.phtml" target="_blank">源杰科技</a> · <a href="https://vip.stock.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/300394.phtml" target="_blank">天孚通信</a> · <a href="https://vip.stock.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/300308.phtml" target="_blank">中际旭创</a> · <a href="https://vip.stock.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/300502.phtml" target="_blank">新易盛</a>。</p></div>
 
-<h2><span class="num">§ 06</span>关键事件日历</h2>
+</section><section class="panel" id="p-s06"><h2><span class="num">§ 06</span>关键事件日历</h2>
 <div class="tw event-calendar"><table><thead><tr><th style="width:150px">时间</th><th>事件与跟踪要点</th>
-<th style="width:140px">涉及标的</th></tr></thead><tbody><tr><td class="nm" style="white-space:normal">12月3日</td><td style="white-space:normal"><b>天孚通信第五次临时股东会；美国ISM服务业PMI（北京时间23:00）</b><br><span class="sub">股东会后看有无调研纪要说明南昌项目投资额与CPO配套出货。 <a href="https://np-cnotice-stock.eastmoney.com/api/content/ann?art_code=AN202611221831933682&amp;client_source=web&amp;page_index=1" target="_blank">天孚通信｜关于签订产业项目投资发展合作协议的公告（2026-079，11月22日）</a></span></td><td class="sub" style="white-space:normal">天孚通信、利率</td></tr><tr><td class="nm" style="white-space:normal">12月3日23:00（北京）</td><td style="white-space:normal"><b>参议院银行委员会出口管制听证，黄仁勋为唯一证人（本期更新）</b><br><span class="sub">书面证词截至本期未贴出。看是否谈到东南亚恢复发货条件、位置核验立法。 <a href="https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls" target="_blank">美国参议院银行委员会｜听证页：Protecting America&#x27;s AI Advantage: Oversight of U.S. Export Controls</a></span></td><td class="sub" style="white-space:normal">出口管制、海外算力</td></tr><tr><td class="nm" style="white-space:normal">12月4日</td><td style="white-space:normal"><b>腾景科技临时股东会；亚马逊可转债交割；台积电凤凰城第五阶段动工；21:30美国11月非农</b><br><span class="sub">腾景科技表决期权激励（2027至2029年收入考核18亿元、27亿元、40亿元）。 <a href="https://np-cnotice-stock.eastmoney.com/api/content/ann?art_code=AN202612011832258409&amp;client_source=web&amp;page_index=1" target="_blank">腾景科技｜股票交易异常波动公告（2026-044，12月1日）</a></span></td><td class="sub" style="white-space:normal">腾景科技、资本开支、利率</td></tr><tr><td class="nm" style="white-space:normal">12月9日美股盘后</td><td style="white-space:normal"><b>博通2026财年第四季度业绩</b><br><span class="sub">北京时间12月10日06:00电话会。看定制芯片与以太网交换芯片指引，对应2027年模块需求。 <a href="https://www.stocktitan.net/news/AVGO/broadcom-inc-to-announce-fourth-quarter-and-fiscal-year-2026-4dl464vxvr5e.html" target="_blank">博通｜2026财年第四季度业绩发布日期公告（StockTitan转载）</a></span></td><td class="sub" style="white-space:normal">自研芯片与交换芯片</td></tr><tr><td class="nm" style="white-space:normal">12月10日</td><td style="white-space:normal"><b>03:00美联储利率决议；Ciena财年第四季度业绩（美股盘前，本期新增）</b><br><span class="sub">12月2日读数：加息25个基点91.5%。Ciena看数据中心互联与可插拔相干光模块订单。 <a href="https://investor.ciena.com/news/news-details/2026/Ciena-Announces-Reporting-Date-and-Web-Broadcast-for-Fiscal-Fourth-Quarter-and-Year-End-2026-Results/default.aspx" target="_blank">Ciena｜2026财年第四季度业绩发布日期公告（11月12日）</a></span></td><td class="sub" style="white-space:normal">利率、光传输同业</td></tr><tr><td class="nm" style="white-space:normal">12月11日至18日</td><td style="white-space:normal"><b>美国临时拨款12月11日到期、国会拟12月18日休会：国防授权法案文本（本期更新）</b><br><span class="sub">看是否并入AI OVERWATCH、Chip Security、MATCH三案条款。 <a href="https://www.military.com/ndaa-focus-on-china-chip-exports-under-congressional-microscope-after-nvidia-huang-scandal" target="_blank">Military.com｜国防授权法案聚焦对华芯片出口（美东12月1日12:42）</a></span></td><td class="sub" style="white-space:normal">中际旭创、新易盛、源杰科技</td></tr><tr><td class="nm" style="white-space:normal">12月17日（美国）</td><td style="white-space:normal"><b>商务部长卢特尼克到参议院银行委员会作证（本期更新，原为“12月18日休会前”）</b><br><span class="sub">形式为公开听证还是闭门问询，媒体说法不一。看对远程算力规则执行与东南亚许可的说法。 <a href="https://thenationaldesk.com/news/americas-news-now/howard-lutnick-to-sit-for-closed-door-sworn-senate-banking-interview-on-nvidia-oversight-department-of-commerce-chairman-tim-scott-megaspeed-jensen-huang-congress-republicans-democrats-subpoena" target="_blank">The National Desk｜卢特尼克将于12月17日到参院银行委员会作证（12月2日）</a></span></td><td class="sub" style="white-space:normal">出口管制、海外算力</td></tr><tr><td class="nm" style="white-space:normal">2027年1月5日、25日</td><td style="white-space:normal"><b>美国301关税提案意见截止与听证（12月3日正式刊登联邦公报）</b><br><span class="sub">对华：附件A最高10%、未列入最高20%，备选全部商品最高40%；泰国最高18%、备选25%。 <a href="https://public-inspection.federalregister.gov/2026-24549.pdf" target="_blank">美国联邦公报（公众查阅）｜USTR对华301调查拟议行动的决定（2026-24549，12月3日刊登）</a></span></td><td class="sub" style="white-space:normal">中际旭创、新易盛、天孚通信</td></tr></tbody></table></div>
+<th style="width:140px">涉及标的</th></tr></thead><tbody><tr><td class="nm" style="white-space:normal">12月3日（已发生）</td><td style="white-space:normal"><b>天孚通信第五次临时股东会</b><br><span class="sub">截至15:20公告索引未见决议公告与调研纪要，下一期核对南昌项目投资额与CPO配套出货的说法。 <a href="https://np-cnotice-stock.eastmoney.com/api/content/ann?art_code=AN202611221831933682&amp;client_source=web&amp;page_index=1" target="_blank">天孚通信｜关于签订产业项目投资发展合作协议的公告（2026-079，11月22日）</a></span></td><td class="sub" style="white-space:normal">天孚通信</td></tr><tr><td class="nm" style="white-space:normal">12月3日23:00（北京）</td><td style="white-space:normal"><b>参议院银行委员会出口管制听证；美国ISM服务业PMI（本期更新）</b><br><span class="sub">黄仁勋书面陈述已贴出，未提恢复东南亚发货。看问答是否涉及发货条件与位置核验立法。 <a href="https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf" target="_blank">美国参议院银行委员会｜黄仁勋书面陈述（2026年12月3日听证）</a></span></td><td class="sub" style="white-space:normal">出口管制、海外算力、利率</td></tr><tr><td class="nm" style="white-space:normal">12月4日</td><td style="white-space:normal"><b>腾景科技临时股东会；AWS基础设施主题演讲（凌晨）；亚马逊可转债交割；21:30美国11月非农</b><br><span class="sub">腾景科技表决期权激励（2027至2029年收入考核18亿元、27亿元、40亿元）。 <a href="https://np-cnotice-stock.eastmoney.com/api/content/ann?art_code=AN202612011832258409&amp;client_source=web&amp;page_index=1" target="_blank">腾景科技｜股票交易异常波动公告（2026-044，12月1日）</a></span></td><td class="sub" style="white-space:normal">腾景科技、资本开支、利率</td></tr><tr><td class="nm" style="white-space:normal">12月7日至11日</td><td style="white-space:normal"><b>黄仁勋到众院情报委员会接受涉密简报（本期新增）；中央政治局会议预计12月7日至8日</b><br><span class="sub">简报日期未公布。政治局会议以新华社通稿为准。 <a href="https://www.aljazeera.com/economy/2026/12/3/nvidias-top-lawyer-contradicted-ceo-huang-in-testimony-us-lawmakers-say" target="_blank">路透、美联社（半岛电视台刊发）｜议员称英伟达总法律顾问的证词与黄仁勋矛盾（12月3日）</a></span></td><td class="sub" style="white-space:normal">出口管制、国内政策</td></tr><tr><td class="nm" style="white-space:normal">12月9日美股盘后</td><td style="white-space:normal"><b>博通2026财年第四季度业绩</b><br><span class="sub">北京时间12月10日06:00电话会。看定制芯片与以太网交换芯片指引，对应2027年模块需求。 <a href="https://www.stocktitan.net/news/AVGO/broadcom-inc-to-announce-fourth-quarter-and-fiscal-year-2026-4dl464vxvr5e.html" target="_blank">博通｜2026财年第四季度业绩发布日期公告（StockTitan转载）</a></span></td><td class="sub" style="white-space:normal">自研芯片与交换芯片</td></tr><tr><td class="nm" style="white-space:normal">12月10日</td><td style="white-space:normal"><b>03:00美联储利率决议；Ciena财年第四季度业绩（美股盘前）</b><br><span class="sub">Ciena看可插拔相干光模块订单与价格，对照思科“标准品”的说法。 <a href="https://investor.ciena.com/news/news-details/2026/Ciena-Announces-Reporting-Date-and-Web-Broadcast-for-Fiscal-Fourth-Quarter-and-Year-End-2026-Results/default.aspx" target="_blank">Ciena｜2026财年第四季度业绩发布日期公告（11月12日）</a></span></td><td class="sub" style="white-space:normal">利率、光传输同业</td></tr><tr><td class="nm" style="white-space:normal">12月11日至18日</td><td style="white-space:normal"><b>12月11日收市后源杰科技调入上证50、沪深300生效；国防授权法案文本（国会拟12月18日休会）</b><br><span class="sub">法案看是否并入AI OVERWATCH、Chip Security、MATCH三案条款。 <a href="https://www.military.com/ndaa-focus-on-china-chip-exports-under-congressional-microscope-after-nvidia-huang-scandal" target="_blank">Military.com｜国防授权法案聚焦对华芯片出口（美东12月1日12:42）</a></span></td><td class="sub" style="white-space:normal">源杰科技、中际旭创、新易盛</td></tr><tr><td class="nm" style="white-space:normal">12月17日（美国）</td><td style="white-space:normal"><b>商务部长卢特尼克接受参议院银行委员会有记录的问询（本期更新）</b><br><span class="sub">看对远程算力规则执行、东南亚个案许可的说法；参议员此前曾威胁传唤。 <a href="https://www.aljazeera.com/economy/2026/12/3/nvidias-top-lawyer-contradicted-ceo-huang-in-testimony-us-lawmakers-say" target="_blank">路透、美联社（半岛电视台刊发）｜议员称英伟达总法律顾问的证词与黄仁勋矛盾（12月3日）</a></span></td><td class="sub" style="white-space:normal">出口管制、海外算力</td></tr></tbody></table></div>
 
-<footer>生成时间 2026-12-03 07:39 (UTC+8) · AI产业链信息追踪晨报 · 仅供参考，不构成投资建议</footer>
-</div></body></html>
+</section><footer>生成时间 2026-12-03 15:36 (UTC+8) · AI产业链信息追踪午后报 · 仅供参考，不构成投资建议</footer></main></div><script>
+(function(){
+  document.body.classList.add('tabs');
+  var panels=[].slice.call(document.querySelectorAll('.panel'));
+  function show(pid, target){
+    panels.forEach(function(p){p.classList.toggle('show', p.id===pid);});
+    document.querySelectorAll('.nav > a[data-p]').forEach(function(a){a.classList.toggle('on', a.getAttribute('data-p')===pid);});
+    document.querySelectorAll('.nav .subs').forEach(function(s){s.classList.toggle('open', s.getAttribute('data-p')===pid);});
+    document.querySelectorAll('.nav .subs a').forEach(function(a){a.classList.toggle('on', target && a.getAttribute('href')==='#'+target);});
+    if(target){
+      var el=document.getElementById(target);
+      if(el){
+        el.scrollIntoView({block:'start'});
+        var card=el.nextElementSibling;
+        if(card&&card.classList.contains('item')){card.classList.add('flash');setTimeout(function(){card.classList.remove('flash');},1600);}
+      }
+    } else { window.scrollTo(0,0); }
+  }
+  function route(){
+    var h=(location.hash||'#p-s01').slice(1);
+    var el=document.getElementById(h);
+    if(!el){show('p-s01');return;}
+    if(el.classList.contains('panel')){show(h);return;}
+    var p=el.closest('.panel');
+    show(p?p.id:'p-s01', h);
+  }
+  window.addEventListener('hashchange', route);
+  route();
+})();
+</script></body></html>
