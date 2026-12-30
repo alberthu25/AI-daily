@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI产业链信息追踪午后报 · 2026-12-09</title><style>
+:root{--bg:#eef2f1;--card:#fff;--line:#d9e1e2;--line2:#e9eeef;--ink:#13202a;--ink2:#34434d;--mut:#66747c;
+--teal:#0e6b66;--teal2:#0b4f4b;--teal-s:#e5f1ef;--deep:#103f3b;--red:#b42f2a;--red-s:#fbecea;--grn:#1d7a4c;--grn-s:#e7f4ec;
+--amb:#9a6500;--amb-s:#fbf1dc;--side:248px;--mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:14.5px/1.72 -apple-system,"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--teal);text-decoration:none}a:hover{text-decoration:underline}
+.app{display:grid;grid-template-columns:var(--side) minmax(0,1fr);min-height:100vh}.app>*{min-width:0}
+/* ---------- 侧栏 ---------- */
+.side{position:sticky;top:0;height:100vh;overflow-y:auto;background:#fff;border-right:1px solid var(--line);padding:18px 14px 20px;display:flex;flex-direction:column}
+.brand{display:flex;gap:10px;align-items:center;padding:2px 6px 16px;border-bottom:1px solid var(--line2);margin-bottom:12px}
+.brand .lg{width:34px;height:34px;border-radius:8px;background:var(--deep);color:#fff;display:grid;place-items:center;font-weight:700;font-size:15px;letter-spacing:.5px}
+.brand b{display:block;font-size:15px;line-height:1.3}.brand span{font-size:11.5px;color:var(--mut)}
+.grp{font-size:11px;color:var(--mut);letter-spacing:.08em;margin:14px 8px 6px}
+.nav a{display:flex;align-items:center;gap:9px;padding:7px 10px;border-radius:7px;color:var(--ink2);font-size:13.5px;line-height:1.35}
+.nav a:hover{background:#f2f6f6;text-decoration:none}
+.nav a.on{background:var(--teal-s);color:var(--teal2);font-weight:600}
+.nav a svg{width:16px;height:16px;flex:none;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.nav a .ct{margin-left:auto;font-size:11px;color:var(--mut);font-weight:400;background:#f0f4f4;border-radius:9px;padding:0 7px}
+.nav .subs{display:none;margin:2px 0 6px 18px;border-left:1px solid var(--line);padding-left:6px}
+.nav .subs.open{display:block}
+.nav .subs a{font-size:12.5px;padding:5px 8px;color:var(--mut)}
+.nav .subs a .d{width:6px;height:6px;border-radius:50%;flex:none;background:#c6d0d2}
+.nav .subs a .d.m{background:var(--grn)}.nav .subs a .d.p{background:var(--red)}
+.nav .subs a.on{color:var(--teal2);background:transparent;font-weight:600}
+.side .foot{margin-top:auto;padding:14px 8px 0;border-top:1px solid var(--line2);font-size:11.5px;color:var(--mut);line-height:1.6}
+.side .foot b{color:var(--ink2);font-weight:600}
+/* ---------- 主区 ---------- */
+.main{min-width:0;padding:22px 34px 40px;max-width:1480px}
+.top{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:flex-end;justify-content:space-between;margin-bottom:16px}
+.top .crumb{font-size:12.5px;color:var(--mut)}.top h1{font-size:22px;margin:2px 0 0;letter-spacing:.02em}
+.top .meta{font-size:12px;color:var(--mut);text-align:right;line-height:1.7}.top .meta b{color:var(--ink2);font-weight:600}
+.badge{display:inline-block;font-size:11px;padding:1px 8px;border-radius:10px;background:var(--amb-s);color:var(--amb);font-weight:600;margin-left:8px;vertical-align:3px}
+.edn{font-size:12.5px;color:var(--mut);background:#fff;border:1px solid var(--line);border-radius:8px;padding:7px 12px;margin:0 0 16px}
+.panel{display:block}
+body.tabs .panel{display:none}body.tabs .panel.show{display:block}
+.ph{display:flex;align-items:baseline;gap:12px;margin:2px 0 4px}
+.panel h2{font-size:19px;margin:0;display:flex;align-items:baseline;gap:10px}
+.panel h2 .num{font-family:var(--mono);font-size:12px;color:var(--teal);background:var(--teal-s);padding:1px 7px;border-radius:4px;font-weight:600}
+.panel .hint{font-size:12.5px;color:var(--mut);margin:2px 0 14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px}
+/* ---------- 总览 ---------- */
+.ov{margin-bottom:12px}
+.hero{background:linear-gradient(135deg,#103f3b,#0d5752);color:#eaf4f2;border-radius:12px;padding:14px 22px 15px}
+.hero .k{font-size:11.5px;letter-spacing:.12em;color:#9fd1c9}
+.hero h2{color:#fff;font-size:18px;line-height:1.5;margin:3px 0 6px}
+.hero p{margin:0;font-size:13.5px;line-height:1.75;color:#d9ece8}
+.hero .pts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px 26px;margin:2px 0 6px;padding:0;list-style:none}
+.hero .pts a{display:flex;gap:8px;align-items:flex-start;color:#e6f3f0;font-size:13.5px;line-height:1.6;padding:2px 0}
+.hero .pts a:hover{color:#fff;text-decoration:none}.hero .pts a:hover span.t{text-decoration:underline}
+.hero .pts .i{flex:none;font-family:var(--mono);font-size:11px;font-weight:700;color:#103f3b;background:#9fd1c9;border-radius:4px;padding:0 5px;margin-top:3px;line-height:1.5}
+.hero p.rt{font-size:12.5px;color:#b9dcd6;border-top:1px solid rgba(255,255,255,.14);padding-top:6px;margin-top:4px}
+.kpi{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.kp{padding:13px 15px}.kp .l{font-size:12px;color:var(--mut)}.kp .v{font-size:22px;font-weight:700;letter-spacing:.01em;margin:3px 0 0;font-variant-numeric:tabular-nums}
+.kp .dl{font-size:12px;font-weight:600}.kp .n{font-size:11.5px;color:var(--mut);margin-top:2px}
+.up{color:var(--red)}.dn{color:var(--grn)}.flat{color:var(--mut)}
+.secttl{display:flex;align-items:baseline;gap:10px;margin:14px 0 8px}
+.secttl h3{margin:0;font-size:16px}.secttl.cl{margin-top:18px}.secttl.cl h2{font-size:17px}.secttl span{font-size:12px;color:var(--mut)}
+.board{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.bd{padding:7px 11px 8px;border-left:4px solid #c6d0d2;border-radius:9px}
+.bd.s2,.bd.s1{border-left-color:var(--red)}.bd.s-1,.bd.s-2{border-left-color:var(--grn)}
+.bd .r1{display:flex;justify-content:space-between;align-items:baseline;gap:6px}
+.bd .nm{font-weight:700;font-size:14px}.bd .cd{font-family:var(--mono);font-size:10.5px;color:var(--mut);margin-left:5px}
+.bd .px{font-size:12.5px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bd .r1>span:first-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.bd .r2{display:flex;gap:7px;align-items:flex-start;margin-top:3px}
+.bd .st{flex:none;display:inline-block;font-size:11px;font-weight:600;padding:0 7px;border-radius:9px;line-height:1.7;margin-top:1px}
+.st.p2,.st.p1{background:var(--red-s);color:var(--red)}.st.m1,.st.m2{background:var(--grn-s);color:var(--grn)}.st.n0{background:#eef2f3;color:var(--ink2)}
+.bd .nt{font-size:12px;color:var(--ink2);line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+/* 核心结论卡片 */
+.core{padding:20px 24px 16px;margin:0 0 14px;scroll-margin-top:14px}
+.core .ch{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.core .no{font-family:var(--mono);font-weight:700;font-size:13px;color:#fff;background:var(--deep);border-radius:6px;padding:2px 8px}
+.core .tg{font-size:12px;color:var(--teal2);background:var(--teal-s);border-radius:10px;padding:1px 9px}
+.core .gos{margin-left:auto;display:flex;gap:14px;flex-wrap:wrap}.core .go{font-size:12.5px;font-weight:600}
+.core h3{font-size:17px;line-height:1.55;margin:10px 0 12px;color:var(--ink)}
+.core .g2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:20px}
+.kk{font-size:11.5px;font-weight:700;color:var(--teal);letter-spacing:.08em;margin-bottom:4px}
+.core .g2 p{margin:0;font-size:14px;line-height:1.85;color:var(--ink2)}
+/* 2026-12-04 用户确认：核心结论四块统一为两列网格，左列“新闻概况/下一验证点”，右列“分析研判/风险与反向条件”，同列等宽、同行等高 */
+.core .q4{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin-top:4px}
+.core .q4>div{border-radius:9px;padding:11px 14px 12px}
+.core .q4 .kk{display:block;font-size:11.5px;font-weight:700;letter-spacing:.08em;margin:0 0 5px}
+.core .q4 p{margin:0;font-size:13.5px;line-height:1.8}
+.core .q4 .nw{background:#fff;border:1px solid var(--line)}.core .q4 .nw .kk{color:var(--teal)}.core .q4 .nw p{color:var(--ink2)}
+.core .q4 .an{background:var(--teal-s);border:1px solid transparent}.core .q4 .an .kk{color:var(--teal2)}.core .q4 .an p{color:var(--ink)}
+.core .q4 .wt{background:#f5f8f8}.core .q4 .wt .kk{color:var(--ink2)}.core .q4 .wt p{font-size:13px;line-height:1.7;color:var(--ink2)}
+.core .q4 .rk{background:var(--red-s)}.core .q4 .rk .kk{color:#a3322b}.core .q4 .rk p{font-size:13px;line-height:1.7;color:#7d241f}
+.imp{width:100%;border-collapse:collapse;margin:14px 0 4px;font-size:13px}
+.imp th{font-size:11.5px;color:var(--mut);font-weight:600;text-align:left;border-bottom:1px solid var(--line);padding:5px 8px}
+.imp td{border-bottom:1px solid var(--line2);padding:6px 8px;vertical-align:top;line-height:1.6}
+.imp td.n{white-space:nowrap;font-weight:600;width:96px}.imp td.s{white-space:nowrap;width:86px}
+.imp .st{font-size:11.5px;font-weight:600;padding:1px 8px;border-radius:9px}
+.cw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin-top:10px}
+.cw div{font-size:13px;line-height:1.7;padding:9px 12px;border-radius:8px;background:#f5f8f8;color:var(--ink2)}
+.cw div.rk{background:var(--red-s);color:#7d241f}
+.cw b{display:block;font-size:11.5px;letter-spacing:.06em;margin-bottom:2px}
+.core .mx{margin:10px 0 2px;display:flex;flex-wrap:wrap;gap:6px}.core .mx .chip{cursor:default}
+.core .src{font-size:12px;color:var(--mut);margin-top:10px}.core .src a{color:var(--mut);text-decoration:underline;text-decoration-color:#c5cfd1}
+.core .old{display:none}
+/* 条目一览 */
+.list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.li{display:flex;gap:10px;align-items:flex-start;padding:10px 13px;border-radius:10px;background:#fff;border:1px solid var(--line);color:var(--ink)}
+.li:hover{border-color:var(--teal);text-decoration:none}
+.li .sx{font-family:var(--mono);font-size:11px;color:var(--teal);background:var(--teal-s);border-radius:4px;padding:1px 6px;flex:none;margin-top:2px}
+.li .tt{font-size:13px;line-height:1.55}.li .tt small{display:block;color:var(--mut);font-size:11.5px;margin-top:2px}
+/* ---------- 正文条目 ---------- */
+.anchor{display:block;position:relative;top:-14px;visibility:hidden}
+.item{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 22px 14px;margin:0 0 14px;transition:box-shadow .3s,border-color .3s}
+.item.flash{border-color:var(--teal);box-shadow:0 0 0 3px rgba(14,107,102,.18)}
+.item .ih{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.item .rk{font-family:var(--mono);font-weight:700;font-size:12px;color:#fff;background:var(--teal);border-radius:5px;padding:1px 7px}
+.item .tg{font-size:12px;color:var(--teal2);background:var(--teal-s);border-radius:10px;padding:1px 9px}
+.item .age{font-size:11.5px;color:var(--mut);border:1px solid var(--line);border-radius:10px;padding:0 8px}
+.item .age.new{color:var(--red);border-color:#efc9c5}
+.item h3{font-size:16px;line-height:1.6;margin:9px 0 10px}
+.item .vd{background:#f4f9f8;border:1px solid #cfe3e0;border-left:4px solid var(--teal);border-radius:8px;padding:10px 14px;margin:0 0 12px}
+.item .vd p{margin:3px 0;font-size:13.5px;line-height:1.75}.item .vd p.c{font-weight:600;color:var(--ink)}
+.item .vd p.rk2{color:#8a2721;background:var(--red-s);border-radius:5px;padding:4px 9px;margin:6px 0}
+.item .vd p.x{font-size:13px;color:var(--ink2)}
+.item .fv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}
+.item .blk{margin:0}.item .kicker{font-size:11.5px;font-weight:700;color:var(--teal);letter-spacing:.08em;margin-bottom:3px}
+.item .blk ul{margin:0;padding-left:18px}.item .blk li{font-size:13.5px;line-height:1.8;color:var(--ink2);margin:0 0 5px}
+.item .mx{margin:10px 0 4px;display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:12px;border-radius:10px;padding:1px 9px;background:#eef2f3;color:var(--ink2)}
+.chip b{margin-right:4px}.chip.p1,.chip.p2{background:var(--red-s);color:var(--red)}.chip.m1,.chip.m2{background:var(--grn-s);color:var(--grn)}
+.item .srcs{font-size:12px;color:var(--mut);border-top:1px dashed var(--line);padding-top:8px;margin-top:8px}
+.item .srcs b{margin-right:8px;color:var(--ink2)}.item .srcs a{color:var(--mut);text-decoration:underline;text-decoration-color:#c5cfd1}
+/* ---------- 行情与日历 ---------- */
+.panel h4{font-size:14px;margin:18px 0 8px;color:var(--ink)}
+.tw{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:12px;padding:4px 6px}
+.tw table{width:100%;border-collapse:collapse;font-size:13px}
+.tw th{font-size:11.5px;color:var(--mut);font-weight:600;text-align:right;padding:8px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+.tw th:first-child{text-align:left}
+.tw td{padding:8px 10px;border-bottom:1px solid var(--line2);font-variant-numeric:tabular-nums}
+.tw tr:last-child td{border-bottom:0}
+.tw td.num{text-align:right}.tw td.nm{font-weight:600;white-space:nowrap}.tw .cd{font-family:var(--mono);font-size:10.5px;color:var(--mut);margin-left:6px;font-weight:400}
+.tw td.up{color:var(--red)}.tw td.dn{color:var(--grn)}
+.tw .sub{font-size:12px;color:var(--mut)}
+.mk2{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:16px;align-items:start}
+.panel p.sub,.panel .anncard p{font-size:13px;color:var(--ink2)}
+.anncard{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px}
+.anncard .rest{display:none}
+.usbar{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 10px}.usc{background:#fff;border:1px solid var(--line);border-radius:9px;padding:6px 12px;font-size:13px;display:flex;gap:8px}.usc .n{color:var(--ink2)}.usc .v{font-weight:600;font-variant-numeric:tabular-nums}.usc .v.up{color:var(--red)}.usc .v.dn{color:var(--grn)}
+.panel .hint .chip{font-size:11px}
+footer{font-size:12px;color:var(--mut);margin-top:26px;padding-top:12px;border-top:1px solid var(--line)}
+/* ---------- 窄屏 ---------- */
+@media(max-width:1480px){.bd .cd{display:none}.bd .px{font-size:12px}}
+@media(max-width:1180px){.board{grid-template-columns:repeat(2,minmax(0,1fr))}.mk2{grid-template-columns:1fr}}
+@media(max-width:900px){
+ .app{grid-template-columns:1fr}
+ .side{position:sticky;top:0;z-index:5;height:auto;max-width:100vw;flex-direction:row;align-items:center;gap:8px;padding:8px 12px;overflow-x:auto;border-right:0;border-bottom:1px solid var(--line)}
+ .brand{border:0;margin:0;padding:0}.brand div{display:none}.grp,.side .foot,.nav .subs,.nav a .ct{display:none!important}
+ .nav{display:flex;gap:4px}.nav a{white-space:nowrap;padding:6px 10px}
+ .main{padding:16px 16px 30px}.imp td.n{width:auto}.imp td.s{width:auto}.imp{font-size:12.5px}.top h1{font-size:19px}.core .g2,.core .q4,.cw,.item .fv,.list{grid-template-columns:1fr}.core{padding:16px}.item{padding:14px 15px}
+ .top .meta{text-align:left}.anchor{top:-64px}.core{scroll-margin-top:64px}
+}
+@media(max-width:560px){.board{grid-template-columns:1fr}.bd .r1{flex-wrap:wrap}.hero{padding:13px 15px}.hero h2{font-size:16.5px}.hero .pts{grid-template-columns:1fr}}
+@media print{.side{display:none}.app{display:block}body.tabs .panel{display:block!important}.core,.item{break-inside:avoid}}
+</style></head><body><div class="app"><aside class="side"><div class="brand"><span class="lg">AI</span><div><b>AI产业链信息追踪</b><span>八家核心标的 · 午后报</span></div></div><div class="grp">概览</div><div class="nav"><a href="#p-s01" data-p="p-s01"><svg viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>今日总览</a></div><div class="grp">正文</div><div class="nav"><a href="#p-s02" data-p="p-s02"><svg viewBox="0 0 24 24"><path d="M4 17l6-6 4 4 6-8"/></svg>技术迭代<span class="ct">1</span></a><div class="subs" data-p="p-s02"><a href="#ev-SAMSUNG_SKHYNIX_HBM4E_SAMPLES_MASS_PRODUCTION_2027_CES_RUBIN_YONHAP_20261209"><span class="d "></span>HBM4E送样完成，2027年量产</a></div><a href="#p-s03" data-p="p-s03"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zM2 12h20M12 2c3 3 3 17 0 20M12 2c-3 3-3 17 0 20"/></svg>地缘政治与宏观<span class="ct">4</span></a><div class="subs" data-p="p-s03"><a href="#ev-CHIP_BILLS_OVERWATCH_SECURITY_MATCH_IN_FINAL_NDAA_SCOTT_CLEARED_WARREN_EXPECTS_ALL_20261208"><span class="d m"></span>芯片条款文本公布进入表决</a><a href="#ev-NDAA_TEXT_SEC10323_SME_MULTILATERAL_ALIGNMENT_SERVICING_PERMISSION_TEL_MINUS_5P9_20261209"><span class="d "></span>设备维修改为许可制</a><a href="#ev-KHAZNA_UAE_US_AI_CAMPUS_FIRST_200MW_COMPLETE_COMMISSIONING_BACKFILL_20261208"><span class="d "></span>阿联酋园区首期200MW完工</a><a href="#ev-CN_MFA_OPPOSES_NDAA_CHINA_CONTENT_MEGASPEED_STANCE_CONSISTENT_NO_COUNTERMEASURE_20261209"><span class="d "></span>外交部反对，未宣布反制</a></div><a href="#p-s04" data-p="p-s04"><svg viewBox="0 0 24 24"><path d="M3 21V7l9-4 9 4v14M9 21v-6h6v6"/></svg>公司与产业链<span class="ct">0</span></a><div class="subs" data-p="p-s04"></div></div><div class="grp">数据</div><div class="nav"><a href="#p-s05" data-p="p-s05"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg>盘面与公告</a><a href="#p-s06" data-p="p-s06"><svg viewBox="0 0 24 24"><path d="M4 5h16v16H4zM4 9h16M9 3v4M15 3v4"/></svg>关键事件日历</a></div><div class="foot">报告日 <b>2026-12-09</b><br>研究截止 <b>北京时间12月9日16:15</b><br>行情 A股为12月9日完整收盘；美股为12月8日完整收盘<br>上一期：<a href="20261209_AI产业链信息追踪晨报.html">12月9日晨报</a></div></aside><main class="main"><div class="top"><div><div class="crumb">AI产业链信息追踪 / 2026年12月9日</div><h1>AI产业链信息追踪午后报</h1></div><div class="meta">研究截止 <b>北京时间12月9日16:15</b><br>覆盖窗口 12月9日07:30至16:15</div></div><p class="edn">午后报。覆盖12月9日07:30至16:15：A股收盘、国防授权法案芯片与设备条款文本、外交部回应；一条补录。</p><section class="panel" id="p-s01"><div class="ov"><div class="hero"><div class="k">本期核心要闻概况</div><h2>国防授权法案文本列入芯片安全法与对华先进芯片出口许可要求，设备维修改为须经美方许可；众院12月9日审议</h2><ul class="pts"><li><a href="#core-1"><span class="i">01</span><span class="t">芯片安全法入文本，众院规则委员会审议</span></a></li><li><a href="#core-2"><span class="i">02</span><span class="t">设备维修改许可制，东京电子跌5.9%</span></a></li><li><a href="#core-3"><span class="i">03</span><span class="t">阿联酋园区首期200兆瓦完工进入调试</span></a></li><li><a href="#core-4"><span class="i">04</span><span class="t">外交部坚决反对，未宣布反制</span></a></li><li><a href="#core-5"><span class="i">05</span><span class="t">HBM4E送样完成，2027年量产</span></a></li></ul><p class="rt">评级：中际旭创、新易盛维持负面，理由新增芯片安全机制入法；源杰科技维持小幅正面；其余维持。</p></div></div><div class="secttl"><h3>八家研判看板</h3><span>重点关注四家在前；颜色按A股口径，红为正面、绿为负面</span></div><div class="board"><div class="card bd s0"><div class="r1"><span><span class="nm">腾景科技</span><span class="cd">688195.SH</span></span><span class="px">111.11元，+0.89%</span></div><div class="r2"><span class="st n0">中性</span><div class="nt" title="本期无公司新信息；涨0.89%">本期无公司新信息；涨0.89%</div></div></div><div class="card bd s0"><div class="r1"><span><span class="nm">世运电路</span><span class="cd">603920.SH</span></span><span class="px">36.06元，-1.42%</span></div><div class="r2"><span class="st n0">中性</span><div class="nt" title="本期无公司新信息">本期无公司新信息</div></div></div><div class="card bd s1"><div class="r1"><span><span class="nm">源杰科技</span><span class="cd">688498.SH</span></span><span class="px">721.31元，-4.36%</span></div><div class="r2"><span class="st p1">小幅正面</span><div class="nt" title="设备维修许可入文本，风险上升">设备维修许可入文本，风险上升</div></div></div><div class="card bd s1"><div class="r1"><span><span class="nm">天孚通信</span><span class="cd">300394.SZ</span></span><span class="px">137.19元，-2.01%</span></div><div class="r2"><span class="st p1">小幅正面</span><div class="nt" title="本期无公司新信息">本期无公司新信息</div></div></div><div class="card bd s-1"><div class="r1"><span><span class="nm">中际旭创</span><span class="cd">300308.SZ</span></span><span class="px">404.52元，-2.99%</span></div><div class="r2"><span class="st m1">负面</span><div class="nt" title="芯片安全机制入法，海外提货承压">芯片安全机制入法，海外提货承压</div></div></div><div class="card bd s-1"><div class="r1"><span><span class="nm">新易盛</span><span class="cd">300502.SZ</span></span><span class="px">177.40元，-4.22%</span></div><div class="r2"><span class="st m1">负面</span><div class="nt" title="同上；跌幅居六家前列">同上；跌幅居六家前列</div></div></div><div class="card bd s1"><div class="r1"><span><span class="nm">Lumentum</span><span class="cd">LITE.O</span></span><span class="px">557.22美元，+0.89%</span></div><div class="r2"><span class="st p1">小幅正面</span><div class="nt" title="关键矿产反制为潜在成本风险">关键矿产反制为潜在成本风险</div></div></div><div class="card bd s0"><div class="r1"><span><span class="nm">Coherent</span><span class="cd">COHR.N</span></span><span class="px">230.50美元，-3.54%</span></div><div class="r2"><span class="st n0">中性</span><div class="nt" title="无公司新闻，下跌原因未核">无公司新闻，下跌原因未核</div></div></div></div><div class="secttl cl"><h2><span class="num">§ 01</span>核心结论</h2><span>按对八家标的的影响排序；每条可跳到正文</span></div><section class="card core" id="core-1"><div class="ch"><span class="no">01</span><span class="tg">地缘与宏观</span><span class="gos"><a class="go" href="#ev-CHIP_BILLS_OVERWATCH_SECURITY_MATCH_IN_FINAL_NDAA_SCOTT_CLEARED_WARREN_EXPECTS_ALL_20261208">查看正文 §03-1 →</a></span></div><h3>国防授权法案协商文本公布，芯片安全法与对受关注国家先进芯片出口许可要求列入，众院规则委员会12月9日审议；中际旭创、新易盛维持负面。</h3><div class="q4"><div class="nw"><span class="kk">新闻概况</span><p>众院规则委员会发布H.R. 11244（2027财年国防授权法案）文本，页脚为美东12月8日17:30。目录第CIII编列入“芯片安全法”（第10301至10306条，对受管制集成电路的出口、再出口与境内转移设定芯片安全机制要求）与第10321条“向受关注国家出口受管制集成电路的许可要求”。彭博称文本阻止Blackwell级芯片对华销售至少18个月并限制境外远程使用。规则委员会美东12月9日12:00审议，众院最早本周表决。外交部12月9日表示坚决反对。</p></div><div class="an"><span class="kk">分析研判</span><p>立法阶段由晨报的“同意并入”推进到“文本公布、进入表决程序”，判断条款随法案在年内或1月初通过的概率上升。芯片安全机制把位置核验变为法定出口条件，东南亚、中东集群2027年的服务器到货须先满足核验，中际旭创、新易盛随整机出海的800G与1.6T模块，2027年一季度至二季度提货后移的判断维持，负面评级与上期相同。条款不涉及光模块出口，北美自建机房2027年订单不受影响，资本开支预警未触发，Lumentum、Coherent评级维持。</p></div><div class="wt"><span class="kk">下一验证点</span><p>美东12月9日规则委员会审议与众院表决；参院表决与总统签署时间；第10306条芯片安全机制的实施时限与适用国家。</p></div><div class="rk"><span class="kk">风险与反向条件</span><p>两院年内通过且核验实施早于预期，两家模块厂2027年上半年海外出货低于排产。判断不成立的条件：表决删去芯片安全机制或推迟至2028年后实施。</p></div></div><div class="mx"><span class="chip m1" title="2027年上半年海外集群提货后移；维持负面"><b>中际旭创</b>负面</span><span class="chip m1" title="同上；维持负面"><b>新易盛</b>负面</span></div><div class="src">来源：<a href="https://rules.house.gov/bill/119/NDAA-FY-27" target="_blank" rel="noopener">美国众议院规则委员会｜H.R. 11244 Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027（文本页脚：美东12月8日17:30；12月9日12:00审议）</a> · <a href="https://en.bloomingbit.io/feed/news/126231" target="_blank" rel="noopener">彭博报道（Bloomingbit转载，美西12月8日20:00）｜US Congress Pushes Tougher China AI Chip Export Curbs</a></div><p class="old">彭博称文本含Blackwell级对华禁售18个月与境外远程使用限制；外交部表示坚决反对，特朗普同日公开为英伟达辩护。</p></section><section class="card core" id="core-2"><div class="ch"><span class="no">02</span><span class="tg">地缘与宏观</span><span class="gos"><a class="go" href="#ev-NDAA_TEXT_SEC10323_SME_MULTILATERAL_ALIGNMENT_SERVICING_PERMISSION_TEL_MINUS_5P9_20261209">查看正文 §03-2 →</a></span></div><h3>国防授权法案文本列入设备管制多边协调条款，设备维修由禁止改为须经美方许可；东京电子早盘跌5.9%，源杰科技维持小幅正面。</h3><div class="q4"><div class="nw"><span class="kk">新闻概况</span><p>H.R. 11244目录第CIII编第10323条为“半导体制造设备管制的多边协调”。彭博称该条款源自MATCH法案，覆盖ASML、东京电子等对华设备出口，受管制设备的维护与维修须经美方批准；南华早报称原拟议的维修禁令已软化为许可制，盟国未同步时美方可单边行动。12月9日东京电子早盘跌5.9%；A股科创50指数涨1.09%，光刻机板块涨幅居前，中芯国际A股涨1.24%，源杰科技跌4.36%。</p></div><div class="an"><span class="kk">分析研判</span><p>条款以推动盟国同步管制为主，维修改为许可制，较原提案温和，未直接禁止对华出售化合物半导体设备。源杰科技咸阳二期等国内光芯片扩产依赖进口外延、刻蚀与测试设备，2027年设备故障后的停机与备件周期可能拉长，二期爬坡节奏存在风险；在设备清单公布前不调整评级，源杰科技维持小幅正面，设备风险由“条款待定”转为“已入文本”。中际旭创、新易盛的高速芯片以海外采购为主，影响有限；腾景科技、世运电路无直接暴露。</p></div><div class="wt"><span class="kk">下一验证点</span><p>两院表决结果；商务部依第10323条与盟国的协调安排；受管制设备清单是否覆盖化合物半导体外延与刻蚀设备。</p></div><div class="rk"><span class="kk">风险与反向条件</span><p>清单覆盖化合物半导体产线设备，源杰科技2027年二期爬坡放缓。判断不成立的条件：清单不含相关设备，或维修许可给予一般授权。</p></div></div><div class="mx"><span class="chip n0">八家标的均为中性</span></div><div class="src">来源：<a href="https://rules.house.gov/sites/evo-subsites/republicans-rules.house.gov/files/documents/ndaa27_hr_xml.pdf" target="_blank" rel="noopener">美国众议院规则委员会｜H.R. 11244文本PDF（目录第CIII编）</a> · <a href="https://www.scmp.com/tech/tech-war/article/3377386/us-congress-weigh-2027-defence-bill-plugging-china-ai-chip-export-loopholes" target="_blank" rel="noopener">南华早报｜US Congress to weigh 2027 defence bill plugging China AI chip export loopholes（12月9日13:12）</a></div><p class="old">条款未直接禁售，但国内光芯片扩产的进口设备维护周期风险上升；A股科创50涨1.09%，设备与中芯国际走强。</p></section><section class="card core" id="core-3"><div class="ch"><span class="no">03</span><span class="tg">地缘与宏观</span><span class="gos"><a class="go" href="#ev-KHAZNA_UAE_US_AI_CAMPUS_FIRST_200MW_COMPLETE_COMMISSIONING_BACKFILL_20261208">查看正文 §03-3 →</a></span></div><h3>阿联酋—美国AI园区首期200兆瓦两栋机房完工并进入调试（12月8日，本期补录）；中东集群2027年进场取决于许可与核验，八家维持。</h3><div class="q4"><div class="nw"><span class="kk">新闻概况</span><p>G42旗下Khazna 12月8日在迪拜宣布，阿联酋—美国AI园区首期两栋机房完工并进入调试，对应首期200兆瓦算力容量，下一期建设开始动员。星门阿联酋为园区内规划1吉瓦的集群，园区整体规划5吉瓦，首期约占星门阿联酋的20%。报道列出的合作方包括G42、OpenAI、甲骨文、英伟达、思科与软银；Tbreak引The National称，G42表示星门阿联酋仍处一期、商业模式有所调整；阿治曼100兆瓦机房将在数月内交付客户。</p></div><div class="an"><span class="kk">分析研判</span><p>首期200兆瓦按GB300级机柜推算可容纳约十万颗GPU量级，若2027年上半年完成服务器进场，对应中际旭创、新易盛的800G与1.6T模块需求。机房端不再是瓶颈，中东集群订单时点转由美方许可续期与即将入法的位置核验决定。“商业模式调整”与星门项目节奏放缓的报道方向一致，二期以后的规模与时间不确定，本期不构成上调理由；两家模块厂负面评级维持，理由仍为东南亚集群提货后移与2028年增速放缓。资本开支预警未触发。</p></div><div class="wt"><span class="kk">下一验证点</span><p>首期机房GPU服务器到货与上线时间；星门阿联酋二期规模与商业模式；美方对阿联酋运营商的许可续期与位置核验安排。</p></div><div class="rk"><span class="kk">风险与反向条件</span><p>首期上线推迟或美方暂停新许可，中东集群2027年订单后移。判断不成立的条件：首期在2027年一季度上线且二期按原规模推进。</p></div></div><div class="mx"><span class="chip n0">八家标的均为中性</span></div><div class="src">来源：<a href="https://menafn.com/1112080757/UAE-US-AI-Campus-Construction-Of-First-200MW-Completed-Commissioning-Phase-Begins" target="_blank" rel="noopener">Khaleej Times（MENAFN转载，12月8日）｜UAE-US AI Campus: Construction Of First 200MW Completed, Commissioning Phase Begins</a> · <a href="https://tbreak.com/uae-us-ai-campus-first-200mw-construction-complete/" target="_blank" rel="noopener">Tbreak（引Khazna新闻稿与The National，12月8日）｜UAE–US AI Campus Finishes Buildings for First 200MW</a></div><p class="old">首期约占星门阿联酋1吉瓦的20%，G42称星门仍处一期、商业模式有调整；不足以抵消东南亚集群后移。</p></section><section class="card core" id="core-4"><div class="ch"><span class="no">04</span><span class="tg">地缘与宏观</span><span class="gos"><a class="go" href="#ev-CN_MFA_OPPOSES_NDAA_CHINA_CONTENT_MEGASPEED_STANCE_CONSISTENT_NO_COUNTERMEASURE_20261209">查看正文 §03-4 →</a></span></div><h3>外交部表示坚决反对美国国会借国防授权法案夹带涉华消极内容，就Megaspeed起诉称立场一贯；未宣布反制措施，八家维持。</h3><div class="q4"><div class="nw"><span class="kk">新闻概况</span><p>外交部发言人毛宁12月9日表示，坚决反对美国国会借国防授权法案夹带涉华消极内容，将经贸科技问题政治化、工具化、武器化，干扰破坏正常的科技交流合作。就美情报部门涉人工智能的报道表示严重关切，称中方将坚决维护中国企业正当权益。就美国司法部指控Megaspeed高管协助转移服务器，毛宁称“具体情况我不了解，对于美国输华芯片的问题，中方的立场是一贯的。”截至截稿，商务部发言人谈话与政策发布栏目均无新增。</p></div><div class="an"><span class="kk">分析研判</span><p>回应停留在外交表态，未附带具体措施，判断反制节点更可能出现在法案签署之后。若商务部收紧铟、镓等关键矿产出口许可，Lumentum、Coherent的磷化铟衬底与外延供应成本上升，影响2027年激光器与光交换产能扩张的成本；源杰科技等国内激光器厂商的原料保障相对占优。本期无反制动作，八家评级与上期相比均维持；中际旭创、新易盛的负面评级来自美方条款本身，与中方回应无关，资本开支预警未触发。</p></div><div class="wt"><span class="kk">下一验证点</span><p>法案签署前后商务部是否出台反制；铟、镓等关键矿产出口许可的审批节奏；12月17日卢特尼克听证对中方反应的表述。</p></div><div class="rk"><span class="kk">风险与反向条件</span><p>商务部若对美国半导体企业实施出口管制或清单措施，Lumentum、Coherent在华供应链成本上升。判断不成立的条件：法案签署后中方仍只作表态。</p></div></div><div class="mx"><span class="chip n0">八家标的均为中性</span></div><div class="src">来源：<a href="https://zhibo.sina.com.cn/api/zhibo/feed?zhibo_id=152&amp;page=1&amp;page_size=100" target="_blank" rel="noopener">新浪财经7×24快讯｜外交部发言人毛宁12月9日例行记者会答问（15:24、15:30）</a></div><p class="old">商务部发布栏目无新增出口管制；反制若落在铟、镓等关键矿产许可，Lumentum、Coherent的磷化铟供应链首当其冲。</p></section><section class="card core" id="core-5"><div class="ch"><span class="no">05</span><span class="tg">技术迭代</span><span class="gos"><a class="go" href="#ev-SAMSUNG_SKHYNIX_HBM4E_SAMPLES_MASS_PRODUCTION_2027_CES_RUBIN_YONHAP_20261209">查看正文 §02-1 →</a></span></div><h3>三星、SK海力士HBM4E均已完成送样，SK海力士目标2027年量产；GPU代际节奏未受存储制约，八家维持。</h3><div class="q4"><div class="nw"><span class="kk">新闻概况</span><p>韩联社12月9日报道，三星电子、SK海力士与美光将在2027年1月6日至9日的CES上展示AI存储产品。三星HBM4自2月起批量出货，7月已送样第七代HBM4E；SK海力士已完成HBM4E客户送样，目标明年量产，其12层HBM4用于英伟达Vera Rubin平台。报道未给出产能、良率或客户认证结论，快讯所称SK海力士展示用于Rubin Ultra的16层HBM在该稿中未出现。</p></div><div class="an"><span class="kk">分析研判</span><p>HBM4E量产目标落在2027年，对应英伟达Rubin之后的平台，两家供应商均已送样，判断2027年GPU出货不受HBM代际制约，中际旭创、新易盛1.6T与3.2T的需求节奏不因存储而后移，影响的是2027年下半年至2028年订单的时间表，与上期判断一致。报道只提供时间表，没有产能与认证信息，属中性印证，八家评级维持；存储价格信息按信源通道表不跟踪，资本开支预警未触发。</p></div><div class="wt"><span class="kk">下一验证点</span><p>12月17日美光业绩中的HBM4产能与HBM4E进度；CES 2027上三星、SK海力士对HBM4E量产与英伟达认证的表述。</p></div><div class="rk"><span class="kk">风险与反向条件</span><p>HBM4E量产推迟或认证延期，英伟达2027年下半年平台出货后移，两家模块厂3.2T导入延后。判断不成立的条件：两家按期量产。</p></div></div><div class="mx"><span class="chip n0">八家标的均为中性</span></div><div class="src">来源：<a href="https://www.koreatimes.co.kr/business/tech-science/20261209/samsung-sk-hynix-to-showcase-latest-ai-memory-chips-at-ces-2027" target="_blank" rel="noopener">韩联社（The Korea Times转载，12月9日13:53 KST）｜Samsung, SK hynix to showcase latest AI memory chips at CES 2027</a></div><p class="old">韩联社称三星HBM4自2月批量出货，12层HBM4用于英伟达Vera Rubin；报道无产能与良率数据。</p></section><div class="secttl"><h3>本期全部条目</h3><span>点击跳转到正文</span></div><div class="list"><a class="li" href="#ev-SAMSUNG_SKHYNIX_HBM4E_SAMPLES_MASS_PRODUCTION_2027_CES_RUBIN_YONHAP_20261209"><span class="sx">§02-1</span><span class="tt">HBM4E送样完成，2027年量产<small>HBM代际 · 本期新增</small></span></a><a class="li" href="#ev-CHIP_BILLS_OVERWATCH_SECURITY_MATCH_IN_FINAL_NDAA_SCOTT_CLEARED_WARREN_EXPECTS_ALL_20261208"><span class="sx">§03-1</span><span class="tt">芯片条款文本公布进入表决<small>出口管制 · 重点专题 · 存量主线 · 本期更新</small></span></a><a class="li" href="#ev-NDAA_TEXT_SEC10323_SME_MULTILATERAL_ALIGNMENT_SERVICING_PERMISSION_TEL_MINUS_5P9_20261209"><span class="sx">§03-2</span><span class="tt">设备维修改为许可制<small>设备管制 · 本期新增</small></span></a><a class="li" href="#ev-KHAZNA_UAE_US_AI_CAMPUS_FIRST_200MW_COMPLETE_COMMISSIONING_BACKFILL_20261208"><span class="sx">§03-3</span><span class="tt">阿联酋园区首期200MW完工<small>海外集群进度 · 本期补录 · 本期新增</small></span></a><a class="li" href="#ev-CN_MFA_OPPOSES_NDAA_CHINA_CONTENT_MEGASPEED_STANCE_CONSISTENT_NO_COUNTERMEASURE_20261209"><span class="sx">§03-4</span><span class="tt">外交部反对，未宣布反制<small>中方回应 · 本期新增</small></span></a></div></section><section class="panel" id="p-s02"><h2><span class="num">§ 02</span>技术迭代</h2><p class="hint">大模型、GPU/TPU与自研芯片、存储、光互联与封装：从技术验证到生产采用，判断对八家标的价值量和竞争位置的影响。</p>
+<span class="anchor" id="ev-SAMSUNG_SKHYNIX_HBM4E_SAMPLES_MASS_PRODUCTION_2027_CES_RUBIN_YONHAP_20261209"></span><article class="item">
+  <div class="ih"><span class="rk">1</span><span class="tg">HBM代际</span><span class="age new">本期新增</span></div>
+  <h3>三星电子、SK海力士将在CES 2027展示AI存储新品；三星HBM4自2月起批量出货、7月送样HBM4E，SK海力士HBM4E已完成客户送样、目标明年量产</h3>
+  <div class="vd"><p class="c"><b>研判：</b>八家评级维持：三星、SK海力士HBM4E均已送样、2027年量产，GPU代际节奏未受存储制约；对两家模块厂1.6T与3.2T节奏为中性印证。</p><p class="x"><b>下一验证点：</b>12月17日美光业绩的HBM4产能；CES 2027上HBM4E的量产与认证表述。</p></div>
+  <div class="fv"><div class="blk"><div class="kicker">关键事实</div><ul><li>韩联社12月9日报道，三星电子、SK海力士与美光将在2027年1月6日至9日的CES上展示AI存储产品；三星HBM4自2月起批量出货，7月已送样第七代HBM4E。</li><li>同一报道称，SK海力士已完成HBM4E的客户送样，目标明年量产；其12层HBM4用于英伟达Vera Rubin平台。</li></ul></div><div class="blk view"><div class="kicker">分析</div><ul><li>HBM4E量产目标落在2027年，对应英伟达Rubin之后的平台；两家供应商均已送样，判断2027年GPU出货不受HBM代际制约，中际旭创、新易盛1.6T与3.2T的需求节奏不因存储而后移。</li><li>报道未给出产能、良率或认证结论，只能作为时间表的中性印证；八家评级维持。</li></ul></div></div>
+  <div class="mx"><span class="chip n0">八家标的均为中性</span></div>
+  <div class="srcs"><b>来源</b><a href="https://www.koreatimes.co.kr/business/tech-science/20261209/samsung-sk-hynix-to-showcase-latest-ai-memory-chips-at-ces-2027" target="_blank">韩联社（The Korea Times转载，12月9日13:53 KST）｜Samsung, SK hynix to showcase latest AI memory chips at CES 2027</a> · <a href="https://zhibo.sina.com.cn/api/zhibo/feed?zhibo_id=152&page=1&page_size=100" target="_blank">新浪财经7×24快讯（接口，窗口12月9日07:30至16:10）</a></div>
+</article></section><section class="panel" id="p-s03"><h2><span class="num">§ 03</span>地缘政治与宏观</h2><p class="hint">出口管制与关税、北美资本开支与融资、利率、国内政策：判断对八家标的订单节奏、估值和成本的影响。</p>
+<span class="anchor" id="ev-CHIP_BILLS_OVERWATCH_SECURITY_MATCH_IN_FINAL_NDAA_SCOTT_CLEARED_WARREN_EXPECTS_ALL_20261208"></span><article class="item">
+  <div class="ih"><span class="rk">1</span><span class="tg">出口管制 · 重点专题</span><span class="age">存量主线 · 本期更新</span></div>
+  <h3>国防授权法案协商文本公布，芯片安全法与“向受关注国家出口受管制集成电路的许可要求”列入第CIII编；众院规则委员会美东12月9日审议</h3>
+  <div class="vd"><p class="c"><b>研判：</b>对中际旭创、新易盛维持负面：芯片安全机制入法进入表决，2027年上半年海外集群提货继续后移；北美订单不受影响，其余六家维持。</p><p class="rk2"><b>风险提示：</b>若两院年内通过且芯片安全机制实施早于预期，两家模块厂2027年上半年东南亚、中东集群出货可能低于排产。</p><p class="x"><b>下一验证点：</b>美东12月9日规则委员会审议与众院表决；参院表决与总统签署；第10306条的实施时限。</p></div>
+  <div class="fv"><div class="blk"><div class="kicker">关键事实</div><ul><li>众院规则委员会发布H.R. 11244（2027财年国防授权法案）文本，页脚为美东12月8日17:30；目录第CIII编A分编为“芯片安全法”（第10301至10306条），第10306条对受管制集成电路产品的出口、再出口与境内转移设定芯片安全机制要求。</li><li>同编第10321条为“向受关注国家出口受管制集成电路的许可要求”，第10322条涉及出口管制执法、许可处理与影响评估；规则委员会定于美东12月9日12:00（北京时间12月10日01:00）审议，众院最早本周表决，此后须参院通过与总统签署。</li><li>彭博与南华早报称，文本纳入AI OVERWATCH内容：阻止Blackwell级芯片对华及受关注国家销售至少18个月，并限制中国企业经境外机房远程使用先进芯片；芯片安全法要求对出口芯片实施位置追踪或库存监控。</li><li>特朗普美东12月8日发帖称，称赞克鲁兹参议员反击对英伟达造成损害的参议员，称英伟达“是（曾是！）世界上最重要的公司”；文本仍需总统签署。</li></ul></div><div class="blk view"><div class="kicker">分析</div><ul><li>芯片安全机制把位置核验从英伟达自愿推行的软件变为法定出口条件，东南亚、中东集群2027年的服务器到货须先满足核验要求；中际旭创、新易盛随整机发往这些集群的800G与1.6T模块，2027年一季度至二季度提货后移的判断维持，负面评级不变。</li><li>条款只针对集成电路及其远程使用，不涉及光模块与光器件出口；北美自建机房2027年订单不受直接影响，资本开支预警未触发。Lumentum、Coherent的光交换与激光器需求以美国云厂商为主，评级维持。</li><li>总统对英伟达的公开支持与国会立场存在分歧，但国防授权法案为必过法案，单独否决芯片条款的可能性低；判断条款随法案在年内或1月初通过的概率较晨报上升。</li></ul></div></div>
+  <div class="mx"><span class="chip m1"><b>中际旭创</b>负面</span><span class="chip m1"><b>新易盛</b>负面</span></div>
+  <div class="srcs"><b>来源</b><a href="https://rules.house.gov/bill/119/NDAA-FY-27" target="_blank">美国众议院规则委员会｜H.R. 11244 Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027（文本页脚：美东12月8日17:30；12月9日12:00审议）</a> · <a href="https://en.bloomingbit.io/feed/news/126231" target="_blank">彭博报道（Bloomingbit转载，美西12月8日20:00）｜US Congress Pushes Tougher China AI Chip Export Curbs</a> · <a href="https://www.scmp.com/tech/tech-war/article/3377386/us-congress-weigh-2027-defence-bill-plugging-china-ai-chip-export-loopholes" target="_blank">南华早报｜US Congress to weigh 2027 defence bill plugging China AI chip export loopholes（12月9日13:12）</a></div>
+</article>
+<span class="anchor" id="ev-NDAA_TEXT_SEC10323_SME_MULTILATERAL_ALIGNMENT_SERVICING_PERMISSION_TEL_MINUS_5P9_20261209"></span><article class="item">
+  <div class="ih"><span class="rk">2</span><span class="tg">设备管制</span><span class="age new">本期新增</span></div>
+  <h3>国防授权法案文本列入“半导体制造设备管制的多边协调”条款，此前拟议的设备维修禁令改为须经美方许可；东京电子早盘跌5.9%，A股半导体设备与中芯国际收涨</h3>
+  <div class="vd"><p class="c"><b>研判：</b>源杰科技维持小幅正面：设备维修许可写入文本，2027年咸阳二期设备维护周期风险上升；条款未直接禁售，评级不调；其余七家维持。</p><p class="rk2"><b>风险提示：</b>若受管制设备清单覆盖化合物半导体外延与刻蚀设备，源杰科技2027年二期产能爬坡可能放缓。</p><p class="x"><b>下一验证点：</b>众院与参院表决；商务部据第10323条与盟国的协调安排与设备清单。</p></div>
+  <div class="fv"><div class="blk"><div class="kicker">关键事实</div><ul><li>H.R. 11244目录第CIII编C分编第10323条为“半导体制造设备管制的多边协调”；彭博称该条款源自MATCH法案，覆盖ASML、东京电子等企业的对华设备出口，并要求受管制设备的维护与维修须经美方批准。</li><li>南华早报称，文本推动盟国切断对中国晶圆厂的设备维护，此前拟议的维修禁令已软化为须经美方许可；若盟国未达成同步管制，美方可单边采取措施。</li><li>东京电子12月9日早盘跌5.9%（快讯）；同日A股科创50指数涨1.09%，量子科技、光刻机板块涨幅居前，中芯国际A股收涨1.24%；源杰科技收跌4.36%。</li></ul></div><div class="blk view"><div class="kicker">分析</div><ul><li>源杰科技咸阳二期等国内光芯片扩产依赖进口外延、刻蚀与测试设备，维修改为许可制意味着2027年设备故障后的停机与备件周期可能拉长；条款以多边协调为主、未直接禁售，源杰科技维持小幅正面，设备风险由“条款待定”转为“已入文本”。</li><li>国内光芯片与磷化铟扩产若因设备维护受阻，国产连续波光源与EML的放量时间可能后移，对中际旭创、新易盛的国产芯片导入影响有限（其高速芯片以海外采购为主）；腾景科技、世运电路无直接暴露。</li></ul></div></div>
+  <div class="mx"><span class="chip n0">八家标的均为中性</span></div>
+  <div class="srcs"><b>来源</b><a href="https://rules.house.gov/sites/evo-subsites/republicans-rules.house.gov/files/documents/ndaa27_hr_xml.pdf" target="_blank">美国众议院规则委员会｜H.R. 11244文本PDF（目录第CIII编）</a> · <a href="https://www.scmp.com/tech/tech-war/article/3377386/us-congress-weigh-2027-defence-bill-plugging-china-ai-chip-export-loopholes" target="_blank">南华早报｜US Congress to weigh 2027 defence bill plugging China AI chip export loopholes（12月9日13:12）</a> · <a href="https://zhibo.sina.com.cn/api/zhibo/feed?zhibo_id=152&page=1&page_size=100" target="_blank">新浪财经7×24快讯（接口，窗口12月9日07:30至16:10）</a></div>
+</article>
+<span class="anchor" id="ev-KHAZNA_UAE_US_AI_CAMPUS_FIRST_200MW_COMPLETE_COMMISSIONING_BACKFILL_20261208"></span><article class="item">
+  <div class="ih"><span class="rk">3</span><span class="tg">海外集群进度 · 本期补录</span><span class="age new">本期新增</span></div>
+  <h3>G42旗下Khazna称阿联酋—美国AI园区首期200MW的两栋机房已完工并进入调试，下一期开始动员；星门阿联酋规划1GW、园区规划5GW</h3>
+  <div class="vd"><p class="c"><b>研判：</b>八家评级维持：阿联酋园区首期200兆瓦完工，2027年中东集群订单时点转由许可与核验决定；不足以抵消东南亚集群后移，两家模块厂负面评级不调。</p><p class="x"><b>下一验证点：</b>首期机房GPU服务器到货与上线时间；星门阿联酋二期规模；美方对中东运营商的许可续期。</p></div>
+  <div class="fv"><div class="blk"><div class="kicker">关键事实</div><ul><li>Khazna 12月8日宣布，阿联酋—美国AI园区首期两栋机房完工并进入调试，对应首期200兆瓦算力容量，下一期建设已开始动员；星门阿联酋为园区内规划1吉瓦的集群，园区整体规划5吉瓦，首期约占星门阿联酋的20%。</li><li>报道列出的合作方包括G42、OpenAI、甲骨文、英伟达、思科与软银；Tbreak引The National称，G42表示星门阿联酋仍处一期，商业模式有所调整。Khazna另称阿治曼100兆瓦机房将在未来数月交付客户。</li></ul></div><div class="blk view"><div class="kicker">分析</div><ul><li>首期200兆瓦按GB300级机柜推算可容纳约十万颗GPU量级，若2027年上半年进场，对应中际旭创、新易盛的800G与1.6T模块需求；中东运营商此前已获美方许可框架，交付风险低于东南亚，但芯片安全机制入法后须满足位置核验。</li><li>“商业模式调整”与星门项目节奏放缓的报道方向一致，二期以后的规模与时间不确定；本期只确认机房完工，不构成上调理由，两家模块厂负面评级维持（理由为东南亚集群与2028年增速）。</li></ul></div></div>
+  <div class="mx"><span class="chip n0">八家标的均为中性</span></div>
+  <div class="srcs"><b>来源</b><a href="https://menafn.com/1112080757/UAE-US-AI-Campus-Construction-Of-First-200MW-Completed-Commissioning-Phase-Begins" target="_blank">Khaleej Times（MENAFN转载，12月8日）｜UAE-US AI Campus: Construction Of First 200MW Completed, Commissioning Phase Begins</a> · <a href="https://tbreak.com/uae-us-ai-campus-first-200mw-construction-complete/" target="_blank">Tbreak（引Khazna新闻稿与The National，12月8日）｜UAE–US AI Campus Finishes Buildings for First 200MW</a></div>
+</article>
+<span class="anchor" id="ev-CN_MFA_OPPOSES_NDAA_CHINA_CONTENT_MEGASPEED_STANCE_CONSISTENT_NO_COUNTERMEASURE_20261209"></span><article class="item">
+  <div class="ih"><span class="rk">4</span><span class="tg">中方回应</span><span class="age new">本期新增</span></div>
+  <h3>外交部表示坚决反对美国国会借国防授权法案夹带涉华消极内容，对美情报机构涉AI报道表示严重关切，就Megaspeed起诉称“立场是一贯的”；未宣布反制措施</h3>
+  <div class="vd"><p class="c"><b>研判：</b>八家评级维持：外交部反对法案涉华内容但未宣布反制；若法案签署后商务部收紧关键矿产许可，Lumentum、Coherent的磷化铟供应链成本上升。</p><p class="x"><b>下一验证点：</b>法案签署后商务部是否出台反制；铟、镓等关键矿产出口许可的审批节奏。</p></div>
+  <div class="fv"><div class="blk"><div class="kicker">关键事实</div><ul><li>外交部发言人毛宁12月9日表示，坚决反对美国国会借国防授权法案夹带涉华消极内容，将经贸科技问题政治化、工具化、武器化，干扰破坏正常的科技交流合作，不符合任何一方的利益。</li><li>就美情报部门涉人工智能的报道，毛宁表示严重关切，称美方情报机构“窃取别国商业机密”，中方将坚决维护中国企业正当权益；就美国司法部指控Megaspeed高管协助转移服务器，毛宁称“具体情况我不了解，对于美国输华芯片的问题，中方的立场是一贯的。”</li><li>截至截稿，商务部新闻发言人谈话栏目最新一篇为12月1日，政策发布栏目无新的出口管制公告。</li></ul></div><div class="blk view"><div class="kicker">分析</div><ul><li>表态未附带具体措施，判断短期内中方以外交表态为主，反制节点更可能出现在法案签署之后；若商务部收紧铟、镓等关键矿产出口许可，Lumentum、Coherent的磷化铟衬底与外延供应成本上升，源杰科技等国内激光器厂商的原料保障相对占优。</li><li>本期无反制动作，八家评级维持；中际旭创、新易盛的负面评级来自美方条款本身，与中方回应无关。</li></ul></div></div>
+  <div class="mx"><span class="chip n0">八家标的均为中性</span></div>
+  <div class="srcs"><b>来源</b><a href="https://zhibo.sina.com.cn/api/zhibo/feed?zhibo_id=152&page=1&page_size=100" target="_blank">新浪财经7×24快讯｜外交部发言人毛宁12月9日例行记者会答问（15:24、15:30）</a></div>
+</article>
+</section><section class="panel" id="p-s04"><h2><span class="num">§ 04</span>公司与产业链</h2><p class="hint">八家标的与产业链相关公司的重大事件，重点关注标的在前；每条给出对具名标的的研判结论。</p><p class="empty">本期未精选重大公司事项，核查范围及缺口见数据说明。</p>
+
+</section><section class="panel" id="p-s05"><h2><span class="num">§ 05</span>盘面与公告</h2>
+<p class="hint">行情与重点公告。影响评级五档：
+<span class="chip p2" style="padding:2px 7px"><b>+2</b>显著正面</span>
+<span class="chip p1" style="padding:2px 7px"><b>+1</b>正面</span>
+<span class="chip n0" style="padding:2px 7px"><b>0</b>中性</span>
+<span class="chip m1" style="padding:2px 7px"><b>−1</b>负面</span>
+<span class="chip m2" style="padding:2px 7px"><b>−2</b>显著负面</span>
+（A 股口径红为正面），刻画消息对基本面或估值的方向性边际影响，不是股价预测，不构成投资建议。</p>
+<h4>固定跟踪 · A 股6家（人民币，重点关注标的在前）</h4><div class="tw"><table><thead><tr><th>标的</th><th>收盘价（元）</th><th>当日 %</th><th>近5日 %</th><th>近20日 %</th><th>距区间高点 %</th><th>成交额（亿元）</th><th>PE(TTM)</th></tr></thead><tbody><tr><td class="nm">腾景科技<span class="cd">688195.SH</span></td><td class="num">111.11</td><td class="num up">+0.89</td><td class="num dn">-12.92</td><td class="num up">+5.30</td><td class="num dn">-45.5</td><td class="num">12.7</td><td class="num">194</td></tr><tr><td class="nm">世运电路<span class="cd">603920.SH</span></td><td class="num">36.06</td><td class="num dn">-1.42</td><td class="num dn">-11.75</td><td class="num dn">-8.52</td><td class="num dn">-22.4</td><td class="num">8.0</td><td class="num">70</td></tr><tr><td class="nm">源杰科技<span class="cd">688498.SH</span></td><td class="num">721.31</td><td class="num dn">-4.36</td><td class="num dn">-10.91</td><td class="num dn">-6.91</td><td class="num dn">-60.8</td><td class="num">45.7</td><td class="num">85</td></tr><tr><td class="nm">天孚通信<span class="cd">300394.SZ</span></td><td class="num">137.19</td><td class="num dn">-2.01</td><td class="num dn">-11.89</td><td class="num dn">-4.77</td><td class="num dn">-52.9</td><td class="num">55.1</td><td class="num">58</td></tr><tr><td class="nm">中际旭创<span class="cd">300308.SZ</span></td><td class="num">404.52</td><td class="num dn">-2.99</td><td class="num dn">-18.21</td><td class="num dn">-25.37</td><td class="num dn">-60.4</td><td class="num">123.5</td><td class="num">19</td></tr><tr><td class="nm">新易盛<span class="cd">300502.SZ</span></td><td class="num">177.40</td><td class="num dn">-4.22</td><td class="num dn">-20.08</td><td class="num dn">-17.49</td><td class="num dn">-62.0</td><td class="num">113.3</td><td class="num">18</td></tr></tbody></table></div><h4>固定跟踪 · 美股两家（美元）</h4><div class="tw"><table><thead><tr><th>标的</th><th>收盘价（美元）</th><th>当日 %</th><th>近5日 %</th><th>近20日 %</th><th>距区间高点 %</th></tr></thead><tbody><tr><td class="nm">Lumentum<span class="cd">LITE.O</span></td><td class="num">557.22</td><td class="num up">+0.89</td><td class="num dn">-3.99</td><td class="num dn">-6.53</td><td class="num dn">-50.8</td></tr><tr><td class="nm">Coherent<span class="cd">COHR.N</span></td><td class="num">230.50</td><td class="num dn">-3.54</td><td class="num dn">-13.30</td><td class="num up">+2.36</td><td class="num dn">-31.9</td></tr></tbody></table></div><p class="sub">美元收盘价，12月8日；英伟达-0.77%。</p>
+<h4>其他美股参照 · 美东 2026-12-08 收盘</h4><div class="usbar"><span class="usc"><span class="n">英伟达</span><span class="v dn">-0.77%</span></span><span class="usc"><span class="n">博通</span><span class="v up">+0.59%</span></span><span class="usc"><span class="n">Marvell</span><span class="v up">+0.05%</span></span><span class="usc"><span class="n">Fabrinet</span><span class="v dn">-0.39%</span></span><span class="usc"><span class="n">AAOI</span><span class="v dn">-0.62%</span></span><span class="usc"><span class="n">Credo</span><span class="v dn">-4.36%</span></span><span class="usc"><span class="n">Arista</span><span class="v up">+1.27%</span></span></div><p class="sub">美股沿用12月8日：Lumentum 557.22美元（+0.89%）、Coherent 230.5美元（-3.54%）；12月9日中际旭创H股15:20报480.2港元（-5.84%），台股-0.88%、韩国综合指数-1.27%、日经225指数-1.10%。</p><p class="sub">A股12月9日15:00收盘，腾讯行情15:17快照已为收盘价；美股12月9日尚未开盘，沿用12月8日收盘。A股取自腾讯行情12月9日15:17快照，与东方财富行情接口核对一致；港股为15:20盘中读数；美股沿用晨报已核的12月8日收盘。</p>
+<h4>公告 · 12月9日07:30至16:10（按首次披露去重）</h4>
+<div class="anncard"><p class="sub" style="margin-top:0">12月9日07:30后八家与产业链名单无新公告（公告索引截至16:10）。互动平台：六家A股窗口内无新答复。Lumentum、Coherent、英伟达无新增SEC申报。</p><p class="sub">本期无判定为重大的公告。</p><div class="rest"><span>腾景科技 0 条（本接口窗口未返回）</span><span>世运电路 0 条（本接口窗口未返回）</span><span>源杰科技 0 条（本接口窗口未返回）</span><span>天孚通信 0 条（本接口窗口未返回）</span><span>中际旭创 0 条（本接口窗口未返回）</span><span>新易盛 0 条（本接口窗口未返回）</span></div><p class="sub" style="margin-bottom:0">各标公告索引：<a href="https://vip.stock.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/688195.phtml" target="_blank">腾景科技</a> · <a href="https://vip.stock.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/603920.phtml" target="_blank">世运电路</a> · <a href="https://vip.stock.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/688498.phtml" target="_blank">源杰科技</a> · <a href="https://vip.stock.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/300394.phtml" target="_blank">天孚通信</a> · <a href="https://vip.stock.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/300308.phtml" target="_blank">中际旭创</a> · <a href="https://vip.stock.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/300502.phtml" target="_blank">新易盛</a>。</p></div>
+
+</section><section class="panel" id="p-s06"><h2><span class="num">§ 06</span>关键事件日历</h2>
+<div class="tw event-calendar"><table><thead><tr><th style="width:150px">时间</th><th>事件与跟踪要点</th>
+<th style="width:140px">涉及标的</th></tr></thead><tbody><tr><td class="nm" style="white-space:normal">12月9日（美东）</td><td style="white-space:normal"><b>英伟达10-Q延展期届满；众院规则委员会12:00审议国防授权法案</b><br><span class="sub">截至北京时间16:10英伟达未提交；规则委员会审议后众院最早本周表决。 <a href="https://rules.house.gov/bill/119/NDAA-FY-27" target="_blank">美国众议院规则委员会｜H.R. 11244 Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027（文本页脚：美东12月8日17:30；12月9日12:00审议）</a></span></td><td class="sub" style="white-space:normal">出口管制、中际旭创、新易盛</td></tr><tr><td class="nm" style="white-space:normal">12月9日美股盘后</td><td style="white-space:normal"><b>博通2026财年第四季度业绩</b><br><span class="sub">北京时间12月10日06:00电话会；看定制芯片与以太网2027财年指引。 <a href="https://www.stocktitan.net/news/AVGO/broadcom-inc-to-announce-fourth-quarter-and-fiscal-year-2026-4dl464vxvr5e.html" target="_blank">博通｜2026财年第四季度业绩发布日期公告（StockTitan转载）</a></span></td><td class="sub" style="white-space:normal">自研芯片与交换芯片</td></tr><tr><td class="nm" style="white-space:normal">12月10日</td><td style="white-space:normal"><b>03:00美联储决议；21:30美国11月CPI；台积电11月营收；Ciena业绩</b><br><span class="sub">台积电营收检验GPU与ASIC出货上限；黄仁勋众院情报委员会涉密简报（快讯）。 <a href="https://zhibo.sina.com.cn/api/zhibo/feed?zhibo_id=152&amp;page=1&amp;page_size=100" target="_blank">新浪财经7×24快讯（接口，窗口12月9日07:30至16:10）</a></span></td><td class="sub" style="white-space:normal">利率、需求</td></tr><tr><td class="nm" style="white-space:normal">12月中旬</td><td style="white-space:normal"><b>国防授权法案众院、参院表决与总统签署</b><br><span class="sub">看芯片安全机制实施时限、设备维修许可范围；外交部已表态反对。 <a href="https://rules.house.gov/bill/119/NDAA-FY-27" target="_blank">美国众议院规则委员会｜H.R. 11244 Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027（文本页脚：美东12月8日17:30；12月9日12:00审议）</a></span></td><td class="sub" style="white-space:normal">中际旭创、新易盛、源杰科技</td></tr><tr><td class="nm" style="white-space:normal">12月11日收市后</td><td style="white-space:normal"><b>源杰科技调入上证50、沪深300生效</b><br><span class="sub">12月8日融资余额29.87亿元，被动资金调仓当日成交。 <a href="https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPTA_WEB_RZRQ_GGMX&amp;columns=ALL&amp;source=WEB&amp;sortColumns=DATE&amp;sortTypes=-1&amp;pageNumber=1&amp;pageSize=20" target="_blank">东方财富数据中心｜个股融资融券明细（12月8日）</a></span></td><td class="sub" style="white-space:normal">源杰科技</td></tr><tr><td class="nm" style="white-space:normal">预计12月9日至11日</td><td style="white-space:normal"><b>中央经济工作会议</b><br><span class="sub">截至16:10新华社未发布通稿；看算力、电网与专项债投向。 <a href="https://zhibo.sina.com.cn/api/zhibo/feed?zhibo_id=152&amp;page=1&amp;page_size=100" target="_blank">新浪财经7×24快讯（接口，窗口12月9日07:30至16:10）</a></span></td><td class="sub" style="white-space:normal">国内政策</td></tr><tr><td class="nm" style="white-space:normal">12月14日（美国盘后）</td><td style="white-space:normal"><b>甲骨文2027财年第二季度业绩</b><br><span class="sub">公司12月7日已正式公告日期；下修资本开支指引即触发看板预警。 <a href="https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx" target="_blank">甲骨文投资者关系｜Oracle Sets the Date for its Second Quarter Fiscal Year 2027 Earnings Announcement（12月7日）</a></span></td><td class="sub" style="white-space:normal">资本开支融资</td></tr><tr><td class="nm" style="white-space:normal">12月17日</td><td style="white-space:normal"><b>美光业绩；卢特尼克参院作证</b><br><span class="sub">看HBM4产能与位置核验执行方式。 <a href="https://finviz.com/news/425476/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026" target="_blank">Finviz（转载美光新闻稿）｜美光将于12月17日公布2027财年第一季度业绩</a></span></td><td class="sub" style="white-space:normal">HBM、出口管制</td></tr></tbody></table></div>
+
+</section><footer>生成时间 2026-12-09 16:07 (UTC+8) · AI产业链信息追踪午后报 · 仅供参考，不构成投资建议</footer></main></div><script>
+(function(){
+  document.body.classList.add('tabs');
+  var panels=[].slice.call(document.querySelectorAll('.panel'));
+  function show(pid, target){
+    panels.forEach(function(p){p.classList.toggle('show', p.id===pid);});
+    document.querySelectorAll('.nav > a[data-p]').forEach(function(a){a.classList.toggle('on', a.getAttribute('data-p')===pid);});
+    document.querySelectorAll('.nav .subs').forEach(function(s){s.classList.toggle('open', s.getAttribute('data-p')===pid);});
+    document.querySelectorAll('.nav .subs a').forEach(function(a){a.classList.toggle('on', target && a.getAttribute('href')==='#'+target);});
+    if(target){
+      var el=document.getElementById(target);
+      if(el){
+        el.scrollIntoView({block:'start'});
+        var card=el.nextElementSibling;
+        if(card&&card.classList.contains('item')){card.classList.add('flash');setTimeout(function(){card.classList.remove('flash');},1600);}
+      }
+    } else { window.scrollTo(0,0); }
+  }
+  function route(){
+    var h=(location.hash||'#p-s01').slice(1);
+    var el=document.getElementById(h);
+    if(!el){show('p-s01');return;}
+    if(el.classList.contains('panel')){show(h);return;}
+    var p=el.closest('.panel');
+    show(p?p.id:'p-s01', h);
+  }
+  window.addEventListener('hashchange', route);
+  route();
+})();
+</script></body></html>

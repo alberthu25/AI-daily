@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI产业链信息追踪午后报 · 2026-12-02</title><style>
+:root{--ink:#111820;--ground:#eef1f0;--panel:#fff;--rule:#ccd5d7;--soft:#e6ebec;--muted:#5f6c72;
+--teal:#0f6e6a;--teal-soft:#e4f0ef;--amber:#9c6412;--amber-soft:#f8f1e2;--red:#a1332a;
+--green:#1f7a3d;--warn:#b00020;--warn-soft:#fdf1f2;
+--serif:"Noto Serif SC","Source Han Serif SC","Songti SC",STSong,SimSun,serif;
+--sans:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+--mono:ui-monospace,"JetBrains Mono","SFMono-Regular",Menlo,Consolas,monospace;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ground);color:var(--ink);font-family:var(--sans);
+font-size:15px;line-height:1.75;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1000px;margin:0 auto;padding:0 24px 80px}
+
+.masthead{border-bottom:2px solid var(--ink);padding:36px 0 14px;margin-bottom:8px}
+.eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.18em;color:var(--muted);text-transform:uppercase}
+h1{font-family:var(--serif);font-size:31px;font-weight:700;line-height:1.25;margin:10px 0 5px}
+h1 span{display:block;font-size:15px;font-weight:500;color:var(--muted);margin-top:8px}
+.meta{display:flex;flex-wrap:wrap;gap:0 22px;font-family:var(--mono);font-size:11px;
+color:var(--muted);margin-top:13px}
+.meta b{color:var(--ink);font-weight:600}
+.note{font-size:12.5px;color:var(--muted);margin:12px 0 0;line-height:1.7}
+
+h2{font-family:var(--serif);font-size:21px;font-weight:700;margin:44px 0 4px;padding-top:15px;
+border-top:1px solid var(--ink);display:flex;align-items:baseline;gap:11px}
+h2 .num{font-family:var(--mono);font-size:11.5px;color:var(--teal);letter-spacing:.1em;font-weight:600}
+.hint{font-size:12.5px;color:var(--muted);margin:2px 0 14px;line-height:1.7}
+h3{font-family:var(--serif);font-size:18px;font-weight:700;margin:9px 0 8px;line-height:1.45}
+h4{font-size:14px;font-weight:600;margin:22px 0 8px}
+p{margin:9px 0}.sub{color:var(--muted);font-size:12.5px;line-height:1.7}
+.cd{font-family:var(--mono);font-size:10.5px;color:var(--muted);margin-left:5px;font-weight:400}
+a{color:var(--teal);text-decoration:none;border-bottom:1px solid var(--soft)}
+a:hover{border-bottom-color:var(--teal)}
+mark{background:#fdf3c9;padding:0 2px}
+
+.bl{background:var(--panel);border:1px solid var(--rule);border-left:4px solid var(--ink);margin:12px 0 0}
+.blr{display:flex;gap:15px;padding:15px 22px;border-bottom:1px solid var(--soft);align-items:flex-start}
+.blr:last-child{border-bottom:none}
+.blr .n{font-family:var(--mono);font-size:20px;font-weight:700;color:var(--rule);
+line-height:1.3;flex:none;width:26px}
+.blr .bd{flex:1}
+.blr .t{font-size:15.5px;font-weight:600;line-height:1.65}
+.blr .s{font-size:13px;color:#48555c;margin-top:5px;line-height:1.7}
+.blr .k{font-family:var(--mono);font-size:9.5px;letter-spacing:.1em;color:var(--teal);
+background:var(--teal-soft);padding:3px 8px;border-radius:2px;flex:none;margin-top:4px;white-space:nowrap}
+
+.item{background:var(--panel);border:1px solid var(--rule);padding:19px 23px;margin:14px 0}
+.ih{display:flex;align-items:center;gap:9px;margin-bottom:5px;flex-wrap:wrap}
+.rk{font-family:var(--mono);font-size:19px;font-weight:700;color:var(--rule);margin-right:2px}
+.tg{font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;
+color:var(--teal);background:var(--teal-soft);padding:3px 8px}
+.age{font-family:var(--mono);font-size:10px;letter-spacing:.05em;padding:3px 8px;
+background:#f0f3f4;color:#3c4a51;border-radius:2px}
+.age.new{background:#fdeee9;color:#a1332a;font-weight:600}
+.trust{font-family:var(--mono);font-size:9.5px;letter-spacing:.04em;padding:3px 7px;
+border:1px solid var(--rule);color:var(--muted);border-radius:2px;white-space:nowrap}
+.trust.hi{border-color:var(--teal);color:var(--teal)}
+.trust.lo{border-color:var(--warn);color:var(--warn)}
+.chan{font-family:var(--mono);font-size:10.5px;color:var(--muted);margin:0 0 12px}
+.tk{background:#f7faf9;border-left:3px solid var(--teal);padding:11px 15px;margin:0 0 14px;
+font-size:14.5px;font-weight:600;line-height:1.7}
+
+.blk{margin:13px 0}
+.kicker{font-family:var(--mono);font-size:10px;letter-spacing:.13em;color:var(--muted);
+text-transform:uppercase;margin-bottom:5px}
+.blk ul{margin:5px 0;padding-left:19px}
+.blk li{margin:6px 0}
+.blk li::marker{color:var(--rule)}
+.view{background:var(--amber-soft);border-left:2px solid var(--amber);padding:11px 15px 11px 7px}
+.view ul{padding-left:21px}
+.warn{background:var(--warn-soft);border-left:3px solid var(--warn);padding:9px 13px;
+margin:10px 0 0;font-size:12.5px;line-height:1.7}
+
+.mx{display:flex;flex-wrap:wrap;gap:6px;margin:7px 0}
+.chip{font-size:11.5px;padding:4px 10px;border:1px solid var(--rule);background:#fafbfb;
+display:inline-flex;gap:6px;align-items:baseline}
+.chip b{font-weight:600}
+.chip.p2{background:#8f2b22;border-color:#7a241c;color:#fff}.chip.p2 b{color:#fff}
+.chip.p1{background:#d4574a;border-color:#c04a3e;color:#fff}.chip.p1 b{color:#fff}
+.chip.n0{background:#fff;border-color:var(--rule);color:var(--muted)}
+.chip.m1{background:#a8d5b8;border-color:#8dc4a1;color:#14522a}
+.chip.m2{background:#1f7a3d;border-color:#186331;color:#fff}.chip.m2 b{color:#fff}
+.why{font-size:12.5px;color:#48555c;margin:7px 0 0;line-height:1.7}
+.srcs{font-size:11.5px;color:var(--muted);border-top:1px solid var(--soft);padding-top:9px;margin-top:12px}
+.srcs b{font-family:var(--mono);font-size:9.5px;letter-spacing:.13em;text-transform:uppercase;margin-right:9px}
+
+.tw{overflow-x:auto;background:var(--panel);border:1px solid var(--rule);margin:12px 0}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th{background:#f5f8f8;font-weight:600;text-align:right;padding:9px 11px;
+border-bottom:1px solid var(--rule);white-space:nowrap;font-size:11.5px;color:var(--muted)}
+th:first-child{text-align:left}
+td{padding:9px 11px;border-bottom:1px solid var(--soft);white-space:nowrap}
+tr:last-child td{border-bottom:none}
+td.num{text-align:right;font-family:var(--mono);font-size:12px}
+td.nm{font-weight:600}
+.up{color:var(--red)}.dn{color:var(--green)}
+
+.usbar{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0 6px}
+.usc{background:var(--panel);border:1px solid var(--rule);padding:7px 11px;font-size:12px;
+display:inline-flex;gap:10px;align-items:baseline;min-width:136px}
+.usc .n{font-weight:600}
+.usc .v{font-family:var(--mono);font-size:12.5px;margin-left:auto}
+
+.anncard{background:var(--panel);border:1px solid var(--rule);padding:15px 19px;margin:12px 0}
+.annlist{list-style:none;margin:10px 0;padding:0;font-size:13px}
+.annlist>li{padding:9px 0;border-bottom:1px solid var(--soft);line-height:1.65}
+.annlist>li:last-child{border-bottom:none}
+.annlist .t{font-family:var(--mono);font-size:10.5px;color:var(--muted);margin-right:9px}
+.annlist .who{font-weight:600;margin-right:7px}
+.annlist .cm{display:block;font-size:12.5px;color:#48555c;margin-top:4px}
+.rest{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+.rest span{font-size:12px;background:#f2f5f5;border:1px solid var(--soft);padding:5px 10px;color:#48555c}
+
+.limits{background:var(--panel);border:1px solid var(--rule);padding:14px 20px;margin:12px 0}
+.limits ol{margin:5px 0;padding-left:19px}
+.limits li{margin:7px 0;font-size:12.5px;line-height:1.7}
+.legend{background:var(--panel);border:1px solid var(--rule);padding:12px 17px;
+font-size:12px;color:var(--muted);margin:12px 0;line-height:1.7}
+.legend p{margin:4px 0}
+.empty{background:var(--panel);border:1px dashed var(--rule);padding:18px;text-align:center;
+color:var(--muted);font-size:13px}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--rule);font-size:11.5px;color:var(--muted)}
+@media(max-width:720px){
+  .event-calendar table{width:100%;min-width:0;table-layout:fixed}
+  .event-calendar th:first-child{width:22%!important}
+  .event-calendar th:last-child{width:19%!important}
+  .event-calendar td{overflow-wrap:anywhere}
+.wrap{padding:0 14px 60px}h1{font-size:25px}
+.blr{padding:12px 15px;display:grid;grid-template-columns:26px minmax(0,1fr);gap:8px 12px}
+.blr .n{grid-column:1;grid-row:1}
+.blr .k{grid-column:2;grid-row:1;justify-self:start;margin-top:0}
+.blr .bd{grid-column:1 / -1;grid-row:2;min-width:0}
+}
+
+.sb td,.cov td,.rs td,.att td{white-space:normal;vertical-align:top;line-height:1.65}
+.sb th,.cov th,.rs th,.att th{text-align:left}
+.sb td.nm,.cov td.nm,.att td.nm{white-space:nowrap}
+.st{font-family:var(--mono);font-size:10.5px;padding:2px 7px;border-radius:2px;white-space:nowrap}
+.st.y{background:#fdeee9;color:#a1332a;font-weight:600}.st.n{background:#f0f3f4;color:#5f6c72}
+.st.q{background:var(--amber-soft);color:var(--amber)}
+.vd{background:#f7faf9;border:1px solid var(--teal);border-left:4px solid var(--teal);padding:11px 15px;margin:14px 0 4px}
+.vd .kicker{color:var(--teal)}
+.vd p{margin:4px 0;font-size:14px;line-height:1.7}.vd p.c{font-weight:600}
+.vd p.x{font-size:12.5px;color:#48555c}
+.vd p.rk2{font-size:13.5px;color:#a1332a;background:#fdf1f2;padding:4px 8px;margin:6px 0}
+.item .vd{margin:6px 0 10px}.item .blk{margin:8px 0}.item h3{margin:6px 0 4px}
+.brief{background:var(--panel);border:1px solid var(--rule);padding:12px 19px;margin:14px 0}
+.brief ul{margin:6px 0;padding-left:19px}.brief li{margin:6px 0;font-size:13px;line-height:1.7}
+.jd{font-weight:600}
+@media(max-width:720px){.sb table{min-width:900px}.rs table{min-width:820px}.cov table,.att table{min-width:640px}}
+</style></head><body><div class="wrap">
+
+<div class="masthead">
+  <div class="eyebrow">Daily Tracking · AI Supply Chain</div>
+  <h1>AI产业链信息追踪午后报<span>腾景科技 · 世运电路 · 源杰科技 · 天孚通信 · 中际旭创 · 新易盛 · Lumentum · Coherent</span></h1>
+  <div class="meta">
+    <span>报告日 <b>2026-12-02</b></span>
+    <span>覆盖窗口 <b>12月2日</b></span>
+    <span>行情基准 <b>A股为12月2日完整收盘；美股为12月1日完整收盘（美股收盘对应北京时间12月2日 05:00）</b></span>
+    <span>研究截止 <b>北京时间12月2日15:35</b></span>
+  </div>
+</div>
+
+<p class="note">午后报。覆盖北京时间12月2日07:55至15:35：A股收盘、亚洲时段消息与两融数据；三条补录已标注。源杰科技16:00说明会在截稿后，下一期给结果。</p><h2><span class="num">§ 01</span>核心结论</h2>
+<p class="hint">按对产业链定价的影响权重排序。结论为分析人员观点，支撑证据见对应章节。</p>
+<div class="bl"><div class="blr"><span class="n">01</span><div class="bd"><div class="t">路透：腾讯、阿里、字节拟把2027年部分英伟达预算转向国产，腾讯最多一半。东南亚面向中国客户的集群从推迟变为可能不建，对中际旭创、新易盛负面加深。</div><div class="s">风险落在两家2027年的海外提货。匿名消息，三家公司未确认；国产芯片产能受限，国内增量有限，源杰科技方向受益但不上调。</div><div class="s">来源：<a href="https://whtc.com/2026/12/01/exclusive-tencent-alibaba-and-bytedance-shift-nvidia-budgets-to-domestic-chips-after-us-curbs-sources-say/" target="_blank">路透（WHTC转载）｜独家：腾讯、阿里、字节把英伟达预算转向国产芯片（12月2日）</a></div></div><span class="k">地缘与宏观</span></div><div class="blr"><span class="n">02</span><div class="bd"><div class="t">天孚通信在南昌新增约14万平方米用地，连同泰国约16万平方米；公告称CPO配套产品已批量交付、2027年起提量。由中性上调为小幅正面。（本期补录）</div><div class="s">影响2027年提量与2028年产能。南昌项目投资额、建设期未披露，NPO仍在送样验证；公告发布于10月29日至11月22日。</div><div class="s">来源：<a href="https://np-cnotice-stock.eastmoney.com/api/content/ann?art_code=AN202611221831933682&client_source=web&page_index=1" target="_blank">天孚通信｜关于签订产业项目投资发展合作协议的公告（2026-079，11月22日）</a> · <a href="https://np-cnotice-stock.eastmoney.com/api/content/ann?art_code=AN202611181831832780&client_source=web&page_index=1" target="_blank">天孚通信｜关于近期经营情况和回购进展的公告（2026-078，11月18日）</a></div></div><span class="k">公司与产业链</span></div><div class="blr"><span class="n">03</span><div class="bd"><div class="t">黄仁勋闭门问询约12小时：委员会主席呼吁本月把出口管制法案并入国防授权法案，民主党称其承认部分芯片流入中国。对中际旭创、新易盛维持负面。</div><div class="s">没有恢复东南亚发货的信息，风险是立法给海外集群交付再加一道核验。12月2日22:00问询总法律顾问，12月3日23:00参院听证。</div><div class="s">来源：<a href="https://chinaselectcommittee.house.gov/media/press-releases/moolenaar-jensen-huang-has-been-very-naive-about-the-challenge-we-face-from-china" target="_blank">美国众议院中国问题特设委员会｜穆勒纳尔声明（美东12月1日21:53）</a> · <a href="https://democrats-foreignaffairs.house.gov/2026/12/meeks-issues-statement-on-transcribed-interview-with-nvidia-ceo-jensen-huang/" target="_blank">众议院外交委员会民主党｜米克斯就问询黄仁勋发表声明（12月1日）</a></div></div><span class="k">地缘与宏观</span></div><div class="blr"><span class="n">04</span><div class="bd"><div class="t">英伟达称Vera Rubin机柜月出货超过1,000台，富士康2027年初起在休斯敦生产整机集装箱。1.6T模块2027年交付量得到出货节奏确认，评级不变。（本期补录）</div><div class="s">方向上利好中际旭创、新易盛。美国制造名单只列Lumentum、康宁的本土光器件产能，份额分流风险延续；无具名订单，不上调。</div><div class="s">来源：<a href="https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/" target="_blank">英伟达博客｜Ian Buck在GTC华盛顿大会的演讲整理（12月1日）</a> · <a href="https://nvidianews.nvidia.com/news/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers" target="_blank">英伟达｜与伙伴扩大美国制造的新闻稿（美东12月1日05:00）</a></div></div><span class="k">技术迭代</span></div><div class="blr"><span class="n">05</span><div class="bd"><div class="t">铜缆龙头Credo称“有源铜缆在增长，但光增长更快”，并以自研DSP切入光模块、目标年化10亿美元。需求面利好模块厂，竞争面多一个对手，评级不变。</div><div class="s">Credo季度收入5.40亿美元、同比增102%，盘后跌约12%。风险是其光模块若拿到云厂商份额，将压低800G、1.6T价格。（本期补录）</div><div class="s">来源：<a href="https://www.investing.com/news/transcripts/earnings-call-transcript-credo-beats-q2-2027-estimates-shares-slide-93CH-5059953" target="_blank">Investing.com｜Credo 2027财年第二季度电话会纪要（12月1日）</a></div></div><span class="k">技术迭代</span></div></div>
+
+
+<h2><span class="num">§ 02</span>技术迭代</h2><p class="hint">大模型、GPU/TPU与自研芯片、存储、光互联与封装：从技术验证到生产采用，判断对八家标的价值量和竞争位置的影响。</p>
+<article class="item">
+  <div class="ih"><span class="rk">1</span><span class="tg">GPU与集群</span><span class="age new">本期补录</span></div>
+  <h3>英伟达称Vera Rubin机柜月出货超过1,000台，富士康休斯敦2027年初起生产整机集装箱；美国制造名单列入Lumentum北卡工厂与康宁三座新厂</h3>
+  <div class="vd"><p class="c"><b>研判：</b>对八家均为中性，维持。方向上利好中际旭创、新易盛2027年的1.6T出货与Lumentum在美产能；属出货节奏确认，没有具名订单，不上调。</p><p class="rk2"><b>风险提示：</b>美国制造名单只列美国本土光器件产能，若云厂商长协普遍附带本土制造条款，中际旭创、新易盛的北美份额在2028年后有被分流的风险。</p><p class="x"><b>下一验证点：</b>英伟达2月财报披露的Rubin出货量；12月4日凌晨AWS基础设施演讲；康宁、Lumentum美国工厂投产时间。</p></div>
+  <div class="blk"><div class="kicker">关键事实</div><ul><li>英伟达副总裁Ian Buck在GTC华盛顿大会（12月1日）称：Vera Rubin已进入所有超大规模云厂商和主要新型云服务商，“每月出货超过1,000个机柜”，从首台量产机柜到交付客户用时一个月。</li><li>英伟达12月1日05:00（美东）新闻稿：与伙伴计划在美国生产最高5,000亿美元的先进计算基础设施；富士康休斯敦工厂将率先生产DSX POD集装箱，预计2027年初开始，到场后最快14天部署。</li><li>同一新闻稿列出的光互联产能：Lumentum在北卡罗来纳州格林斯伯勒的光器件工厂（400多个岗位），康宁三座美国新厂（3,000多个岗位）。Lumentum该工厂于2026年4月首次公布。</li></ul></div>
+  <div class="blk view"><div class="kicker">分析</div><ul><li>每月1,000个机柜折合每年约12,000个，是英伟达第一次给出Rubin机柜的出货节奏。Rubin一代配套1.6T光模块，这个节奏对应的是模块厂2027年的交付量，与新易盛“1.6T四季度放量更明显”的说法一致。</li><li>5,000亿美元和Lumentum工厂都不是新信息，12月2日A股光通信板块上涨把它当成了新催化。真正的增量是出货节奏；美国本土光器件产能被写进名单，则是份额分流这条线的延续。</li></ul></div>
+  <div class="mx"><span class="chip n0">八家标的均为中性</span></div>
+  <div class="srcs"><b>来源</b><a href="https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/" target="_blank">英伟达博客｜Ian Buck在GTC华盛顿大会的演讲整理（12月1日）</a> · <a href="https://nvidianews.nvidia.com/news/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers" target="_blank">英伟达｜与伙伴扩大美国制造的新闻稿（美东12月1日05:00）</a> · <a href="https://www.globenewswire.com/news-release/2026/12/01/3412680/0/en/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers.html" target="_blank">GlobeNewswire｜英伟达美国制造新闻稿（含发布时间）</a></div>
+</article>
+<article class="item">
+  <div class="ih"><span class="rk">2</span><span class="tg">铜缆与光互联</span><span class="age new">本期补录</span></div>
+  <h3>Credo季度收入5.40亿美元、同比增长102%，管理层称“有源铜缆在增长，但光增长更快”；其光模块业务目标年化10亿美元，盘后股价跌约12%</h3>
+  <div class="vd"><p class="c"><b>研判：</b>对八家均为中性，维持。铜缆龙头自己确认光的增速更快，支撑中际旭创、新易盛、天孚通信2027年需求；同时Credo成为模块新进入者，不上调。</p><p class="rk2"><b>风险提示：</b>Credo以自研DSP切入光模块，ZeroFlap目标2027年春季年化10亿美元，若拿到云厂商份额，对中际旭创、新易盛在800G、1.6T的定价形成压力。</p><p class="x"><b>下一验证点：</b>Credo下季收入能否达到6.45亿至6.55亿美元指引；其光模块的具名客户；1.6T有源铜缆在2027年初的起量。</p></div>
+  <div class="blk"><div class="kicker">关键事实</div><ul><li>Credo 12月1日盘后公布截至10月的2027财年第二季度：收入5.402亿美元，同比增长102%、环比增长13%；非公认会计准则毛利率67.6%。第三季度收入指引6.45亿至6.55亿美元，毛利率65%至67%。</li><li>电话会纪要（Investing.com整理）：首席执行官Brennan称“有源铜缆在增长，但光增长更快”“短距离连接总会首选有源铜缆”；光业务本财年收入预计增长10倍以上，ZeroFlap光模块到第四财季年化10亿美元。</li><li>一家客户约占当季收入50%；首席财务官称ZeroFlap光模块起步毛利率较低。常规交易收117.02美元，盘后跌11.98%至约103美元。</li></ul></div>
+  <div class="blk view"><div class="kicker">分析</div><ul><li>Credo靠有源铜缆起家，是铜替代光的主要受益者。它把增长重心放到光上，并承认铜只守短距离，是对“400G每通道仍可用铜缆”说法的一次反向确认，可插拔光模块的需求面没有被铜侵蚀。</li><li>另一面是竞争：Credo带着自研DSP做整模块，从芯片供应商变成模块厂的对手。其毛利率指引下行说明模块业务利润率低于芯片，价格竞争会先体现在800G。</li></ul></div>
+  <div class="mx"><span class="chip n0">八家标的均为中性</span></div>
+  <div class="srcs"><b>来源</b><a href="https://www.investing.com/news/transcripts/earnings-call-transcript-credo-beats-q2-2027-estimates-shares-slide-93CH-5059953" target="_blank">Investing.com｜Credo 2027财年第二季度电话会纪要（12月1日）</a></div>
+</article>
+<article class="item">
+  <div class="ih"><span class="rk">3</span><span class="tg">国内大模型</span><span class="age new">本期新增</span></div>
+  <h3>DeepSeek开源在华为昇腾上的生产级推理代码，已承接V4.1 Flash线上流量；国产芯片跑主流模型的门槛降低</h3>
+  <div class="vd"><p class="c"><b>研判：</b>对八家均为中性，维持。国产算力可用性提高，与大厂预算转向国产同向，利好国内集群光互联，源杰科技方向受益；无订单证据，不上调。</p><p class="x"><b>下一验证点：</b>昇腾集群的招标与光模块中标名单；国内云厂商2027年资本开支口径；源杰科技对国内客户出货的披露。</p></div>
+  <div class="blk"><div class="kicker">关键事实</div><ul><li>央视财经12月2日报道：DeepSeek于12月1日开源DeepInfer在华为昇腾平台上的生产级推理代码；在平均9.8万个token输入下，首字时延中位数277毫秒，单流输出每秒138个token，已承接V4.1 Flash的大规模线上流量。</li><li>DeepSeek的GitHub仓库说明：DeepInfer为其线上服务所用的推理框架，支持英伟达SM100与华为昇腾950两种硬件，默认模型为DeepSeek-V4.1-Flash，采用Apache 2.0许可。</li></ul></div>
+  <div class="blk view"><div class="kicker">分析</div><ul><li>模型公司把自己线上在用的推理代码连同昇腾适配一起开源，其他公司在国产芯片上部署同类模型的工程成本下降。推理集群同样需要高速光互联，但国内集群的模块与芯片份额主要在国内厂商之间分配。</li><li>对八家的传导要走两步：国产算力集群扩建，带动国内光模块厂采购激光器芯片。源杰科技是国内主要供应商之一，方向受益；受国产芯片产能限制，量的释放在2027年下半年以后。</li></ul></div>
+  <div class="mx"><span class="chip n0">八家标的均为中性</span></div>
+  <div class="srcs"><b>来源</b><a href="https://www.21jingji.com/article/20261202/herald/651e42ba03c8283e85e27ee54fc53c2f.html" target="_blank">央视财经（21财经转载）｜DeepSeek开源昇腾平台生产级推理代码（12月2日13:35）</a> · <a href="https://github.com/deepseek-ai/deepinfer" target="_blank">GitHub｜deepseek-ai/DeepInfer仓库说明</a></div>
+</article><h2><span class="num">§ 03</span>地缘政治与宏观</h2><p class="hint">出口管制与关税、北美资本开支与融资、利率、国内政策：判断对八家标的订单节奏、估值和成本的影响。</p>
+<article class="item">
+  <div class="ih"><span class="rk">1</span><span class="tg">出口管制</span><span class="age new">本期新增</span></div>
+  <h3>路透：腾讯、阿里、字节拟把2027年部分英伟达芯片与算力预算转向国产，腾讯最多一半；中国云厂商AI总投入预计放缓</h3>
+  <div class="vd"><p class="c"><b>研判：</b>对中际旭创、新易盛负面，较上期加深：东南亚集群由“推迟”变为部分需求转回国内，影响2027年提货；源杰科技方向受益但无订单证据，不上调；其余中性。</p><p class="rk2"><b>风险提示：</b>若三家把租用海外英伟达算力的预算砍半，为中国客户建设的东南亚集群将缩减而非延后，两家模块厂2027年对应提货存在落空风险。</p><p class="x"><b>下一验证点：</b>三家公司2027年资本开支口径；12月3日参院听证；2027年2月17日许可期限前有无运营商获批。</p></div>
+  <div class="blk"><div class="kicker">关键事实</div><ul><li>路透12月2日独家（四名知情人士）：腾讯、阿里巴巴、字节跳动正把2027年用于英伟达芯片和算力服务的部分预算转向国产替代，三家尚未确定调整规模，均未回应置评。</li><li>腾讯考虑把租用和购买英伟达芯片及相关硬件预算的最多一半转给国内供应商；其原计划明年至少投入300亿元。华为预计仍是其最大国内供应商，另可能加大对燧原的采购。</li><li>三名知情人士称中国云厂商AI总投入预计放缓，腾讯明年总支出预计低于今年；报道称国产芯片产能跟不上需求，中芯国际扩产受限。</li></ul></div>
+  <div class="blk view"><div class="kicker">分析</div><ul><li>美国11月收紧远程算力规则后，租用东南亚机房是中国公司的主要替代办法。预算转回国内，意味着这部分海外集群不只是晚到，而是可能不再建，对应的800G、1.6T模块订单随之减少。</li><li>不触发资本开支看板的预警条件，看板口径是北美五家。国内算力扩建利好国内光模块与激光器芯片链条，但受国产芯片产能约束，2027年增量有限。</li></ul></div>
+  <div class="mx"><span class="chip m1"><b>中际旭创</b>负面</span><span class="chip m1"><b>新易盛</b>负面</span></div>
+  <div class="srcs"><b>来源</b><a href="https://whtc.com/2026/12/01/exclusive-tencent-alibaba-and-bytedance-shift-nvidia-budgets-to-domestic-chips-after-us-curbs-sources-say/" target="_blank">路透（WHTC转载）｜独家：腾讯、阿里、字节把英伟达预算转向国产芯片（12月2日）</a> · <a href="https://longbridge.com/en/news/307446248" target="_blank">经济通（长桥转载）｜A股半导体走高，腾讯等传将英伟达预算转投国产芯片（12月2日）</a></div>
+</article>
+<article class="item">
+  <div class="ih"><span class="rk">2</span><span class="tg">出口管制</span><span class="age">存量主线 · 本期更新</span></div>
+  <h3>黄仁勋闭门问询持续约12小时：委员会主席呼吁本月把出口管制法案并入国防授权法案，民主党称其宣誓承认部分芯片流入中国；商务部长缺席参院听证</h3>
+  <div class="vd"><p class="c"><b>研判：</b>对中际旭创、新易盛维持负面，幅度不变：问询结果推高月内立法概率，没有恢复东南亚发货的信息，影响2027年上半年提货；其余六家中性。</p><p class="rk2"><b>风险提示：</b>若芯片位置核验等条款并入国防授权法案，海外集群交付多一道合规程序，东南亚恢复发货可能晚于2027年2月的许可期限。</p><p class="x"><b>下一验证点：</b>12月2日22:00总法律顾问问询；问询纪要本周中公布；12月3日23:00参院听证；12月中旬法案文本。</p></div>
+  <div class="blk"><div class="kicker">关键事实</div><ul><li>中国问题特设委员会主席穆勒纳尔12月1日21:53（美东）声明：黄仁勋已不再称芯片走私是“假新闻”，并开始软化对反走私立法的反对；他呼吁国会本月把两党出口管制法案并入国防授权法案。</li><li>外交委员会首席民主党议员米克斯声明：黄仁勋宣誓承认“部分英伟达芯片被转移到中国”，并承诺再次到会。美联社：问询约12小时，纪要最早12月2日公布，总法律顾问12月2日接受问询。</li><li>参议院银行委员会主席称商务部长卢特尼克退出原定出席并威胁传唤；白宫称其同意改期，12月10日由副部长凯斯勒作证。黄仁勋12月3日公开听证照常列入。</li></ul></div>
+  <div class="blk view"><div class="kicker">分析</div><ul><li>上一期只有书面陈述，本期有了两党的会后表态：共和党主席直接点名月内立法，民主党拿到“芯片流入中国”的宣誓承认。两边都在推动收紧，立法并入年底国防授权法案的概率上升。</li><li>声明没有涉及东南亚停运、位置验证工具和恢复发货。对两家模块厂，需求总量不变，变的是面向中国客户的海外集群能否按期进场。</li></ul></div>
+  <div class="mx"><span class="chip m1"><b>中际旭创</b>负面</span><span class="chip m1"><b>新易盛</b>负面</span></div>
+  <div class="srcs"><b>来源</b><a href="https://chinaselectcommittee.house.gov/media/press-releases/moolenaar-jensen-huang-has-been-very-naive-about-the-challenge-we-face-from-china" target="_blank">美国众议院中国问题特设委员会｜穆勒纳尔声明（美东12月1日21:53）</a> · <a href="https://democrats-foreignaffairs.house.gov/2026/12/meeks-issues-statement-on-transcribed-interview-with-nvidia-ceo-jensen-huang/" target="_blank">众议院外交委员会民主党｜米克斯就问询黄仁勋发表声明（12月1日）</a> · <a href="https://www.bnnbloomberg.ca/business/international/2026/12/02/nvidias-jensen-huang-wraps-marathon-12-hour-interview-but-leaves-lawmakers-frustrated/" target="_blank">美联社（BNN彭博转载）｜黄仁勋结束约12小时闭门问询（美东12月1日21:53更新）</a></div>
+</article>
+<article class="item">
+  <div class="ih"><span class="rk">3</span><span class="tg">资本开支融资</span><span class="age">存量主线 · 本期更新</span></div>
+  <h3>亚马逊130亿美元可转债定价：票面利率0.75%，转股溢价约30%，12月4日交割；融资成本很低，不构成资金压力信号</h3>
+  <div class="vd"><p class="c"><b>研判：</b>对八家均为中性，维持。不触发资本开支预警条件；低成本融资支持2027年建设节奏，上期“资金来源结构变化”的观察降级为常规融资。</p><p class="x"><b>下一验证点：</b>12月4日交割与超额配售行使情况；其余四家云厂商是否跟进；1月底亚马逊2027年资本开支指引。</p></div>
+  <div class="blk"><div class="kicker">关键事实</div><ul><li>亚马逊12月1日晚新闻稿：130亿美元2030年1月15日到期可转换优先票据定价，票面年利率0.75%；初始转股价约341.23美元，较12月1日收盘价262.48美元溢价约30%。</li><li>净募集约129.6亿美元，其中约13.85亿美元用于封顶看涨期权（封顶价524.96美元，溢价100%）；另有20亿美元超额配售权。预计12月4日交割，用途含资本开支。</li></ul></div>
+  <div class="blk view"><div class="kicker">分析</div><ul><li>0.75%的票面利率远低于10年期美债约5%的收益率，30%的转股溢价加封顶期权把稀释推到股价翻倍之后。这是在利率高位用股权期权换低息，说明市场愿意为其建设提供便宜资金。</li></ul></div>
+  <div class="mx"><span class="chip n0">八家标的均为中性</span></div>
+  <div class="srcs"><b>来源</b><a href="https://finance.yahoo.com/markets/stocks/articles/amazon-com-inc-announces-pricing-033800448.html" target="_blank">亚马逊｜130亿美元0.75%可转换优先票据定价新闻稿（美西12月1日19:38）</a></div>
+</article>
+<article class="item">
+  <div class="ih"><span class="rk">4</span><span class="tg">国内资金面</span><span class="age">存量主线 · 本期更新</span></div>
+  <h3>12月1日下跌当天融资余额仍增155.13亿元，六家A股标的合计净买入11.68亿元；12月2日六家涨跌互现、成交缩至528.77亿元</h3>
+  <div class="vd"><p class="c"><b>研判：</b>对八家均为中性，维持。上期验证点的结果是没有转为净偿还，杠杆资金在下跌日继续加仓；这是资金面信息，不改变订单与盈利判断。</p><p class="rk2"><b>风险提示：</b>融资盘在高位继续加仓，若再出现单日6%以上下跌，被动减仓会放大波动；新易盛融资余额占流通市值4.01%为六家最高，腾景科技3.26%。</p><p class="x"><b>下一验证点：</b>12月2日融资数据（12月3日早间公布）；增量政策细则；12月7日至8日政治局会议通稿。</p></div>
+  <div class="blk"><div class="kicker">关键事实</div><ul><li>东方财富数据中心：12月1日全市场融资余额21,870.30亿元，较11月30日增加155.13亿元；融资买入额1,976.82亿元，较11月30日的2,741.50亿元下降27.9%。</li><li>六家12月1日融资净买入合计11.68亿元（11月30日为21.25亿元）：中际旭创6.41亿元、新易盛2.06亿元、天孚通信1.78亿元、源杰科技0.84亿元、腾景科技0.57亿元、世运电路0.04亿元。</li><li>12月2日收盘：世运电路涨2.18%，天孚通信涨1.76%，腾景科技涨1.21%，新易盛涨0.48%，中际旭创跌0.04%，源杰科技跌0.31%；六家成交额合计528.77亿元，前一日为629.87亿元。</li></ul></div>
+  <div class="blk view"><div class="kicker">分析</div><ul><li>12月1日模块三家下跌6%至8%，融资资金却是净买入，说明杠杆资金把下跌当作加仓机会。好处是抛压有限，问题是融资余额继续堆高，回撤时的被动卖出也更大。</li><li>重点关注四家当日均无公告和互动平台新答复。腾景科技市盈率约225倍，估值风险未变；世运电路、天孚通信小幅反弹属于板块跟随；源杰科技等待今日16:00说明会。</li></ul></div>
+  <div class="mx"><span class="chip n0">八家标的均为中性</span></div>
+  <div class="srcs"><b>来源</b><a href="https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPTA_RZRQ_LSHJ&columns=DIM_DATE,RZYE,RQYE,RZRQYE,RZMRE,RZYEZB&sortColumns=DIM_DATE&sortTypes=-1&pageSize=6" target="_blank">东方财富数据中心｜全市场两融余额</a> · <a href="https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPTA_WEB_RZRQ_GGMX&columns=DATE,SCODE,SECNAME,RZYE,RZMRE,RZJME,RZYEZB&filter=(SCODE+in+(%22300308%22,%22300502%22,%22300394%22,%22688498%22,%22688195%22,%22603920%22))&sortColumns=DATE,SCODE&sortTypes=-1,1&pageSize=18" target="_blank">东方财富数据中心｜六家A股标的融资明细</a> · <a href="https://qt.gtimg.cn/q=sh688195,sh603920,sh688498,sz300394,sz300308,sz300502,sh000001,sz399006,sh000688,usLITE,usCOHR,usMRVL" target="_blank">腾讯行情｜12月2日收盘快照（15:17）</a></div>
+</article>
+<h2><span class="num">§ 04</span>公司与产业链</h2><p class="hint">八家标的与产业链相关公司的重大事件，重点关注标的在前；每条给出对具名标的的研判结论。</p>
+<article class="item">
+  <div class="ih"><span class="rk">1</span><span class="tg">公司公告</span><span class="age new">本期补录</span></div>
+  <h3>天孚通信在南昌新增约14万平方米用地建高速光器件基地，连同泰国约16万平方米新购土地；公司称CPO配套产品已批量交付、2027年起逐步提量</h3>
+  <div class="vd"><p class="c"><b>研判：</b>对天孚通信由中性上调为小幅正面：两地新增用地约30万平方米，CPO配套已批量交付，影响2027年提量与2028年产能；其余七家中性。</p><p class="rk2"><b>风险提示：</b>南昌项目投资额、建设期均未披露，协议无需董事会审议；NPO仍在送样验证。产能在2028年前后释放，若届时需求转弱将形成折旧压力。</p><p class="x"><b>下一验证点：</b>12月3日临时股东会后的调研纪要；南昌项目投资额与开工时间；CPO配套产品2027年一季度的出货披露。</p></div>
+  <div class="blk"><div class="kicker">关键事实</div><ul><li>2026-079号公告（11月22日）：公司与南昌经开区管委会签署协议，拟建“新一代高速光器件研发和生产制造项目”，用地约210亩（约14万平方米），成立江西天孚光互连科技有限公司承接；投资额未披露。</li><li>2026-065号公告（10月29日）：泰国子公司以6.21亿泰铢购买罗勇安美德城约16万平方米土地建厂。2026-078号公告（11月18日）：苏州、江西、泰国三地扩产按规划推进。</li><li>2026-078号公告：CPO配套产品“已进入批量交付阶段”，预计自2027年起逐步提量；NPO配套产品处于送样和验证阶段，若导入顺利，2027年有望逐步规模量产。</li></ul></div>
+  <div class="blk view"><div class="kicker">分析</div><ul><li>两块新地合计约30万平方米，是在苏州新总部之外再加两个基地，说明公司按2028年以后的需求在准备产能。CPO配套“批量交付”是公司公告口径，比互动平台的“前期样品”更进一步，也更可核对。</li><li>上一期按回购进展给了中性。本期读到扩产与CPO交付的公告原件，有产能和交付阶段两项证据，上调一档；幅度有限，因为投资额、客户和收入占比都没有披露。</li></ul></div>
+  <div class="mx"><span class="chip p1"><b>天孚通信</b>正面</span></div>
+  <div class="srcs"><b>来源</b><a href="https://np-cnotice-stock.eastmoney.com/api/content/ann?art_code=AN202611221831933682&client_source=web&page_index=1" target="_blank">天孚通信｜关于签订产业项目投资发展合作协议的公告（2026-079，11月22日）</a> · <a href="https://np-cnotice-stock.eastmoney.com/api/content/ann?art_code=AN202611181831832780&client_source=web&page_index=1" target="_blank">天孚通信｜关于近期经营情况和回购进展的公告（2026-078，11月18日）</a> · <a href="https://np-cnotice-stock.eastmoney.com/api/content/ann?art_code=AN202610291831184642&client_source=web&page_index=1" target="_blank">天孚通信｜关于泰国子公司签订《土地买卖协议》的公告（2026-065，10月29日）</a></div>
+</article>
+<article class="item">
+  <div class="ih"><span class="rk">2</span><span class="tg">并购</span><span class="age">存量主线 · 本期更新</span></div>
+  <h3>Marvell财报后隔夜交易跌约8%，美银称与Lumentum的协同目标“过于激进”并把目标价由225美元降至180美元；Lumentum换股价值随之下移</h3>
+  <div class="vd"><p class="c"><b>研判：</b>对Lumentum维持小幅正面的并购判断，本条不加不减；其余七家中性。Marvell每跌1%，换股价值少约6.9美元，短期股价跟随Marvell波动。</p><p class="rk2"><b>风险提示：</b>换股对价全部是Marvell股票，若Marvell按隔夜跌幅开盘，4.5股对应价值降至约636美元；美银称不计协同交易可能摊薄，整合期股价波动至少一年。</p><p class="x"><b>下一验证点：</b>12月2日美股收盘两家股价与折价；S-4监管审批章节（待补读）；S-4生效日与股东会日期。</p></div>
+  <div class="blk"><div class="kicker">关键事实</div><ul><li>智通财经12月2日06:58：Marvell 12月1日收153.67美元，财报后盘后跌逾5%，隔夜交易跌幅扩大至约8%。高盛维持偏中性，称预期已高、股价更可能区间震荡。</li><li>同一报道：美国银行维持“中性”，目标价由225美元降至180美元，称Lumentum协同目标“过于激进”，若没有约110亿美元的收入协同，交易可能摊薄，并带来至少一年的股价波动。</li></ul></div>
+  <div class="blk view"><div class="kicker">分析</div><ul><li>12月1日收盘时4.5股Marvell值691.51美元，Lumentum收580.35美元，折价16.08%。若Marvell下跌8%，换股价值约636.19美元。上一期上调Lumentum的依据是完成时间提前和管理层预测，两项都没有变化。</li><li>卖方的分歧在Marvell一侧：协同目标能否实现、是否摊薄。对Lumentum股东，这决定拿到的Marvell股票值多少，不改变其激光器业务到2028财年的需求判断。</li></ul></div>
+  <div class="mx"><span class="chip n0">八家标的均为中性</span></div>
+  <div class="srcs"><b>来源</b><a href="https://longbridge.com/en/news/307448336" target="_blank">智通财经（长桥转载）｜Marvell财报后下跌，高盛、美银观点（12月2日06:58）</a> · <a href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1633978&type=&dateb=&owner=include&count=10" target="_blank">SEC EDGAR｜Lumentum申报目录</a></div>
+</article>
+
+<h2><span class="num">§ 05</span>盘面与公告</h2>
+<p class="hint">行情与重点公告。影响评级五档：
+<span class="chip p2" style="padding:2px 7px"><b>+2</b>显著正面</span>
+<span class="chip p1" style="padding:2px 7px"><b>+1</b>正面</span>
+<span class="chip n0" style="padding:2px 7px"><b>0</b>中性</span>
+<span class="chip m1" style="padding:2px 7px"><b>−1</b>负面</span>
+<span class="chip m2" style="padding:2px 7px"><b>−2</b>显著负面</span>
+（A 股口径红为正面），刻画消息对基本面或估值的方向性边际影响，不是股价预测，不构成投资建议。</p>
+<h4>固定跟踪 · A 股6家（人民币，重点关注标的在前）</h4><div class="tw"><table><thead><tr><th>标的</th><th>收盘价（元）</th><th>当日 %</th><th>近5日 %</th><th>近20日 %</th><th>距区间高点 %</th><th>成交额（亿元）</th><th>PE(TTM)</th></tr></thead><tbody><tr><td class="nm">腾景科技<span class="cd">688195.SH</span></td><td class="num">127.59</td><td class="num up">+1.21</td><td class="num up">+48.71</td><td class="num up">+27.74</td><td class="num dn">-37.5</td><td class="num">16.6</td><td class="num">224</td></tr><tr><td class="nm">世运电路<span class="cd">603920.SH</span></td><td class="num">40.86</td><td class="num up">+2.18</td><td class="num up">+20.50</td><td class="num up">+23.52</td><td class="num dn">-12.0</td><td class="num">13.9</td><td class="num">78</td></tr><tr><td class="nm">源杰科技<span class="cd">688498.SH</span></td><td class="num">809.61</td><td class="num dn">-0.31</td><td class="num up">+41.79</td><td class="num up">+22.48</td><td class="num dn">-56.0</td><td class="num">62.3</td><td class="num">91</td></tr><tr><td class="nm">天孚通信<span class="cd">300394.SZ</span></td><td class="num">155.70</td><td class="num up">+1.76</td><td class="num up">+18.97</td><td class="num up">+14.49</td><td class="num dn">-46.6</td><td class="num">75.7</td><td class="num">64</td></tr><tr><td class="nm">中际旭创<span class="cd">300308.SZ</span></td><td class="num">494.61</td><td class="num dn">-0.04</td><td class="num up">+20.93</td><td class="num dn">-7.27</td><td class="num dn">-51.6</td><td class="num">179.9</td><td class="num">22</td></tr><tr><td class="nm">新易盛<span class="cd">300502.SZ</span></td><td class="num">221.98</td><td class="num up">+0.48</td><td class="num up">+22.44</td><td class="num up">+12.97</td><td class="num dn">-52.4</td><td class="num">180.3</td><td class="num">21</td></tr></tbody></table></div><h4>固定跟踪 · 美股两家（美元）</h4><div class="tw"><table><thead><tr><th>标的</th><th>收盘价（美元）</th><th>当日 %</th><th>近5日 %</th><th>近20日 %</th><th>距区间高点 %</th></tr></thead><tbody><tr><td class="nm">Lumentum<span class="cd">LITE.O</span></td><td class="num">580.35</td><td class="num up">+5.38</td><td class="num up">+6.61</td><td class="num dn">-15.20</td><td class="num dn">-48.8</td></tr><tr><td class="nm">Coherent<span class="cd">COHR.N</span></td><td class="num">265.86</td><td class="num up">+9.57</td><td class="num up">+23.19</td><td class="num up">+32.96</td><td class="num dn">-21.4</td></tr></tbody></table></div><p class="sub">美元收盘价，12月1日。Lumentum较换股价值（4.5股Marvell，691.515美元）折价16.08%。</p>
+<h4>其他美股参照 · 美东 2026-12-01 收盘</h4><div class="usbar"><span class="usc"><span class="n">英伟达</span><span class="v up">+2.70%</span></span><span class="usc"><span class="n">博通</span><span class="v up">+5.41%</span></span><span class="usc"><span class="n">Marvell</span><span class="v up">+6.03%</span></span><span class="usc"><span class="n">Fabrinet</span><span class="v up">+11.02%</span></span><span class="usc"><span class="n">AAOI</span><span class="v up">+4.09%</span></span><span class="usc"><span class="n">Credo</span><span class="v dn">-2.83%</span></span><span class="usc"><span class="n">Arista</span><span class="v up">+7.46%</span></span></div><p class="sub">美股沿用12月1日收盘：Lumentum 580.35美元、Coherent 265.86美元、Marvell 153.67美元；Marvell隔夜交易回落约8%（媒体口径）。</p><p class="sub">A股12月2日15:00收盘；美股12月2日尚未开盘，沿用12月1日美东16:00收盘。A股取自腾讯行情12月2日15:17快照，与东方财富日线接口逐只核对一致；美股沿用上一期已核对的12月1日收盘。</p>
+<h4>公告 · 12月2日07:55至15:35（按首次披露去重）</h4>
+<div class="anncard"><p class="sub" style="margin-top:0">12月2日07:55至15:35八家标的与产业链名单没有新公告，收盘后披露的公告留待下一期；本期补录的天孚通信公告见§04第1条。</p><p class="sub">本期无判定为重大的公告。</p><div class="rest"><span>腾景科技 0 条（本接口窗口未返回）</span><span>世运电路 0 条（本接口窗口未返回）</span><span>源杰科技 0 条（本接口窗口未返回）</span><span>天孚通信 0 条（本接口窗口未返回）</span><span>中际旭创 0 条（本接口窗口未返回）</span><span>新易盛 0 条（本接口窗口未返回）</span></div><p class="sub" style="margin-bottom:0">本接口返回 0 条，完整标题目录已归档；各标公告索引：<a href="https://vip.stock.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/688195.phtml" target="_blank">腾景科技</a> · <a href="https://vip.stock.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/603920.phtml" target="_blank">世运电路</a> · <a href="https://vip.stock.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/688498.phtml" target="_blank">源杰科技</a> · <a href="https://vip.stock.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/300394.phtml" target="_blank">天孚通信</a> · <a href="https://vip.stock.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/300308.phtml" target="_blank">中际旭创</a> · <a href="https://vip.stock.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/300502.phtml" target="_blank">新易盛</a>。iFinD 的 pdfURL 绑定取数账号与服务器 IP，换机器打不开，故不采用。</p></div>
+
+<h2><span class="num">§ 06</span>关键事件日历</h2>
+<div class="tw event-calendar"><table><thead><tr><th style="width:150px">时间</th><th>事件与跟踪要点</th>
+<th style="width:140px">涉及标的</th></tr></thead><tbody><tr><td class="nm" style="white-space:normal">12月2日16:00（北京）</td><td style="white-space:normal"><b>源杰科技三季度业绩说明会</b><br><span class="sub">在本期截稿后举行，下一期给出结果：西安新园区与苏州项目合计约54.68亿元的资金安排、二期设备进度。 <a href="https://roadshow.sseinfo.com/activityDetails/42809" target="_blank">上证路演中心｜源杰科技2026年第三季度业绩说明会</a></span></td><td class="sub" style="white-space:normal">源杰科技</td></tr><tr><td class="nm" style="white-space:normal">12月2日22:00（北京）</td><td style="white-space:normal"><b>众议院委员会问询英伟达总法律顾问；黄仁勋问询纪要本周中公布（本期更新）</b><br><span class="sub">黄仁勋问询约12小时已结束，委员会主席呼吁月内立法。看纪要是否涉及东南亚发货与位置核验。 <a href="https://chinaselectcommittee.house.gov/media/press-releases/moolenaar-jensen-huang-has-been-very-naive-about-the-challenge-we-face-from-china" target="_blank">美国众议院中国问题特设委员会｜穆勒纳尔声明（美东12月1日21:53）</a></span></td><td class="sub" style="white-space:normal">出口管制、海外算力</td></tr><tr><td class="nm" style="white-space:normal">12月3日</td><td style="white-space:normal"><b>天孚通信第五次临时股东会</b><br><span class="sub">审议H股上市后适用的章程附件及董事会换届；会后看有无调研纪要说明南昌项目与CPO配套出货。 <a href="https://np-cnotice-stock.eastmoney.com/api/content/ann?art_code=AN202611221831933682&amp;client_source=web&amp;page_index=1" target="_blank">天孚通信｜关于签订产业项目投资发展合作协议的公告（2026-079，11月22日）</a></span></td><td class="sub" style="white-space:normal">天孚通信</td></tr><tr><td class="nm" style="white-space:normal">12月3日23:00（北京）</td><td style="white-space:normal"><b>参议院银行委员会AI出口管制听证（本期更新）</b><br><span class="sub">黄仁勋公开作证。商务部长卢特尼克缺席并同意改期，12月10日由副部长凯斯勒作证。 <a href="https://www.washingtonexaminer.com/news/senate/4819723/lutnick-testify-tim-scott-subpoena-threat-letter-compel-him-to-do-so/" target="_blank">华盛顿观察家报｜白宫称卢特尼克将在改期后作证（美东12月1日22:46）</a></span></td><td class="sub" style="white-space:normal">出口管制、海外算力</td></tr><tr><td class="nm" style="white-space:normal">12月4日</td><td style="white-space:normal"><b>腾景科技临时股东会；亚马逊可转债交割；21:30美国11月非农</b><br><span class="sub">腾景科技审议期权激励（2027至2029年收入考核18亿元、27亿元、40亿元）；非农影响12月10日利率决议前的定价。 <a href="https://np-cnotice-stock.eastmoney.com/api/content/ann?art_code=AN202612011832258409&amp;client_source=web&amp;page_index=1" target="_blank">腾景科技｜股票交易异常波动公告（2026-044，12月1日）</a></span></td><td class="sub" style="white-space:normal">腾景科技、资本开支融资、利率</td></tr><tr><td class="nm" style="white-space:normal">12月9日美股盘后</td><td style="white-space:normal"><b>博通2026财年第四季度业绩（本期新增）</b><br><span class="sub">北京时间12月10日06:00电话会。看定制芯片与以太网交换芯片指引，对应2027年模块需求。 <a href="https://www.stocktitan.net/news/AVGO/broadcom-inc-to-announce-fourth-quarter-and-fiscal-year-2026-4dl464vxvr5e.html" target="_blank">博通｜2026财年第四季度业绩发布日期公告（StockTitan转载）</a></span></td><td class="sub" style="white-space:normal">自研芯片与交换芯片</td></tr><tr><td class="nm" style="white-space:normal">12月10日03:00（北京）</td><td style="white-space:normal"><b>美联储利率决议与点阵图</b><br><span class="sub">12月2日06:04读数：加息25个基点88.9%，加息50个基点11.1%。 <a href="https://www.fx168news.com/express/fastnews/1478367" target="_blank">FX168｜12月2日06:04 CME美联储观察</a></span></td><td class="sub" style="white-space:normal">利率与融资</td></tr><tr><td class="nm" style="white-space:normal">12月中旬</td><td style="white-space:normal"><b>美国国防授权法案协商文本：是否并入芯片出口管制条款（本期更新）</b><br><span class="sub">委员会主席12月1日呼吁本月并入。分别核AI OVERWATCH、Chip Security、MATCH三案。 <a href="https://chinaselectcommittee.house.gov/media/press-releases/moolenaar-jensen-huang-has-been-very-naive-about-the-challenge-we-face-from-china" target="_blank">美国众议院中国问题特设委员会｜穆勒纳尔声明（美东12月1日21:53）</a></span></td><td class="sub" style="white-space:normal">中际旭创、新易盛、源杰科技</td></tr></tbody></table></div>
+
+<footer>生成时间 2026-12-02 15:36 (UTC+8) · AI产业链信息追踪午后报 · 仅供参考，不构成投资建议</footer>
+</div></body></html>
